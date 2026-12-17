@@ -1,0 +1,30 @@
+18:03:13 PDM coleções: [('crus', 'crus'), ('ran', 'srup_ran'), ('ren', 'srup_ren_areal'), ('zec', 'srup_zec'), ('zpe', 'srup_zpe'), ('ap', 'srup_areas_protegidas')]
+18:03:13 $ curl -sSfL --retry 5 -o work/CRUS_NACIONAL_2025.rar https://www.dgterritorio.gov.pt/download/CRUS/CRUS_NACIONAL_2025.rar
+18:05:26 $ curl -sSfL --retry 5 -o /tmp/7z.tar.xz https://github.com/ip7z/7zip/releases/download/24.09/7z2409-linux-x64.tar.xz && mkdir -p /tmp/7z && tar -xJf /tmp/7z.tar.xz -C /tmp/7z
+18:05:26 $ /tmp/7z/7zz x -y -owork/crus work/CRUS_NACIONAL_2025.rar > /dev/null
+18:05:28 $ find work/crus -name '*.zip' -exec unzip -o -q {} -d work/crus \;
+18:05:28 CRUS ficheiros: ['Regime_de_Uso_do_Solo.gdb'] 1
+18:05:28 CRUS camadas em Regime_de_Uso_do_Solo.gdb : ['Regime_de_Uso_do_Solo_2025_12_31']
+Warning 1: The output driver does not natively support DateTime type for field Data_Pub_Origem. Misconversion can happen. -mapFieldType can be used to control field type conversion.
+18:05:28   exemplo crus {"municipio": "VILA REAL", "designacao_no_plano": "Área Predominantemente Habitacional - Área de Interesse Patrimonial", "classe_2021": "Solo Urbano", "categoria_2021": "Espaço Habitacional", "data_pub_origem": "2011-03-22T00:00:00Z", "situacao_pdm": "Vigente"}
+Warning 1: organizePolygons() received a polygon with more than 100 parts. The processing may be really slow.  You can skip the processing by setting METHOD=SKIP, or only make it analyze counter-clock wise parts by setting METHOD=ONLY_CCW if you can assume that the outline of holes is counter-clock wise defined
+18:09:55 PDM crus 236920 polígonos
+18:10:00   exemplo ran {"fid": 1, "designacao": "RAN de CASTELO BRANCO", "servidao": "RESERVA AGRÍCOLA NACIONAL", "tipologia": "RESERVA AGRÍCOLA NACIONAL", "lei_tipo": "DL 196/89", "serv_dr": "32 IS-B", "serv_data": "1993-02-08T00:00:00", "serv_hiperligacao": "https://snit-mais.dgterritorio.gov.pt/SRUP/PORT 139_1993.pdf", "serv_lei": "PORT 139/93", "municipio": "CASTELO BRANCO"}
+18:10:22     srup_ran 269 elementos, 3 páginas
+18:10:37     srup_ran página 2
+18:10:53 PDM ran 269 polígonos
+18:10:59   exemplo ren {"fid": 1, "designacao": "DELIMITAÇÃO DA REN DO CONCELHO - MARVÃO", "servidao": "RESERVA ECOLÓGICA NACIONAL", "tipologia": "Reserva Ecológica Nacional", "municipio": "MARVÃO", "serv_dr": "83 IIS", "serv_hiperligacao": "https://snit-mais.dgterritorio.gov.pt/SRUP/DESP 4426_2019.pdf", "serv_lei": "DESPACHO 4426/2019", "serv_data": "2019-04-30T00:00:00+00:00", "lei_tipo": "DL 239/2012", "classifica": " ", "dtcc": "1210"}
+18:11:34     srup_ren_areal 416 elementos, 5 páginas
+18:12:03     srup_ren_areal página 2
+18:12:19 PDM ren 128 polígonos
+18:12:19   exemplo zec {"fid": 1, "designacao": "ALVÃO-MARÃO", "servidao": "REDE NATURA 2000 - ZONAS ESPECIAIS DE CONSERVAÇÃO", "tipologia": "CONSERVAÇÃO DA NATUREZA - LISTA NACIONAL DE SÍTIOS-1ª FASE", "lei_tipo": "DL 140/99", "serv_dr": "53 IS", "serv_data": "2020-03-16T00:00:00", "serv_hiperligacao": "https://snit-mais.dgterritorio.gov.pt/SRUP/DR 1_2020.pdf", "serv_lei": "DR 1/2020", "municipio": "SABROSA, SANTA MARTA DE PENAGUIÃO, VILA REAL, RIBEIRA DE PENA, VILA POUCA DE AGUIAR, AMARANTE, PESO DA RÉGUA, MESÃO FRIO, BAIÃO, MONDIM DE BASTO", "dtccs": "1710, 1711, 1714, 1709, 1713, 1301, 1708, 1704, 1302, 1705"}
+18:12:22     srup_zec 65 elementos, 1 páginas
+18:12:22 PDM zec 65 polígonos
+18:12:22   exemplo zpe {"fid": 1, "designacao": "AÇUDE DA MURTA", "servidao": "REDE NATURA 2000 - ZONAS DE PROTEÇÃO ESPECIAL", "tipologia": "CONSERVAÇÃO DA NATUREZA - ZONA DE PROTEÇÃO ESPECIAL", "lei_tipo": "DL 140/99", "serv_dr": "223 IS-A", "serv_data": "1999-09-23T00:00:00", "serv_hiperligacao": "https://snit-mais.dgterritorio.gov.pt/SRUP/DL 384B_1999.pdf", "serv_lei": "DL 384-B/99", "municipio": "ALCÁCER DO SAL", "dtccs": "1501"}
+18:12:23     srup_zpe 44 elementos, 1 páginas
+18:12:23 PDM zpe 44 polígonos
+18:12:23   exemplo ap {"fid": 1, "designacao": "ÁREA DE PAISAGEM PROTEGIDA DA ARRIBA FÓSSIL DA COSTA DA CAPARICA", "servidao": "ÁREAS PROTEGIDAS", "tipologia": "ÁREAS PROTEGIDAS - ÁREA DE PAISAGEM PROTEGIDA", "lei_tipo": "DL 613/76", "serv_dr": "118 IS", "serv_data": "1984-05-22T00:00:00", "serv_hiperligacao": "https://snit-mais.dgterritorio.gov.pt/SRUP/DL 168_1984.pdf", "serv_lei": "DL 168/84", "municipio": "ALMADA, SESIMBRA", "dtccs": "1503, 1511", "codigo": "87"}
+18:12:25     srup_areas_protegidas 71 elementos, 1 páginas
+18:12:25 PDM ap 69 polígonos
+18:12:38 zonas com PDM: 8180
+18:12:40 índices atualizados
