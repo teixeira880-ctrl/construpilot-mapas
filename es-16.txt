@@ -1,0 +1,34 @@
+22:23:32 Comunidade 16 País Vasco/Euskadi
+22:23:35 províncias ['Araba/Álava', 'Gipuzkoa', 'Bizkaia'] municípios 519
+22:23:35 $ curl -sSfL --retry 5 -o work_es/spain.osm.pbf https://download.geofabrik.de/europe/spain-latest.osm.pbf
+22:38:13 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+22:39:04 ArcGIS: resposta inválida, página reduzida para 62 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+22:41:54 SIU clases de suelo: 1556
+22:41:54 === Província Araba/Álava 01 EPSG:25830
+22:41:54 $ osmium extract -O -b -3.306800,42.452400,-2.212700,43.237200 -o work_es/es-araba-alava.osm.pbf work_es/spain.osm.pbf
+22:42:15 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-araba-alava.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recre
+22:42:36 OSM: edifícios 146503 elementos de contexto 206026 lugares 16887
+22:42:37 Microsoft: 6 ficheiros
+22:42:38   MS 1/6 (25997 edifícios)
+22:42:40 Microsoft: 58918 edifícios
+22:42:55 Edifícios montados: 182391 duplicados Microsoft removidos: 23030 mosaicos: 652
+22:43:00 Província Araba/Álava edifícios 182391 municípios 51 localidades 16887 manchas SIU 11847
+22:43:00 === Província Gipuzkoa 20 EPSG:25830
+22:43:00 $ osmium extract -O -b -2.622700,42.875200,-1.709400,43.415900 -o work_es/es-gipuzkoa.osm.pbf work_es/spain.osm.pbf
+22:43:22 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-gipuzkoa.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreati
+22:43:37 OSM: edifícios 94711 elementos de contexto 160809 lugares 8977
+22:43:37 Microsoft: 4 ficheiros
+22:43:38   MS 1/4 (6984 edifícios)
+22:43:42 Microsoft: 103377 edifícios
+22:43:54 Edifícios montados: 166354 duplicados Microsoft removidos: 31734 mosaicos: 518
+22:43:58 Província Gipuzkoa edifícios 166354 municípios 88 localidades 8977 manchas SIU 11779
+22:43:58 === Província Bizkaia 48 EPSG:25830
+22:43:58 $ osmium extract -O -b -3.470100,42.961900,-2.392600,43.477200 -o work_es/es-bizkaia.osm.pbf work_es/spain.osm.pbf
+22:44:19 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-bizkaia.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+22:44:37 OSM: edifícios 137711 elementos de contexto 182784 lugares 8169
+22:44:38 Microsoft: 4 ficheiros
+22:44:39   MS 1/4 (25997 edifícios)
+22:44:41 Microsoft: 50337 edifícios
+22:44:53 Edifícios montados: 163610 duplicados Microsoft removidos: 24438 mosaicos: 378
+22:44:58 Província Bizkaia edifícios 163610 municípios 112 localidades 8169 manchas SIU 15281
+22:44:58 FIM País Vasco/Euskadi 3
