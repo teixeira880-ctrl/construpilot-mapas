@@ -52,9 +52,18 @@ def get(url, timeout=180, tries=12):  # noqa: C901
             time.sleep(espera)
 
 
-def sh(cmd):
+def sh(cmd, tentativas=6):
+    """Corre um comando; os downloads (curl) repetem-se com pausa, porque os servidores da DGT falham por momentos."""
     log("$", cmd[:200])
-    subprocess.run(cmd, shell=True, check=True)
+    n = tentativas if cmd.lstrip().startswith("curl") else 1
+    for k in range(n):
+        r = subprocess.run(cmd, shell=True)
+        if r.returncode == 0:
+            return
+        if k < n - 1:
+            log("  falhou (código %d), nova tentativa em %ds" % (r.returncode, 60 * (k + 1)))
+            time.sleep(60 * (k + 1))
+    raise subprocess.CalledProcessError(r.returncode, cmd)
 
 
 def slug(s):
