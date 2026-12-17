@@ -1,0 +1,1 @@
+window.__pdmT("6_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Muskiz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[276181,440591,276539,440389,276823,440072,276849,440000,275950,440000,276181,440591]]}]});
