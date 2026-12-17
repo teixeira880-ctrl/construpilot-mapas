@@ -504,8 +504,15 @@ def crus_nacional():
         sh("%s x -y -o%s %s > /dev/null" % (z7, pasta, rar))
         # o RAR pode conter ZIPs por região
         sh("find %s -name '*.zip' -exec unzip -o -q {} -d %s \\;" % (pasta, pasta))
-    fs = glob.glob(pasta + "/**/*.gpkg", recursive=True) + glob.glob(pasta + "/**/*.shp", recursive=True)
+    fs = glob.glob(pasta + "/**/*.gpkg", recursive=True) + glob.glob(pasta + "/**/*.shp", recursive=True) + glob.glob(pasta + "/**/*.gdb", recursive=True)
     if not fs:
+        # o RAR pode trazer outro arquivo dentro (zip/rar/7z): extrair tudo uma vez mais e listar
+        for arq in glob.glob(pasta + "/**/*.*", recursive=True):
+            if re.search(r"\.(zip|rar|7z)$", arq, re.I):
+                sh("%s x -y -o%s %s > /dev/null" % (shutil.which("7zz") or "/tmp/7z/7zz", os.path.dirname(arq), arq))
+        fs = glob.glob(pasta + "/**/*.gpkg", recursive=True) + glob.glob(pasta + "/**/*.shp", recursive=True) + glob.glob(pasta + "/**/*.gdb", recursive=True)
+    if not fs:
+        log("CRUS conteúdo:", [os.path.relpath(x, pasta) for x in glob.glob(pasta + "/**/*", recursive=True)][:40])
         raise RuntimeError("CRUS: nenhum ficheiro extraído do RAR")
     log("CRUS ficheiros:", [os.path.basename(f) for f in fs][:10], len(fs))
     def campo(p, *pref):
