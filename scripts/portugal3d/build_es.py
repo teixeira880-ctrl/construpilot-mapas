@@ -68,12 +68,17 @@ def epsg_prov(cod, lon):
     return 25800 + z, "ETRS89 / UTM %d" % z, -183 + 6 * z
 
 
-def estado(classe):
+def estado(classe, nucleo=False):
+    """(e, u) a partir da classe do SIU: e 0=verde 1=amarelo 2=vermelho; u=1 solo urbano.
+    Suelo urbano consolidado: verde; urbano no consolidado e urbanizable: amarelo (precisam de urbanização/planeamento);
+    no urbanizable: amarelo, vermelho se protegido; núcleo rural: verde."""
     c = B.slug(classe)
-    if c.startswith("urbano") or c == "urbano":
-        return 0, 1
     if "no-urbanizable" in c or "rustico" in c:
-        return (2 if "protegid" in c else 1), 0
+        return (2 if "protegid" in c or "especial" in c else 1), 0
+    if nucleo or "nucleo-rural" in c:
+        return 0, 1
+    if "urbano" in c and "urbanizable" not in c:
+        return (1 if "no-consolidado" in c else 0), 1
     return 1, 0  # urbanizable, sistemas generales e outros
 
 
