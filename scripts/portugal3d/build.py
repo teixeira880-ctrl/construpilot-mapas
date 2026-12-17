@@ -531,8 +531,15 @@ def crus_nacional():
                     return str(v)
         return ""
     for src in fs:
-        r = subprocess.run('ogrinfo -ro -q "%s"' % src, shell=True, capture_output=True, text=True)
-        lays = re.findall(r"^\d+:\s+(\S+)", r.stdout, re.M) or [os.path.splitext(os.path.basename(src))[0]]
+        r = subprocess.run('ogrinfo -ro -json "%s"' % src, shell=True, capture_output=True, text=True)
+        try:
+            lays = [l["name"] for l in json.loads(r.stdout).get("layers", []) if l.get("geometryFields")]
+        except Exception:
+            r2 = subprocess.run('ogrinfo -ro "%s"' % src, shell=True, capture_output=True, text=True)
+            lays = re.findall(r"^\d+:\s+(\S+)", r2.stdout, re.M)
+            log("CRUS ogrinfo:", (r2.stdout + r2.stderr)[:600].replace("\n", " | "))
+        log("CRUS camadas em", os.path.basename(src), ":", lays)
+        lays = lays or [os.path.splitext(os.path.basename(src))[0]]
         for lay in lays:
             proc = subprocess.Popen(["ogr2ogr", "-f", "GeoJSONSeq", "-t_srs", "EPSG:4326", "/vsistdout/", src, lay], stdout=subprocess.PIPE, text=True, encoding="utf-8", errors="replace")
             for ln in proc.stdout:
