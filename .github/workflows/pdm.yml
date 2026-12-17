@@ -2,7 +2,7 @@ name: portugal3d-pdm
 on:
   push:
     branches: [main]
-    paths: ["scripts/portugal3d/so_pdm.py", ".github/workflows/pdm.yml"]
+    paths: ["scripts/portugal3d/so_pdm.py", "scripts/portugal3d/build.py", ".github/workflows/pdm.yml"]
   workflow_dispatch:
 permissions:
   contents: write
