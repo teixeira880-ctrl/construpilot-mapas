@@ -18,8 +18,28 @@ jobs:
       - id: p
         # MODO_ES: códigos INE das comunidades a calcular, separados por espaço (vazio = nada)
         run: echo "cas=$(python3 -c "import json;print(json.dumps(open('scripts/portugal3d/MODO_ES').read().split()))")" >> $GITHUB_OUTPUT
-  ca:
+  osm:
+    # descarrega o OSM de Espanha uma só vez (a Geofabrik recusa muitos downloads seguidos)
     needs: plano
+    if: needs.plano.outputs.cas != '[]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descarregar OSM
+        run: |
+          mkdir -p osm
+          for u in https://download.geofabrik.de/europe/spain-latest.osm.pbf https://download.openstreetmap.fr/extracts/europe/spain-latest.osm.pbf; do
+            curl -sSfL --retry 8 --retry-delay 30 --retry-all-errors -o osm/spain.osm.pbf "$u" && break
+          done
+          for u in https://download.geofabrik.de/africa/canary-islands-latest.osm.pbf https://download.openstreetmap.fr/extracts/africa/spain/canarias-latest.osm.pbf; do
+            curl -sSfL --retry 8 --retry-delay 30 --retry-all-errors -o osm/canary.osm.pbf "$u" && break
+          done
+          ls -la osm
+      - uses: actions/cache/save@v4
+        with:
+          path: osm
+          key: osm-es-${{ github.run_id }}
+  ca:
+    needs: [plano, osm]
     if: needs.plano.outputs.cas != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 340
@@ -30,6 +50,10 @@ jobs:
         ca: ${{ fromJson(needs.plano.outputs.cas) }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: osm
+          key: osm-es-${{ github.run_id }}
       - run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool gdal-bin > /dev/null

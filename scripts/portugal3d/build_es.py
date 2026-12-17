@@ -97,11 +97,14 @@ def main():
     nome_mun = {m["properties"]["CodINE"]: m["properties"]["NAMEUNIT"] for m in muns}
     log("províncias", [p["properties"]["NAMEUNIT"] for p in provs], "municípios", len(muns))
     # OSM da comunidade
-    pbf = os.path.join(W, "spain.osm.pbf")
-    if ca in CANARIAS or ca == "05":
-        B.sh("curl -sSfL --retry 5 -o %s https://download.geofabrik.de/africa/canary-islands-latest.osm.pbf" % pbf)
+    canarias = ca in CANARIAS or ca == "05"
+    pronto = os.path.join("osm", "canary.osm.pbf" if canarias else "spain.osm.pbf")  # descarregado uma vez pelo job 'osm'
+    if os.path.exists(pronto) and os.path.getsize(pronto) > 1000000:
+        pbf = pronto
+        log("OSM já descarregado:", pronto, os.path.getsize(pronto) // 1000000, "MB")
     else:
-        B.sh("curl -sSfL --retry 5 -o %s %s" % (pbf, GEOFABRIK))
+        pbf = os.path.join(W, "spain.osm.pbf")
+        B.sh("curl -sSfL --retry 5 -o %s %s" % (pbf, "https://download.geofabrik.de/africa/canary-islands-latest.osm.pbf" if canarias else GEOFABRIK))
     siu = list(arc(SIU + "/CLASES_DE_SUELO/MapServer/0", campos="ProvINE,ClaseSuelo,NuclRural,FechaBaja", env=Gca.bounds))
     log("SIU clases de suelo:", len(siu))
     regs = []
