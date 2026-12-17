@@ -31,7 +31,7 @@ jobs:
           restore-keys: dgt-
       - run: pip install -q shapely pyproj numpy
       - name: Descarregar DGT
-        run: python -u -c "import sys;sys.path.insert(0,'scripts/portugal3d');import build as B;[sum(1 for _ in B.itens(c)) for c in ('srup_ren_areal','srup_zec','srup_zpe','srup_areas_protegidas','srup_ran')];print('DGT completo')"
+        run: python -u -c "import sys;sys.path.insert(0,'scripts/portugal3d');import build as B;[sum(1 for _ in B.itens(c)) for c in ('distritos','municipios','freguesias','srup_ren_areal','srup_zec','srup_zpe','srup_areas_protegidas','srup_ran')];print('DGT completo')"
       - uses: actions/cache/save@v4
         if: always()
         with:

@@ -613,7 +613,19 @@ def caop(cols):
     res = {"distrito": [], "municipio": [], "freguesia": []}
     z = os.path.join(W, "caop_cont.zip")
     if not os.path.exists(z):
-        sh("curl -sSfL --retry 5 -o %s https://geo2.dgterritorio.gov.pt/caop/CAOP_Continente_2025-gpkg.zip" % z)
+        try:
+            sh("curl -sSfL --retry 5 -o %s https://geo2.dgterritorio.gov.pt/caop/CAOP_Continente_2025-gpkg.zip" % z, tentativas=2)
+        except Exception as e:
+            # o servidor geo2 da DGT recusa por vezes a ligação segura: usar a mesma CAOP pela OGC API (páginas em cache)
+            log("CAOP: GeoPackage indisponível, a usar a OGC API da DGT", repr(e)[:80])
+            for nivel, cid in (("distrito", "distritos"), ("municipio", "municipios"), ("freguesia", "freguesias")):
+                for ft in itens(cid):
+                    try:
+                        res[nivel].append((ft.get("properties") or {}, make_valid(proj_geom(ft["geometry"]))))
+                    except Exception:
+                        pass
+                log("CAOP", cid, nivel, len(res[nivel]))
+            return res
     zipfile.ZipFile(z).extractall(os.path.join(W, "caop_cont"))
     for g in glob.glob(os.path.join(W, "caop_cont", "**", "*.gpkg"), recursive=True):
         r = subprocess.run('ogrinfo -ro -q "%s"' % g, shell=True, capture_output=True, text=True)
