@@ -1,0 +1,46 @@
+name: portugal3d-pdm
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/portugal3d/so_pdm.py", ".github/workflows/pdm.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: portugal3d-pdm
+  cancel-in-progress: true
+jobs:
+  pdm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: cache_dgt
+          key: dgt-${{ github.run_id }}
+          restore-keys: dgt-
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq gdal-bin > /dev/null
+          pip install -q shapely pyproj numpy
+      - name: Ramo de dados (só regioes e pdm)
+        run: |
+          git clone -q --depth 1 --filter=blob:none --no-checkout -b dados/portugal3d "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dados
+          cd dados && git sparse-checkout set --no-cone '/regioes/' '/pdm/' '/regioes.js' && git checkout -q dados/portugal3d
+      - name: PDM
+        env:
+          P3D_SO_CACHE: "1"
+        run: |
+          mkdir -p log
+          python -u scripts/portugal3d/so_pdm.py dados 2>&1 | tee log/pdm.txt
+          exit ${PIPESTATUS[0]}
+      - name: Publicar
+        run: |
+          cd dados && git config user.name "portugal3d-bot" && git config user.email "bot@construpilot.pt"
+          git add -A pdm regioes && git commit -qm "Portugal 3D: PDM (CRUS, RAN, REN, Rede Natura, áreas protegidas)" && git push -q origin HEAD:dados/portugal3d
+      - name: Log
+        if: always()
+        run: |
+          cd log && git init -q && git checkout -q -b dados/portugal3d-pdm-log
+          git config user.name "portugal3d-bot" && git config user.email "bot@construpilot.pt"
+          git add -A && git commit -qm log && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dados/portugal3d-pdm-log
