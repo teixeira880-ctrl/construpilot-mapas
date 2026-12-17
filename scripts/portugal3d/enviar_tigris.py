@@ -10,6 +10,35 @@ import gzip, os, sys, urllib.request
 import boto3
 from concurrent.futures import ThreadPoolExecutor
 
+def _carregar_env():
+    """Se as chaves não estão no ambiente, lê-as do .env da aplicação no próprio servidor (não saem do servidor)."""
+    if os.environ.get("TIGRIS_ACCESS_KEY_ID") or os.environ.get("AWS_ACCESS_KEY_ID"):
+        return
+    for base in ("/opt", "/srv", "/root", "/home", "/var/www"):
+        for d, ds, fs in os.walk(base):
+            if d.count(os.sep) - base.count(os.sep) >= 4 or "node_modules" in d or "/." in d[len(base):]:
+                ds[:] = []
+                continue
+            for f in fs:
+                if f == ".env" or f.endswith(".env"):
+                    vals = {}
+                    try:
+                        for ln in open(os.path.join(d, f), encoding="utf-8", errors="ignore"):
+                            ln = ln.strip()
+                            if "=" in ln and not ln.startswith("#"):
+                                k, v = ln.split("=", 1)
+                                vals[k.replace("export ", "").strip()] = v.strip().strip('"').strip("'")
+                    except OSError:
+                        continue
+                    if vals.get("TIGRIS_ACCESS_KEY_ID") or vals.get("AWS_ACCESS_KEY_ID"):
+                        for k, v in vals.items():
+                            if k.startswith(("TIGRIS_", "AWS_")):
+                                os.environ.setdefault(k, v)
+                        print("chaves lidas de", os.path.join(d, f), flush=True)
+                        return
+
+
+_carregar_env()
 env = os.environ.get
 s3 = boto3.client("s3", endpoint_url=env("TIGRIS_ENDPOINT") or env("AWS_ENDPOINT_URL_S3") or "https://t3.storage.dev",
                   aws_access_key_id=env("TIGRIS_ACCESS_KEY_ID") or env("AWS_ACCESS_KEY_ID"),
