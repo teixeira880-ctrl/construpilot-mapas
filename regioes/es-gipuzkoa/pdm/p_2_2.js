@@ -1,0 +1,1 @@
+window.__pdmT("2_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Leintz-Gatzaga","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[95516,117746,93505,113778,91250,114102,90318,115852,88499,117476,87503,120000,96059,120000,95516,117746]]}]});

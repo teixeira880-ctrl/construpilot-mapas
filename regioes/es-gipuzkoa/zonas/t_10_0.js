@@ -1,0 +1,1 @@
+window.__tile("10_0",{"b":[{"i":"area/594778508","t":{"name":"Torre del telégrafo óptico Basaluze","building":"ruins","building:levels":"3","height":"12","start_date":"1846"},"r":[401933,39175,401955,39108,402019,39129,401997,39196,401933,39175]}]});

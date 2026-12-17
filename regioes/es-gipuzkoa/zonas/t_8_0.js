@@ -1,0 +1,1 @@
+window.__tile("8_0",{"b":[{"i":"area/1178698232","t":{"name":"Torre del telégrafo óptico Ciordia","building":"ruins","building:levels":"1","height":"2","start_date":"1846"},"r":[355187,36221,355199,36167,355249,36179,355237,36233,355187,36221]}]});
