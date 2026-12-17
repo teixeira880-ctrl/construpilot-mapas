@@ -1,0 +1,1 @@
+window.__pdmT("1_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valdegovía/Gaubea","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[79997,439910,80000,439905,80000,436058,76658,440000,79968,440000,79997,439910]]}]});
