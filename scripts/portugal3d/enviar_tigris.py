@@ -14,9 +14,9 @@ def _carregar_env():
     """Se as chaves não estão no ambiente, lê-as do .env da aplicação no próprio servidor (não saem do servidor)."""
     if os.environ.get("TIGRIS_ACCESS_KEY_ID") or os.environ.get("AWS_ACCESS_KEY_ID"):
         return
-    for base in ("/opt", "/srv", "/root", "/home", "/var/www"):
+    for base in ("/data", "/opt", "/srv", "/root", "/home", "/var/www"):
         for d, ds, fs in os.walk(base):
-            if d.count(os.sep) - base.count(os.sep) >= 4 or "node_modules" in d or "/." in d[len(base):]:
+            if d.count(os.sep) - base.count(os.sep) >= 5 or "node_modules" in d or "/." in d[len(base):]:
                 ds[:] = []
                 continue
             for f in fs:
