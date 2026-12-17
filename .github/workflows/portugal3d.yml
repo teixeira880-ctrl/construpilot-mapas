@@ -3,7 +3,7 @@ name: portugal3d-dados
 on:
   push:
     branches: [main]
-    paths: ["scripts/portugal3d/**", ".github/workflows/portugal3d.yml"]
+    paths: ["scripts/portugal3d/build.py"]
   workflow_dispatch:
 
 permissions:
