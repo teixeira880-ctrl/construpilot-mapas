@@ -1,0 +1,57 @@
+name: espanha3d
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/portugal3d/MODO_ES", ".github/workflows/espanha3d.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: espanha3d
+  cancel-in-progress: false
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      cas: ${{ steps.p.outputs.cas }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        # MODO_ES: códigos INE das comunidades a calcular, separados por espaço (vazio = nada)
+        run: echo "cas=$(python3 -c "import json;print(json.dumps(open('scripts/portugal3d/MODO_ES').read().split()))")" >> $GITHUB_OUTPUT
+  ca:
+    needs: plano
+    if: needs.plano.outputs.cas != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        ca: ${{ fromJson(needs.plano.outputs.cas) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool gdal-bin > /dev/null
+          pip install -q shapely pyproj numpy rasterio
+      - name: Tratamento
+        env:
+          GDAL_DISABLE_READDIR_ON_OPEN: EMPTY_DIR
+          CPL_VSIL_CURL_ALLOWED_EXTENSIONS: .tif
+        run: |
+          mkdir -p log
+          python -u scripts/portugal3d/build_es.py ${{ matrix.ca }} 2>&1 | tee log/es-${{ matrix.ca }}.txt
+          exit ${PIPESTATUS[0]}
+      - name: Publicar dados (ramo dados/espanha3d-CA)
+        run: |
+          cd out && git init -q && git checkout -q -b dados/espanha3d-${{ matrix.ca }}
+          git config user.name "portugal3d-bot" && git config user.email "bot@construpilot.pt"
+          URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git add regioes-es-*.js && git commit -qm "Espanha 3D ${{ matrix.ca }}: lista" && git push -qf "$URL" dados/espanha3d-${{ matrix.ca }}
+          for d in regioes/*/; do git add "$d"; git commit -qm "Espanha 3D: $d" && git push -q "$URL" dados/espanha3d-${{ matrix.ca }}; done
+      - name: Publicar log
+        if: always()
+        run: |
+          cd log && git init -q && git checkout -q -b dados/espanha3d-log-${{ matrix.ca }}
+          git config user.name "portugal3d-bot" && git config user.email "bot@construpilot.pt"
+          git add -A && git commit -qm "log" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" dados/espanha3d-log-${{ matrix.ca }}
