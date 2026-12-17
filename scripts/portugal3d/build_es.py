@@ -29,20 +29,34 @@ GEOFABRIK = "https://download.geofabrik.de/europe/spain-latest.osm.pbf"
 CANARIAS = {"35", "38"}
 
 
-def arc(url, where="1=1", campos="*", geom=True, env=None):
-    """Todos os elementos de uma camada ArcGIS REST (páginas de 2000), em GeoJSON lon/lat."""
-    off = 0
+def arc(url, where="1=1", campos="*", geom=True, env=None, simpl=None):
+    """Todos os elementos de uma camada ArcGIS REST, em GeoJSON lon/lat.
+    Se o servidor devolver erro (página demasiado pesada), repete com páginas mais pequenas."""
+    off, n = 0, 1000
     while True:
         q = {"where": where, "outFields": campos, "returnGeometry": "true" if geom else "false", "outSR": 4326,
-             "f": "geojson", "resultOffset": off, "resultRecordCount": 2000}
+             "f": "geojson", "resultOffset": off, "resultRecordCount": n}
+        if simpl:
+            q["maxAllowableOffset"] = simpl
         if env:
             q.update({"geometry": ",".join("%.5f" % v for v in env), "geometryType": "esriGeometryEnvelope", "inSR": 4326,
                       "spatialRel": "esriSpatialRelIntersects"})
-        d = json.loads(B.get(url + "/query?" + urllib.parse.urlencode(q), 600))
+        txt = B.get(url + "/query?" + urllib.parse.urlencode(q), 600)
+        try:
+            d = json.loads(txt)
+            if "error" in d:
+                raise ValueError(str(d["error"])[:200])
+        except ValueError as e:
+            if n > 25:
+                n = max(25, n // 4)
+                log("ArcGIS: resposta inválida, página reduzida para", n, "-", str(e)[:120], repr(txt[:80]))
+                time.sleep(5)
+                continue
+            raise
         fs = d.get("features", [])
         for f in fs:
             yield f
-        if len(fs) < 2000 and not d.get("exceededTransferLimit"):
+        if not fs or (len(fs) < n and not d.get("exceededTransferLimit")):
             break
         off += len(fs)
 
@@ -67,14 +81,14 @@ def main():
     ca = sys.argv[1].zfill(2)
     os.makedirs(W, exist_ok=True)
     os.makedirs(OUT, exist_ok=True)
-    cas = {f["properties"]["CodINE"]: f for f in arc(EGRN + "/1", campos="NAMEUNIT,CodINE")}
+    cas = {f["properties"]["CodINE"]: f for f in arc(EGRN + "/1", campos="NAMEUNIT,CodINE", simpl=0.0005)}
     if ca not in cas:
         sys.exit("comunidade %s não encontrada: %s" % (ca, sorted(cas)))
     Gca = make_valid(shape(cas[ca]["geometry"]))
     nome_ca = cas[ca]["properties"]["NAMEUNIT"]
     log("Comunidade", ca, nome_ca)
-    provs = [f for f in arc(EGRN + "/2", campos="NAMEUNIT,CodINE") if make_valid(shape(f["geometry"])).representative_point().within(Gca.buffer(0.01))]
-    muns = list(arc(EGRN + "/4", campos="NAMEUNIT,CodINE", env=Gca.bounds))
+    provs = [f for f in arc(EGRN + "/2", campos="NAMEUNIT,CodINE", env=Gca.bounds, simpl=0.0005) if make_valid(shape(f["geometry"])).representative_point().within(Gca.buffer(0.01))]
+    muns = list(arc(EGRN + "/4", campos="NAMEUNIT,CodINE", env=Gca.bounds, simpl=0.0002))
     nome_mun = {m["properties"]["CodINE"]: m["properties"]["NAMEUNIT"] for m in muns}
     log("províncias", [p["properties"]["NAMEUNIT"] for p in provs], "municípios", len(muns))
     # OSM da comunidade
