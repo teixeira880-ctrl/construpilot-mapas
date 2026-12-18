@@ -1,0 +1,1 @@
+window.__tile("27_31",{"b":[{"i":"area/2645011504","t":{"name":"Ayuntamiento de Cuelgamures","building":"yes","amenity":"townhall","addr:street":"Calle España","addr:housenumber":"9"},"r":[1118188,1261869,1118244,1261787,1118378,1261879,1118323,1261960,1118188,1261869]}]});

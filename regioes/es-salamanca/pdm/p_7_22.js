@@ -1,0 +1,1 @@
+window.__pdmT("7_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Barruecopardo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[280292,917931,280111,918079,280000,918083,280000,920000,281459,920000,280292,917931]]}]});

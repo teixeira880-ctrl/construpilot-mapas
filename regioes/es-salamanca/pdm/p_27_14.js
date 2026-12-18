@@ -1,0 +1,1 @@
+window.__pdmT("27_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Pedrosillo de los Aires","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1080000,560000,1080000,600000,1120000,600000,1120000,560000,1080000,560000]]}]});

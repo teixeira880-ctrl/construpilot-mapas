@@ -1,0 +1,1 @@
+window.__pdmT("20_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villarmayor","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[839393,920362,839888,921909,840000,922176,840000,920000,839945,920000,839393,920362]]}]});

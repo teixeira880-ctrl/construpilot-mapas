@@ -1,0 +1,1 @@
+window.__pdmT("6_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Felices de los Gallegos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[240000,680000,240000,720000,280000,720000,280000,680000,240000,680000]]}]});

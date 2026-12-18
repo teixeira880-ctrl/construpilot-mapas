@@ -1,0 +1,1 @@
+window.__pdmT("26_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Candelario","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1070294,119445,1066390,120000,1070988,120000,1070294,119445]]}]});

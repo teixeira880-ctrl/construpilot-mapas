@@ -1,0 +1,1 @@
+window.__tile("16_3",{"b":[{"i":"area/2869268456","t":{"name":"Santuario de la Cruz Bendita","building":"yes","amenity":"place_of_worship"},"r":[651762,120122,651817,119919,652306,120044,652234,120281,651762,120122]}]});

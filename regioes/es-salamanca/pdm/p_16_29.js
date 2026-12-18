@@ -1,0 +1,1 @@
+window.__pdmT("16_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Monleras","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640485,1162990,641124,1162302,641999,1161100,643144,1160000,640000,1160000,640000,1163915,640485,1162990]]}]});

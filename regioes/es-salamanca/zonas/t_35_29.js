@@ -1,0 +1,1 @@
+window.__tile("35_29",{"b":[{"i":"area/2644990642","t":{"name":"Ayuntamiento de Castrillo de la Guareña","building":"yes","amenity":"townhall","addr:street":"Calle Juan Carlos I","addr:housenumber":"2"},"r":[1400302,1188106,1400399,1188019,1400402,1188020,1400449,1188073,1400355,1188158,1400302,1188106]}]});

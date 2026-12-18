@@ -1,0 +1,1 @@
+window.__tile("5_0",{"b":[{"i":"area/2108715786","t":{"name":"Ermita de San Blas","building":"chapel","amenity":"place_of_worship"},"r":[221232,39356,221284,39299,221333,39343,221282,39400,221232,39356]}]});

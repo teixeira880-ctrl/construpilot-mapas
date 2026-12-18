@@ -1,0 +1,1 @@
+window.__tile("9_28",{"b":[{"i":"area/812096812","t":{"name":"El Legado de Enrique","building":"house","building:levels":"3","amenity":"restaurant","addr:street":"Avenida de la Constitución","addr:housenumber":"12-14"},"r":[395891,1159675,395917,1159575,395990,1159594,395961,1159684,395891,1159675]}]});

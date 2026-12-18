@@ -1,0 +1,1 @@
+window.__pdmT("9_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"El Sahugo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[399775,199814,399610,200000,400000,200000,400000,199629,399775,199814]]}]});

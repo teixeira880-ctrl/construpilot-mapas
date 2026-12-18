@@ -1,0 +1,1 @@
+window.__pdmT("10_30",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Pereña de la Ribera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[400351,1200506,400574,1200000,400000,1200000,400000,1201091,400351,1200506]]}]});

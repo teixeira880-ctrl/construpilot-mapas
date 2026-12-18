@@ -1,0 +1,1 @@
+window.__pdmT("39_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Mancera de Abajo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1560557,743418,1560095,741821,1560088,741339,1560206,740785,1560746,740521,1560713,740278,1560000,739600,1560000,743867,1560557,743418]]}]});

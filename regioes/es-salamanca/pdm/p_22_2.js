@@ -1,0 +1,1 @@
+window.__pdmT("22_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"El Cerro","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[919925,118145,916470,119123,913578,120000,920000,120000,920000,118066,919925,118145]]}]});

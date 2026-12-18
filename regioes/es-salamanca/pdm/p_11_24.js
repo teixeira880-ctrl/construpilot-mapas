@@ -1,0 +1,1 @@
+window.__pdmT("11_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vitigudino","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[476505,960085,477352,960735,479212,962386,480000,963240,480000,960000,476470,960000,476505,960085]]}]});

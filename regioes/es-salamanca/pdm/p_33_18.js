@@ -1,0 +1,1 @@
+window.__pdmT("33_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Gajates","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1360000,720421,1360000,720000,1359438,720000,1360000,720421]]}]});

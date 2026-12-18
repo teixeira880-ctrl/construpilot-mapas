@@ -1,0 +1,1 @@
+window.__pdmT("39_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cantaracillo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1562282,798966,1560000,797003,1560000,800000,1562412,800000,1562282,798966]]}]});
