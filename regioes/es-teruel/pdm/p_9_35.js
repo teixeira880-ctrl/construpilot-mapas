@@ -1,0 +1,1 @@
+window.__pdmT("9_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Martín del Río","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[399082,1400150,400000,1400371,400000,1400000,398856,1400000,399082,1400150]]}]});

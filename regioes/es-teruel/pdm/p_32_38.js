@@ -1,0 +1,1 @@
+window.__pdmT("32_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Samper de Calanda","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1280000,1520000,1280000,1560000,1320000,1560000,1320000,1520000,1280000,1520000]]}]});

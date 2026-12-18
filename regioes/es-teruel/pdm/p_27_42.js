@@ -1,0 +1,1 @@
+window.__pdmT("27_42",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Azaila","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1080000,1680000,1080000,1720000,1120000,1720000,1120000,1680000,1080000,1680000]]}]});

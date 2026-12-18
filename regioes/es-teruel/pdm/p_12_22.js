@@ -1,0 +1,1 @@
+window.__pdmT("12_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Torremocha de Jiloca","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[501308,883950,520000,890560,520000,880000,489587,880000,501308,883950]]}]});

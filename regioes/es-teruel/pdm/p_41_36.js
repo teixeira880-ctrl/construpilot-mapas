@@ -1,0 +1,1 @@
+window.__pdmT("41_36",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Mazaleón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1641504,1442190,1657314,1440270,1658554,1440030,1658657,1440000,1640000,1440000,1640000,1442398,1641504,1442190]]}]});

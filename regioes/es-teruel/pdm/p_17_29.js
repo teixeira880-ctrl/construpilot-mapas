@@ -1,0 +1,1 @@
+window.__pdmT("17_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Pancrudo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[682290,1164909,684820,1164949,686470,1164789,687473,1160000,680978,1160000,682290,1164909]]}]});

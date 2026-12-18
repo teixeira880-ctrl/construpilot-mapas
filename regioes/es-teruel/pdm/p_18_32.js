@@ -1,0 +1,1 @@
+window.__pdmT("18_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Huesa del Común","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[720922,1319668,720000,1318320,720000,1320000,721126,1320000,720922,1319668]]}]});

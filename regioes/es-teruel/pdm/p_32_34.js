@@ -1,0 +1,1 @@
+window.__pdmT("32_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alcañiz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1280000,1360000,1280000,1400000,1320000,1400000,1320000,1360000,1280000,1360000]]}]});

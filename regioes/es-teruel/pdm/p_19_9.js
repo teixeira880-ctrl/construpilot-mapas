@@ -1,0 +1,1 @@
+window.__pdmT("19_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sarrión","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[800000,378286,800000,360000,786522,360000,800000,378286]]}]});

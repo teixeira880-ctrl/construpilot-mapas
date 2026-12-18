@@ -1,0 +1,1 @@
+window.__pdmT("8_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Albarracín","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[320708,801131,321978,800251,322242,800000,320000,800000,320000,801701,320708,801131]]}]});

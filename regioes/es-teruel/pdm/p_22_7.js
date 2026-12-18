@@ -1,0 +1,1 @@
+window.__pdmT("22_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Albentosa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[917104,296150,912074,314670,909034,318870,907971,320000,920000,320000,920000,293541,917104,296150]]}]});

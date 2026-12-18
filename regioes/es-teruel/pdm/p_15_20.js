@@ -1,0 +1,1 @@
+window.__pdmT("15_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Camañas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[621548,839890,621489,840000,621583,840000,621548,839890]]}]});

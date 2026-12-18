@@ -1,0 +1,1 @@
+window.__pdmT("34_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castellote","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1362310,999894,1361590,999104,1360880,998634,1360210,998374,1360000,998315,1360000,1000000,1362437,1000000,1362310,999894]]}]});

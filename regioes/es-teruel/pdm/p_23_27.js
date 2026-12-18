@@ -1,0 +1,1 @@
+window.__pdmT("23_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Montalbán","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[926661,1113418,920000,1107214,920000,1120000,930270,1120000,926661,1113418]]}]});

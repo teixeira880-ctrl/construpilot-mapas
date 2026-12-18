@@ -1,0 +1,1 @@
+window.__pdmT("44_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Lledó","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1790833,1324897,1800000,1331101,1800000,1320000,1783211,1320000,1790833,1324897]]}]});

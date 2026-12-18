@@ -1,0 +1,1 @@
+window.__pdmT("23_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Oliete","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[958093,1319667,957285,1320000,959270,1320000,958093,1319667]]}]});

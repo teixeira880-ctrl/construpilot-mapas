@@ -1,0 +1,1 @@
+window.__pdmT("36_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Aguaviva","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1440190,1122043,1441420,1121183,1442621,1120000,1440000,1120000,1440000,1122137,1440190,1122043]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("25_42",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vinaceite","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1024094,1680765,1040000,1690465,1040000,1680000,1023985,1680000,1024094,1680765]]}]});

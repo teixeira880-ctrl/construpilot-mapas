@@ -1,0 +1,1 @@
+window.__pdmT("26_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Pitarque","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1080000,961107,1080000,960000,1077319,960000,1080000,961107]]}]});

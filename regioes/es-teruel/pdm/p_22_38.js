@@ -1,0 +1,1 @@
+window.__pdmT("22_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Muniesa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[917914,1520067,918324,1520000,917870,1520000,917914,1520067]]}]});

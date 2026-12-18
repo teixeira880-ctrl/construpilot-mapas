@@ -1,0 +1,1 @@
+window.__pdmT("31_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Puertomingalvo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1240000,507586,1240000,520000,1259683,520000,1240000,507586]]}]});

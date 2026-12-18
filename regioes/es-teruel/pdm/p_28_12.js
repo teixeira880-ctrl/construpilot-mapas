@@ -1,0 +1,1 @@
+window.__pdmT("28_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Nogueruelas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1123656,499148,1125736,497528,1122795,483938,1122012,480000,1120000,480000,1120000,502777,1123656,499148]]}]});

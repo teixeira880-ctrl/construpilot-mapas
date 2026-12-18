@@ -1,0 +1,1 @@
+window.__pdmT("9_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Monreal del Campo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[398389,1029550,398619,1030350,398799,1031780,395119,1036700,393099,1039270,392567,1040000,400000,1040000,400000,1029644,398389,1029550]]}]});

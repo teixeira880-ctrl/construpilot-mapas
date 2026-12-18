@@ -1,0 +1,1 @@
+window.__pdmT("16_5",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Arcos de las Salinas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[643016,238082,645286,239632,645796,240000,680000,240000,680000,200000,640000,200000,640000,236162,643016,238082]]}]});

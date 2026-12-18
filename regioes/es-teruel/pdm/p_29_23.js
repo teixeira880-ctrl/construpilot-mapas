@@ -1,0 +1,1 @@
+window.__pdmT("29_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tronchón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1199840,932576,1200000,932822,1200000,920000,1192957,920000,1199840,932576]]}]});

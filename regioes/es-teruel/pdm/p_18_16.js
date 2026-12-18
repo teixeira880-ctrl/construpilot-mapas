@@ -1,0 +1,1 @@
+window.__pdmT("18_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Teruel","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[720817,641879,721367,641539,722217,640839,723013,640000,720000,640000,720000,642038,720817,641879]]}]});

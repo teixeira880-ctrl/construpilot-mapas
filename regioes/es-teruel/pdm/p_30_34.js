@@ -1,0 +1,1 @@
+window.__pdmT("30_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Andorra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1200000,1360000,1200000,1400000,1240000,1400000,1240000,1360000,1200000,1360000]]}]});

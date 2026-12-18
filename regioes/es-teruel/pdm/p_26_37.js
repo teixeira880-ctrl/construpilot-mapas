@@ -1,0 +1,1 @@
+window.__pdmT("26_37",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Albalate del Arzobispo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1040000,1480000,1040000,1520000,1080000,1520000,1080000,1480000,1040000,1480000]]}]});
