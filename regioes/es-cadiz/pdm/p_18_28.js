@@ -1,0 +1,1 @@
+window.__pdmT("18_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villamartín","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[759878,1130700,759968,1131410,760000,1131506,760000,1130355,759878,1130700]]}]});

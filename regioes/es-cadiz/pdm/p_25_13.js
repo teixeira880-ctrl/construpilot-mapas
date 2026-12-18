@@ -1,0 +1,1 @@
+window.__pdmT("25_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Jimena de la Frontera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1039266,559618,1040000,558680,1040000,520000,1000000,520000,1000000,560000,1038984,560000,1039266,559618]]}]});

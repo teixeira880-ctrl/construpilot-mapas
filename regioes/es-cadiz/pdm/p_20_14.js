@@ -1,0 +1,1 @@
+window.__pdmT("20_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alcalá de los Gazules","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[800000,560000,800000,600000,840000,600000,840000,560000,800000,560000]]}]});

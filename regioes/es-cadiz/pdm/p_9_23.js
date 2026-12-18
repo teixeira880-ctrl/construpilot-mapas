@@ -1,0 +1,1 @@
+window.__pdmT("9_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Jerez de la Frontera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[360000,920000,360000,960000,400000,960000,400000,920000,360000,920000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("11_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Medina Sidonia","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[440000,560000,440000,600000,480000,600000,480000,560000,440000,560000]]}]});

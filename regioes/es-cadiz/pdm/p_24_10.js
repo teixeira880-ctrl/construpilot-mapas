@@ -1,0 +1,1 @@
+window.__pdmT("24_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castellar de la Frontera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[960000,400000,960000,440000,1000000,440000,1000000,400000,960000,400000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("17_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Arcos de la Frontera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[680000,840000,680000,880000,720000,880000,720000,840000,680000,840000]]}]});
