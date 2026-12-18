@@ -1,0 +1,1 @@
+window.__pdmT("4_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Guils de Cerdanya","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[160381,960458,160723,960389,161178,960230,161486,960000,160000,960000,160000,960475,160381,960458]]}]});

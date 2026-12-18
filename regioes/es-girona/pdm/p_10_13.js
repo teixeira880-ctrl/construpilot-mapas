@@ -1,0 +1,1 @@
+window.__pdmT("10_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Les Llosses","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[406917,555463,400000,549902,400000,560000,408549,560000,406917,555463]]}]});
