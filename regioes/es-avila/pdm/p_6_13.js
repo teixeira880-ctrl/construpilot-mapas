@@ -1,0 +1,1 @@
+window.__pdmT("6_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santa María del Berrocal","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[275117,525061,273457,525121,272627,527511,273517,531881,275947,532721,279627,533621,280000,533844,280000,524529,275117,525061]]}]});

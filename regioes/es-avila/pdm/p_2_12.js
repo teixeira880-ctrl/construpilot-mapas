@@ -1,0 +1,1 @@
+window.__pdmT("2_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Neila de San Miguel","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[113837,482691,114587,483561,116297,485091,117957,486481,120000,490445,120000,480000,110684,480000,113837,482691]]}]});

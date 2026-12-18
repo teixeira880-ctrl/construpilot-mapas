@@ -1,0 +1,1 @@
+window.__pdmT("30_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Peguerinos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1235107,680470,1236067,682050,1237067,684489,1240000,684559,1240000,680000,1234745,680000,1235107,680470]]}]});

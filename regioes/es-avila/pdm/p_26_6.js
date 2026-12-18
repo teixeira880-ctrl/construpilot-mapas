@@ -1,0 +1,1 @@
+window.__pdmT("26_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santa María del Tiétar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1040000,278395,1040000,280000,1041948,280000,1040000,278395]]}]});

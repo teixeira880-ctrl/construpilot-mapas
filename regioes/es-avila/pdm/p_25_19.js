@@ -1,0 +1,1 @@
+window.__pdmT("25_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Berrocalejo de Aragona","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1002036,760440,1004117,760000,1002014,760000,1002036,760440]]}]});

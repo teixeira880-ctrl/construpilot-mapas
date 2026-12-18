@@ -1,0 +1,1 @@
+window.__pdmT("21_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Palacios de Goda","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[861020,1242312,867290,1243782,871350,1243002,873450,1242792,877030,1240652,880000,1242197,880000,1240000,859610,1240000,861020,1242312]]}]});

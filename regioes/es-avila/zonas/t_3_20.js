@@ -1,0 +1,1 @@
+window.__tile("3_20",{"b":[{"i":"area/1578016786","t":{"name":"Residencia de Mayores La Atalaya III","building":"yes","amenity":"social_facility","addr:street":"Calle la Encina","addr:housenumber":"15"},"r":[140748,822473,140904,822381,140983,822513,140827,822605,140748,822473]}]});

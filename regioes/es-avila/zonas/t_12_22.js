@@ -1,0 +1,1 @@
+window.__tile("12_22",{"b":[{"i":"area/1616211626","t":{"name":"Ayuntamiento de Mancera de Abajo","building":"public","amenity":"townhall","addr:street":"Plaza de la Paz","addr:housenumber":"1"},"r":[506285,912839,506301,912766,506305,912768,506323,912697,506438,912717,506403,912856,506391,912852,506387,912881,506287,912869,506292,912840,506285,912839]}]});

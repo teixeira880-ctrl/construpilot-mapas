@@ -1,0 +1,1 @@
+window.__pdmT("29_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santa María del Cubillo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1160167,694240,1160067,693480,1160037,691810,1160117,687740,1160000,685114,1160000,696482,1160167,694240]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("11_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Casas del Puerto","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[476316,567028,479806,567838,480000,567906,480000,560000,473792,560000,476316,567028]]}]});

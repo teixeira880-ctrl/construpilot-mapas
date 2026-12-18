@@ -1,0 +1,1 @@
+window.__pdmT("6_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Navalonguilla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[278368,241334,276287,240000,240000,240000,240000,280000,280000,280000,280000,242492,278368,241334]]}]});

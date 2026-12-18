@@ -1,0 +1,1 @@
+window.__pdmT("13_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cabezas del Villar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[526325,679909,524845,679689,521686,678769,520000,678101,520000,680000,526776,680000,526325,679909]]}]});

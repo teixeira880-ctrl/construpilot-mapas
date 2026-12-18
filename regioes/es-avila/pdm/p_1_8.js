@@ -1,0 +1,1 @@
+window.__pdmT("1_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Puerto Castilla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[79527,320102,80000,320414,80000,320000,79282,320000,79527,320102]]}]});

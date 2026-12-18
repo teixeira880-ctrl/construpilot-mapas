@@ -1,0 +1,1 @@
+window.__pdmT("10_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Navalperal de Tormes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[419576,289560,418706,301200,415237,308800,415066,320000,440000,320000,440000,280000,419725,280000,419576,289560]]}]});

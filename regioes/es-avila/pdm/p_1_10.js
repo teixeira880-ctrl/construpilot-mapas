@@ -1,0 +1,1 @@
+window.__pdmT("1_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Bartolomé de Béjar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[78597,401511,78567,403481,78697,405721,78737,408111,78857,409251,79027,409981,80000,411094,80000,400000,78563,400000,78597,401511]]}]});

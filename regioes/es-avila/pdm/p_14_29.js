@@ -1,0 +1,1 @@
+window.__pdmT("14_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Horcajo de las Torres","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[560607,1196754,562457,1197074,563187,1200000,600000,1200000,600000,1160000,560000,1160000,560000,1197432,560607,1196754]]}]});

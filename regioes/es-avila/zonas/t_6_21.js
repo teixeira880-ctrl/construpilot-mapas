@@ -1,0 +1,1 @@
+window.__tile("6_21",{"b":[{"i":"area/998326710","t":{"name":"Colegio Rural Agrupado Llanogrande","building":"school"},"r":[269034,861548,269274,861498,269286,861566,269045,861617,269034,861548]},{"i":"area/1581655924","t":{"name":"Consultorio local","building":"public","amenity":"doctors"},"r":[266629,860426,266682,860366,266746,860425,266693,860484,266629,860426]}]});
