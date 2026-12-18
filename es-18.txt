@@ -1,0 +1,22 @@
+13:27:21 Comunidade 18 Ciudad Autónoma de Ceuta
+13:27:23 províncias ['Ceuta'] municípios 1
+13:27:23 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+13:27:23 SIU clases de suelo: 4
+13:27:23 === Província Ceuta 51 EPSG:25830
+13:27:23 $ osmium extract -O -b -5.402100,35.850700,-5.258300,35.938000 -o work_es/es-ceuta.osm.pbf osm/spain.osm.pbf
+13:27:48 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-ceuta.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation_
+13:27:49 OSM: edifícios 3043 elementos de contexto 3438 lugares 59
+13:30:03   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:32:22   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:40:17   repetir em 80s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:54:20 Catastro: 52 feeds territoriais
+13:55:30 Catastro: 7611 municípios
+13:55:30 Catastro: província 51, 3 municípios
+13:56:15   Catastro 1/3 municípios (0 edifícios)
+13:56:16 Catastro: 0 edifícios, 0 municípios sem dados, 68239 fora da província
+13:56:17 Microsoft: 1 ficheiros
+13:56:19   MS 1/1 (6532 edifícios)
+13:56:19 Microsoft: 6532 edifícios
+13:56:19 Edifícios montados: 7548 duplicados removidos: 2027 mosaicos: 10
+13:56:21 Província Ceuta edifícios 7548 municípios 1 localidades 59 manchas SIU 60
+13:56:21 FIM Ciudad Autónoma de Ceuta 1
