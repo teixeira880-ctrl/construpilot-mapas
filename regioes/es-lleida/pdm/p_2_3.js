@@ -1,0 +1,1 @@
+window.__pdmT("2_3",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almatret","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[80000,120000,80000,160000,120000,160000,120000,120000,80000,120000]]}]});

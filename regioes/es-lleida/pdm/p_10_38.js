@@ -1,0 +1,1 @@
+window.__pdmT("10_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vilaller","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[439922,1521588,439840,1522114,439823,1522952,439856,1523280,439987,1523625,440000,1523643,440000,1521306,439922,1521588]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("11_40",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vielha e Mijaran","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[440000,1600000,440000,1640000,480000,1640000,480000,1600000,440000,1600000]]}]});

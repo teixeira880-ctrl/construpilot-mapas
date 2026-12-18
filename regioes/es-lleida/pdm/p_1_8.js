@@ -1,0 +1,1 @@
+window.__pdmT("1_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Massalcoreig","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[65186,320053,65688,320507,67048,321829,67154,321917,67501,322139,78143,320724,80000,320518,80000,320000,65122,320000,65186,320053]]}]});

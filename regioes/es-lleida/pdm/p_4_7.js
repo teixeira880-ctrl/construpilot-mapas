@@ -1,0 +1,1 @@
+window.__pdmT("4_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Aitona","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[160000,280000,160000,320000,200000,320000,200000,280000,160000,280000]]}]});

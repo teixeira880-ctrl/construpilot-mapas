@@ -1,0 +1,1 @@
+window.__pdmT("4_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alcarràs","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[160000,440000,160000,480000,200000,480000,200000,440000,160000,440000]]}]});

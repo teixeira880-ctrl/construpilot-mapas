@@ -1,0 +1,1 @@
+window.__tile("20_7",{"b":[{"i":"area/1741000910","t":{"name":"Ajuntament de Forès","building":"public","amenity":"townhall"},"r":[807028,310285,807178,310215,807214,310290,807073,310380,807028,310285]}]});

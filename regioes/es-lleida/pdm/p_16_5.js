@@ -1,0 +1,1 @@
+window.__pdmT("16_5",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tarrés","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[642659,237880,640876,234126,640000,233736,640000,240000,642417,240000,642659,237880]]}]});

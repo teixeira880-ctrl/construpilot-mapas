@@ -1,0 +1,1 @@
+window.__pdmT("14_40",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Naut Aran","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[560000,1600000,560000,1640000,600000,1640000,600000,1600000,560000,1600000]]}]});

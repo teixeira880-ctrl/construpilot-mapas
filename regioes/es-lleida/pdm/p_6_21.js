@@ -1,0 +1,1 @@
+window.__pdmT("6_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Os de Balaguer","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[277537,841892,279524,843307,279587,843758,280000,845987,280000,840000,274964,840000,277537,841892]]}]});

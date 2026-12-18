@@ -1,0 +1,1 @@
+window.__pdmT("19_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vallbona de les Monges","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[760495,305791,760304,305726,760179,305653,760000,305506,760000,306790,760495,305791]]}]});

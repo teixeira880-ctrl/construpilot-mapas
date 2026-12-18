@@ -1,0 +1,1 @@
+window.__pdmT("0_5",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Granja d'Escarp","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[39561,220435,39956,221009,40000,221066,40000,220020,39561,220435]]}]});

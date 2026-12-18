@@ -1,0 +1,1 @@
+window.__pdmT("9_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Bellaguarda","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[360835,119836,360690,119723,360343,119623,360154,119662,360000,119743,360000,120000,360973,120000,360835,119836]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("22_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Talavera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[918241,388700,900419,391378,886629,390472,880000,391556,880000,400000,920000,400000,920000,387703,918241,388700]]}]});

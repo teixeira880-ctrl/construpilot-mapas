@@ -1,0 +1,1 @@
+window.__pdmT("5_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almenar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[203325,674161,204936,680000,240000,680000,240000,640000,200000,640000,200000,671520,203325,674161]]}]});

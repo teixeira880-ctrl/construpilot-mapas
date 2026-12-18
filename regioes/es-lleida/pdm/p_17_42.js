@@ -1,0 +1,1 @@
+window.__pdmT("17_42",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alt Àneu","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[680000,1680000,680000,1720000,720000,1720000,720000,1680000,680000,1680000]]}]});

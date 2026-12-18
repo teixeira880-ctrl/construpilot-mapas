@@ -1,0 +1,1 @@
+window.__pdmT("13_45",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Canejan","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[520399,1800156,520603,1800125,520777,1800064,520860,1800000,520000,1800000,520000,1800176,520399,1800156]]}]});

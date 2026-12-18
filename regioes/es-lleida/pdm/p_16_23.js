@@ -1,0 +1,1 @@
+window.__pdmT("16_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Gavet de la Conca","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640000,920000,640000,960000,680000,960000,680000,920000,640000,920000]]}]});
