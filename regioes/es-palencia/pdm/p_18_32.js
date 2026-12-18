@@ -1,0 +1,1 @@
+window.__pdmT("18_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Brañosera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[722064,1316540,720924,1313430,720204,1311560,720000,1311284,720000,1317295,722064,1316540]]}]});

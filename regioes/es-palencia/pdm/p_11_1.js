@@ -1,0 +1,1 @@
+window.__pdmT("11_1",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cubillas de Cerrato","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[478350,53102,475730,53462,473260,54262,472300,54852,476810,59762,479740,62772,478730,64682,479380,68292,480000,72653,480000,52776,478350,53102]]}]});

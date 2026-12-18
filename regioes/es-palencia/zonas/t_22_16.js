@@ -1,0 +1,1 @@
+window.__tile("22_16",{"b":[{"i":"area/141582978","t":{"name":"Albergue Municipal Arroyo de San Bol","building":"yes","addr:street":"Arroyo de San Bol"},"r":[903695,661970,903840,661939,903860,662036,903715,662067,903695,661970]}]});

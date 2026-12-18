@@ -1,0 +1,1 @@
+window.__pdmT("18_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Astudillo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[724499,523646,724629,522696,724457,520000,720000,520000,720000,527358,724499,523646]]}]});

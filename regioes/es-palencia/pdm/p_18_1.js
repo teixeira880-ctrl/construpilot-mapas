@@ -1,0 +1,1 @@
+window.__pdmT("18_1",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Hérmedes de Cerrato","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[759838,78912,757928,79582,757448,79842,757229,80000,760000,80000,760000,78808,759838,78912]]}]});

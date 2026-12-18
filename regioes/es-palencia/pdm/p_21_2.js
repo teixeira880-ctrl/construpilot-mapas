@@ -1,0 +1,1 @@
+window.__pdmT("21_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castrillo de Don Juan","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[840518,86488,842178,86998,848657,84108,849457,82498,849887,81288,850284,80000,840000,80000,840000,87057,840518,86488]]}]});

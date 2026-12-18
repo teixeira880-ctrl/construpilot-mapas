@@ -1,0 +1,1 @@
+window.__pdmT("6_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Bustillo del Páramo de Carrión","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[268594,722686,270944,726326,271634,727706,272514,731846,275004,736876,277894,740456,279814,743916,280000,744291,280000,720000,268045,720000,268594,722686]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("21_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villodrigo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[840352,461994,840692,459804,840842,457454,844173,454424,842173,449314,840000,450216,840000,462510,840352,461994]]}]});

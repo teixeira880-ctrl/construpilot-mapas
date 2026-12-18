@@ -1,0 +1,1 @@
+window.__pdmT("4_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Velilla del Río Carrión","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[199908,1280022,200000,1280273,200000,1280000,199899,1280000,199908,1280022]]}]});

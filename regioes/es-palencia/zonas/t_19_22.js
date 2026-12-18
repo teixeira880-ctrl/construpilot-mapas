@@ -1,0 +1,1 @@
+window.__tile("19_22",{"b":[{"i":"area/462709772","t":{"name":"Ermita de Santa María Magdalena","building":"church","amenity":"place_of_worship"},"r":[789376,887937,789567,887925,789574,887978,789520,887985,789519,887998,789378,888003,789376,887937]}]});

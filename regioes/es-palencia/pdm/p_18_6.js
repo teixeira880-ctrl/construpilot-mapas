@@ -1,0 +1,1 @@
+window.__pdmT("18_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Baltanás","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[720000,240000,720000,280000,760000,280000,760000,240000,720000,240000]]}]});

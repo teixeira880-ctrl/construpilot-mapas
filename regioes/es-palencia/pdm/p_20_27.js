@@ -1,0 +1,1 @@
+window.__pdmT("20_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Pomar de Valdivia","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[811723,1118601,809073,1118971,806403,1119441,803985,1120000,813044,1120000,811723,1118601]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("17_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alar del Rey","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[680714,1007059,680000,1004590,680000,1007934,680714,1007059]]}]});

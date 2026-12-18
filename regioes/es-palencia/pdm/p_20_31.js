@@ -1,0 +1,1 @@
+window.__pdmT("20_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Aguilar de Campoo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[800067,1255145,800453,1252304,800000,1252022,800000,1255163,800067,1255145]]}]});

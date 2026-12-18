@@ -1,0 +1,1 @@
+window.__pdmT("13_0",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Población de Cerrato","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[521099,39852,520159,39492,520000,39481,520000,40000,521391,40000,521099,39852]]}]});

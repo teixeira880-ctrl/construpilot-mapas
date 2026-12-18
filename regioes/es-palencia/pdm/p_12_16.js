@@ -1,0 +1,1 @@
+window.__pdmT("12_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villalcázar de Sirga","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[480077,662775,480547,661325,482037,659585,481887,658105,480000,656280,480000,662873,480077,662775]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("2_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villarramiel","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[115353,338005,110454,360000,120000,360000,120000,336314,115353,338005]]}]});
