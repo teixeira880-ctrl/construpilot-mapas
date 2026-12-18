@@ -1,0 +1,1 @@
+window.__tile("1_0",{"b":[{"i":"area/997766088","t":{"name":"Cafe Bar Restaurante Los Monteros","building":"house","amenity":"restaurant"},"r":[39989,36169,40086,36098,40151,36187,40054,36258,39989,36169]},{"i":"area/1272180638","t":{"name":"Antigua C.F. Los Villares","building":"ruins"},"r":[69778,24849,69888,24851,69896,25000,69788,25000,69778,24849]}]});

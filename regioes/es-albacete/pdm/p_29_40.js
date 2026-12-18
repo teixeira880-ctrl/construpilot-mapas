@@ -1,0 +1,1 @@
+window.__pdmT("29_40",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villamalea","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1197792,1600207,1200000,1600770,1200000,1600000,1197403,1600000,1197792,1600207]]}]});

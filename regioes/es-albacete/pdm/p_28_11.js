@@ -1,0 +1,1 @@
+window.__pdmT("28_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Hellín","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1120000,440000,1120000,480000,1160000,480000,1160000,440000,1120000,440000]]}]});

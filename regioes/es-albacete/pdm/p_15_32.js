@@ -1,0 +1,1 @@
+window.__pdmT("15_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Roda","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[600000,1280000,600000,1320000,640000,1320000,640000,1280000,600000,1280000]]}]});

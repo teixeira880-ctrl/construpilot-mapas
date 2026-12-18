@@ -1,0 +1,1 @@
+window.__pdmT("7_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"El Bonillo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[280000,1120000,280000,1160000,320000,1160000,320000,1120000,280000,1120000]]}]});

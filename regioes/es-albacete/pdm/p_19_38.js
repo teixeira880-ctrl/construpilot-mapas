@@ -1,0 +1,1 @@
+window.__pdmT("19_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villalgordo del Júcar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[763643,1522816,764103,1522776,763653,1521926,762750,1520000,760000,1520000,760000,1524144,763643,1522816]]}]});

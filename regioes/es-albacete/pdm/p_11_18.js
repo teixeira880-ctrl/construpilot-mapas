@@ -1,0 +1,1 @@
+window.__pdmT("11_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Paterna del Madera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[478555,720085,479425,720095,480000,720212,480000,720000,478094,720000,478555,720085]]}]});

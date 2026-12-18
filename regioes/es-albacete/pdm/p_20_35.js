@@ -1,0 +1,1 @@
+window.__pdmT("20_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tarazona de la Mancha","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[800000,1400000,800000,1440000,840000,1440000,840000,1400000,800000,1400000]]}]});

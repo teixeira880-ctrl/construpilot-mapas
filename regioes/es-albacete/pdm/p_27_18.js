@@ -1,0 +1,1 @@
+window.__pdmT("27_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tobarra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1080000,720000,1080000,760000,1120000,760000,1120000,720000,1080000,720000]]}]});

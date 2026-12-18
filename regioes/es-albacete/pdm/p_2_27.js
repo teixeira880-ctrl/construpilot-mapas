@@ -1,0 +1,1 @@
+window.__pdmT("2_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ossa de Montiel","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[80000,1080000,80000,1120000,120000,1120000,120000,1080000,80000,1080000]]}]});

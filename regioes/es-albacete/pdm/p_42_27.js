@@ -1,0 +1,1 @@
+window.__pdmT("42_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almansa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1683919,1085147,1688331,1085572,1689229,1080000,1680000,1080000,1680000,1084276,1683919,1085147]]}]});

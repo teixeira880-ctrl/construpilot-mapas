@@ -1,0 +1,1 @@
+window.__pdmT("10_3",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Nerpio","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[400000,120000,400000,160000,440000,160000,440000,120000,400000,120000]]}]});

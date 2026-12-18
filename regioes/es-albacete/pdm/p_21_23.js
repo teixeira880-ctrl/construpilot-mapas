@@ -1,0 +1,1 @@
+window.__pdmT("21_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Albacete","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[840000,920000,840000,960000,880000,960000,880000,920000,840000,920000]]}]});

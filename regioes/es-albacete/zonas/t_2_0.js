@@ -1,0 +1,1 @@
+window.__tile("2_0",{"b":[{"i":"area/2030467440","t":{"name":"Caseta forestal de los Pardales","building":"ruins"},"r":[93575,32388,93712,32316,93763,32412,93626,32484,93575,32388]},{"i":"area/2030478888","t":{"name":"Refugio Pico Banderillas","building":"yes"},"r":[107253,32236,107288,32193,107338,32232,107303,32276,107253,32236]}]});

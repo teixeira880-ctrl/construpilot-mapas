@@ -1,0 +1,1 @@
+window.__pdmT("16_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Elche de la Sierra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640000,480000,640000,520000,680000,520000,680000,480000,640000,480000]]}]});

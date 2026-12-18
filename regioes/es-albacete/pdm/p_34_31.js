@@ -1,0 +1,1 @@
+window.__pdmT("34_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alatoz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1361191,1243148,1362462,1240000,1360000,1240000,1360000,1245500,1361191,1243148]]}]});

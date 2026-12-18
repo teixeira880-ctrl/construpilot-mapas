@@ -1,0 +1,1 @@
+window.__pdmT("36_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villa de Ves","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1452249,1311453,1451542,1311153,1440000,1311778,1440000,1320000,1462424,1320000,1452249,1311453]]}]});

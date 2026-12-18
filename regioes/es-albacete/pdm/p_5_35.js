@@ -1,0 +1,1 @@
+window.__pdmT("5_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villarrobledo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[200000,1400000,200000,1440000,240000,1440000,240000,1400000,200000,1400000]]}]});

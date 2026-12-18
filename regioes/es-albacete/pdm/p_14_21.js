@@ -1,0 +1,1 @@
+window.__pdmT("14_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Pedro","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[596766,867904,596426,868484,587880,880000,600000,880000,600000,864398,596766,867904]]}]});

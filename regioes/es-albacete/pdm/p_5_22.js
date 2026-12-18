@@ -1,0 +1,1 @@
+window.__pdmT("5_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alcaraz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[200000,880000,200000,920000,240000,920000,240000,880000,200000,880000]]}]});

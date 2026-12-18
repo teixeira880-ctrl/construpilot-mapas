@@ -1,0 +1,1 @@
+window.__tile("0_2",{"b":[{"i":"area/229341252","t":{"name":"Casa Forestal-Refugio La Tinada del Serval","building":"yes"},"r":[10295,97714,10438,97640,10559,97886,10417,97954,10295,97714]}]});
