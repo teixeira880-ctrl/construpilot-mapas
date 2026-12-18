@@ -1,0 +1,1 @@
+window.__tile("12_3",{"b":[{"i":"area/983889954","t":{"name":"Refugio de Los Cardos","building":"yes","amenity":"shelter"},"r":[487512,152774,487553,152744,487591,152793,487550,152823,487512,152774]}]});

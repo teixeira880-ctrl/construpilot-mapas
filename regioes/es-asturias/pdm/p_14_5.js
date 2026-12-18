@@ -1,0 +1,1 @@
+window.__pdmT("14_5",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cangas del Narcea","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[560000,200000,560000,240000,600000,240000,600000,200000,560000,200000]]}]});

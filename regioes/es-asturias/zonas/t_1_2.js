@@ -1,0 +1,1 @@
+window.__tile("1_2",{"b":[{"i":"area/2749730066","t":{"name":"Capela de San Roque","building":"chapel","amenity":"place_of_worship"},"r":[50646,102526,50692,102522,50696,102559,50650,102564,50646,102526]}]});
