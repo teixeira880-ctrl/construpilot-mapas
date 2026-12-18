@@ -1,0 +1,75 @@
+15:01:10 Comunidade 02 Aragón
+15:01:15 províncias ['Huesca', 'Teruel', 'Zaragoza'] municípios 1443
+15:01:15 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+15:01:34 SIU clases de suelo: 2359
+15:01:34 === Província Huesca 22 EPSG:25830
+15:01:34 $ osmium extract -O -b -0.954200,41.327800,0.791300,42.944500 -o work_es/es-huesca.osm.pbf osm/spain.osm.pbf
+15:01:58 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-huesca.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+15:02:32 OSM: edifícios 158399 elementos de contexto 279520 lugares 22278
+15:02:34 Catastro: 52 feeds territoriais
+15:03:46 Catastro: 7611 municípios
+15:03:46 Catastro: província 22, 202 municípios
+15:03:47   Catastro 1/202 municípios (498 edifícios)
+15:03:54   Catastro 26/202 municípios (21743 edifícios)
+15:05:38   Catastro 51/202 municípios (41579 edifícios)
+15:05:46   Catastro 76/202 municípios (61408 edifícios)
+15:05:59   Catastro 101/202 municípios (85658 edifícios)
+15:06:23   Catastro 126/202 municípios (110609 edifícios)
+15:08:04   Catastro 151/202 municípios (121271 edifícios)
+15:09:27   Catastro 176/202 municípios (136563 edifícios)
+15:09:28   Catastro 201/202 municípios (149184 edifícios)
+15:09:28 Catastro: 156005 edifícios, 13 municípios sem dados, 0 fora da província
+15:09:29 Microsoft: 15 ficheiros
+15:09:30   MS 1/15 (10789 edifícios)
+15:09:36   MS 11/15 (64969 edifícios)
+15:09:42 Microsoft: 162500 edifícios
+15:09:55 Edifícios montados: 399007 duplicados removidos: 77897 mosaicos: 2365
+15:10:08 Província Huesca edifícios 399007 municípios 202 localidades 22278 manchas SIU 3015
+15:10:09 === Província Teruel 44 EPSG:25830
+15:10:09 $ osmium extract -O -b -1.825700,39.826800,0.313400,41.374400 -o work_es/es-teruel.osm.pbf osm/spain.osm.pbf
+15:10:33 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-teruel.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+15:11:01 OSM: edifícios 164955 elementos de contexto 261824 lugares 30082
+15:11:01 Catastro: província 44, 236 municípios
+15:11:03   Catastro 1/236 municípios (261 edifícios)
+15:12:48   Catastro 26/236 municípios (21093 edifícios)
+15:13:21   Catastro 51/236 municípios (40516 edifícios)
+15:15:01   Catastro 76/236 municípios (55773 edifícios)
+15:15:01   Catastro 101/236 municípios (66868 edifícios)
+15:15:02   Catastro 126/236 municípios (80161 edifícios)
+15:15:03   Catastro 151/236 municípios (100907 edifícios)
+15:16:24   Catastro 176/236 municípios (112745 edifícios)
+15:16:37   Catastro 201/236 municípios (126520 edifícios)
+15:16:37   Catastro 226/236 municípios (141032 edifícios)
+15:16:38 Catastro: 157141 edifícios, 14 municípios sem dados, 0 fora da província
+15:16:39 Microsoft: 14 ficheiros
+15:16:40   MS 1/14 (21359 edifícios)
+15:16:49   MS 11/14 (144197 edifícios)
+15:16:51 Microsoft: 161131 edifícios
+15:17:04 Edifícios montados: 398762 duplicados removidos: 84465 mosaicos: 2763
+15:17:17 Província Teruel edifícios 398762 municípios 236 localidades 30082 manchas SIU 2240
+15:17:17 === Província Zaragoza 50 EPSG:25830
+15:17:17 $ osmium extract -O -b -2.193700,40.916200,0.405600,42.764000 -o work_es/es-zaragoza.osm.pbf osm/spain.osm.pbf
+15:17:42 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-zaragoza.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreati
+15:18:25 OSM: edifícios 221884 elementos de contexto 416596 lugares 41689
+15:18:25 Catastro: província 50, 293 municípios
+15:18:28   Catastro 1/293 municípios (443 edifícios)
+15:20:13   Catastro 26/293 municípios (18535 edifícios)
+15:20:15   Catastro 51/293 municípios (33704 edifícios)
+15:20:51   Catastro 76/293 municípios (67044 edifícios)
+15:22:00   Catastro 101/293 municípios (96770 edifícios)
+15:22:01   Catastro 126/293 municípios (117243 edifícios)
+15:22:29   Catastro 151/293 municípios (134397 edifícios)
+15:22:30   Catastro 176/293 municípios (158596 edifícios)
+15:22:31   Catastro 201/293 municípios (173917 edifícios)
+15:22:31   Catastro 226/293 municípios (193686 edifícios)
+15:23:09   Catastro 251/293 municípios (218207 edifícios)
+15:23:31   Catastro 276/293 municípios (230873 edifícios)
+15:23:35 Catastro: 299534 edifícios, 11 municípios sem dados, 0 fora da província
+15:23:36 Microsoft: 23 ficheiros
+15:23:37   MS 1/23 (14304 edifícios)
+15:23:47   MS 11/23 (178898 edifícios)
+15:23:53   MS 21/23 (274259 edifícios)
+15:23:57 Microsoft: 310462 edifícios
+15:24:23 Edifícios montados: 682878 duplicados removidos: 149002 mosaicos: 3928
+15:24:43 Província Zaragoza edifícios 682878 municípios 293 localidades 41689 manchas SIU 4554
+15:24:45 FIM Aragón 3
