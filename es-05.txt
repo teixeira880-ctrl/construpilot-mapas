@@ -1,0 +1,50 @@
+15:27:26 Comunidade 05 Canarias
+15:27:30 províncias ['Las Palmas', 'Santa Cruz de Tenerife'] municípios 88
+15:27:30 OSM já descarregado: osm/canary.osm.pbf 61 MB
+15:28:08 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+15:28:25 SIU clases de suelo: 493
+15:28:25 === Província Las Palmas 35 EPSG:4083
+15:28:25 $ osmium extract -O -b -15.854600,27.714500,-13.315000,29.436400 -o work_es/es-las-palmas.osm.pbf osm/canary.osm.pbf
+15:28:28 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-las-palmas.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recrea
+15:28:48 OSM: edifícios 136756 elementos de contexto 135871 lugares 1777
+15:28:51 Catastro: 52 feeds territoriais
+15:29:58 Catastro: 7611 municípios
+15:29:58 Catastro: província 35, 34 municípios
+15:30:00   Catastro 1/34 municípios (2256 edifícios)
+15:40:24   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35026-TELDE/A.ES.SDGC.BU.35026.zip TimeoutError('The read operation timed out')
+15:40:24   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35020-SAN%20BARTOLOME%20DE%20TIRAJANA/A.ES.SDGC.BU.3 TimeoutError('The read operation timed out')
+15:40:24   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35023-SANTA%20LUCIA%20DE%20TIRAJANA/A.ES.SDGC.BU.350 TimeoutError('The read operation timed out')
+15:40:24   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35025-TEJEDA/A.ES.SDGC.BU.35025.zip TimeoutError('The read operation timed out')
+15:40:24   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35017-LAS%20PALMAS%20DE%20GRAN%20CANARIA/A.ES.SDGC.B TimeoutError('The read operation timed out')
+15:40:24   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35024-TEGUISE/A.ES.SDGC.BU.35024.zip TimeoutError('The read operation timed out')
+15:42:53   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35028-TIAS/A.ES.SDGC.BU.35028.zip URLError(TimeoutError(110, 'Connection timed out'))
+15:45:12   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35028-TIAS/A.ES.SDGC.BU.35028.zip URLError(TimeoutError(110, 'Connection timed out'))
+15:45:58   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35028-TIAS/A.ES.SDGC.BU.35028.zip URLError(ConnectionRefusedError(111, 'Connection refused'))
+15:46:40   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35028-TIAS/A.ES.SDGC.BU.35028.zip URLError(ConnectionResetError(104, 'Connection reset by peer'))
+15:50:3515:50:35   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35023-SANTA%20LUCIA%20DE%20TIRAJANA/A.ES.SDGC.BU.350   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35020-SAN%20BARTOLOME%20DE%20TIRAJANA/A.ES.SDGC.BU.3 TimeoutError('The read operation timed out')
+ TimeoutError('The read operation timed out')
+15:50:35   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35017-LAS%20PALMAS%20DE%20GRAN%20CANARIA/A.ES.SDGC.B TimeoutError('The read operation timed out')
+15:50:35   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35026-TELDE/A.ES.SDGC.BU.35026.zip TimeoutError('The read operation timed out')
+15:50:35   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/35/35027-TEROR/A.ES.SDGC.BU.35027.zip TimeoutError('The read operation timed out')
+16:01:51   Catastro 26/34 municípios (239852 edifícios)
+16:01:54 Catastro: 286587 edifícios, 0 municípios sem dados, 0 fora da província
+16:01:56 Microsoft: 8 ficheiros
+16:01:56   MS 1/8 (432 edifícios)
+16:02:04 Microsoft: 84580 edifícios
+16:02:30 Edifícios montados: 291006 duplicados removidos: 216917 mosaicos: 361
+16:02:38 Província Las Palmas edifícios 291006 municípios 34 localidades 1777 manchas SIU 4238
+16:02:39 === Província Santa Cruz de Tenerife 38 EPSG:4083
+16:02:39 $ osmium extract -O -b -18.181200,27.617700,-16.098600,28.877600 -o work_es/es-santa-cruz-de-tenerife.osm.pbf osm/canary.osm.pbf
+16:02:42 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-santa-cruz-de-tenerife.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=
+16:03:07 OSM: edifícios 177870 elementos de contexto 158831 lugares 3110
+16:03:08 Catastro: província 38, 54 municípios
+16:03:23   Catastro 1/54 municípios (9469 edifícios)
+16:05:02   Catastro 26/54 municípios (174637 edifícios)
+16:05:08   Catastro 51/54 municípios (279535 edifícios)
+16:05:11 Catastro: 313204 edifícios, 2 municípios sem dados, 0 fora da província
+16:05:12 Microsoft: 4 ficheiros
+16:05:16   MS 1/4 (69599 edifícios)
+16:05:19 Microsoft: 90356 edifícios
+16:05:47 Edifícios montados: 331645 duplicados removidos: 249785 mosaicos: 307
+16:05:52 Província Santa Cruz de Tenerife edifícios 331645 municípios 54 localidades 3110 manchas SIU 6113
+16:05:52 FIM Canarias 2
