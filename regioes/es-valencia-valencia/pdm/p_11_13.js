@@ -1,0 +1,1 @@
+window.__pdmT("11_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Teresa de Cofrentes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[467770,520907,468030,521087,469210,521627,474070,523467,480000,526609,480000,520000,467857,520000,467770,520907]]}]});

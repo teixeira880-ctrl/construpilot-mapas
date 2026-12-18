@@ -1,0 +1,1 @@
+window.__pdmT("3_40",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vallanca","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[155628,1600632,157288,1602272,158498,1600922,159376,1600000,154899,1600000,155628,1600632]]}]});

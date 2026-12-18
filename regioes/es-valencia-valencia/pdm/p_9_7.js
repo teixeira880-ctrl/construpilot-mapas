@@ -1,0 +1,1 @@
+window.__pdmT("9_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ayora","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[399439,317018,398617,320000,400000,320000,400000,316839,399439,317018]]}]});

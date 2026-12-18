@@ -1,0 +1,1 @@
+window.__pdmT("3_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Venta del Moro","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[146263,923366,152713,929106,157783,934766,160000,937666,160000,920000,141022,920000,146263,923366]]}]});

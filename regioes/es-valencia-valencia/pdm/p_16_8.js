@@ -1,0 +1,1 @@
+window.__pdmT("16_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Enguera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640000,320000,640000,360000,680000,360000,680000,320000,640000,320000]]}]});

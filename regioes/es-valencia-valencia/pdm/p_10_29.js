@@ -1,0 +1,1 @@
+window.__pdmT("10_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Chelva","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[440000,1168739,440000,1160000,436212,1160000,440000,1168739]]}]});

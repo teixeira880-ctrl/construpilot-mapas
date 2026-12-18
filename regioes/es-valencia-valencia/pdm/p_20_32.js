@@ -1,0 +1,1 @@
+window.__pdmT("20_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alcublas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[808979,1304118,810709,1295322,814658,1280000,800000,1280000,800000,1320000,805929,1320000,808979,1304118]]}]});

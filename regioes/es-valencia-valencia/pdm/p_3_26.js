@@ -1,0 +1,1 @@
+window.__pdmT("3_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Camporrobles","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[134284,1057616,138174,1066366,141814,1077276,143244,1080000,160000,1080000,160000,1040000,129566,1040000,134284,1057616]]}]});

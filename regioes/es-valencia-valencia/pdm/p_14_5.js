@@ -1,0 +1,1 @@
+window.__pdmT("14_5",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"la Font de la Figuera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[594528,212358,592569,220558,591219,228148,595319,236768,594156,240000,600000,240000,600000,200000,595713,200000,594528,212358]]}]});

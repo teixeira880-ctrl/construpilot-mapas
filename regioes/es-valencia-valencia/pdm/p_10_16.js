@@ -1,0 +1,1 @@
+window.__pdmT("10_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cofrentes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[400000,641097,400000,680000,440000,680000,440000,640000,401176,640000,400000,641097]]}]});

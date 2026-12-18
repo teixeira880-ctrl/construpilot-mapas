@@ -1,0 +1,1 @@
+window.__pdmT("9_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ademuz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[360296,1520000,360000,1520000,360000,1520343,360296,1520000]]}]});

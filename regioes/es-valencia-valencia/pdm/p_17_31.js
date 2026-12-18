@@ -1,0 +1,1 @@
+window.__pdmT("17_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Llíria","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[715342,1240415,720000,1244957,720000,1240000,714971,1240000,715342,1240415]]}]});

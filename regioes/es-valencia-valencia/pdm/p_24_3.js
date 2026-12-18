@@ -1,0 +1,1 @@
+window.__pdmT("24_3",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Bocairent","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[965890,125686,966150,123866,966420,120286,966428,120000,960000,120000,960000,125495,965890,125686]]}]});

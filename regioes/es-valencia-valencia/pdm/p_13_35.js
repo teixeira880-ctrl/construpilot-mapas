@@ -1,0 +1,1 @@
+window.__pdmT("13_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Yesa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[526925,1423642,526555,1433432,526109,1440000,560000,1440000,560000,1400000,527232,1400000,526925,1423642]]}]});

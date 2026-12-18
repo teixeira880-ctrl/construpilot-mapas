@@ -1,0 +1,1 @@
+window.__pdmT("9_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Requena","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[360000,800000,360000,840000,400000,840000,400000,800000,360000,800000]]}]});
