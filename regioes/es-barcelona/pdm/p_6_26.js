@@ -1,0 +1,1 @@
+window.__pdmT("6_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Montmajor","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[279952,1071264,280000,1071329,280000,1071227,279952,1071264]]}]});

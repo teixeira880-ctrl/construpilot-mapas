@@ -1,0 +1,1 @@
+window.__pdmT("1_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castellfollit de Riubregós","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[77315,681606,79270,690881,78754,691248,78476,691485,78438,691535,78314,692238,78505,696165,79062,700199,80000,700739,80000,680000,76841,680000,77315,681606]]}]});
