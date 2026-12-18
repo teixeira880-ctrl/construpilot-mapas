@@ -1,0 +1,1 @@
+window.__pdmT("19_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valdeprado del Río","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[762135,242075,762635,241085,763090,240000,760000,240000,760000,244451,762135,242075]]}]});

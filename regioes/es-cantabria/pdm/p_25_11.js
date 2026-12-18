@@ -1,0 +1,1 @@
+window.__pdmT("25_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vega de Pas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1001894,479710,1000884,478300,1000000,477798,1000000,480000,1002181,480000,1001894,479710]]}]});

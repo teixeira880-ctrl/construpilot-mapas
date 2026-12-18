@@ -1,0 +1,1 @@
+window.__pdmT("7_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Val de San Vicente","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[314488,719917,314346,720000,320000,720000,320000,717377,314488,719917]]}]});

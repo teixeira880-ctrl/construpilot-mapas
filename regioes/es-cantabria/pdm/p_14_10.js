@@ -1,0 +1,1 @@
+window.__pdmT("14_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Hermandad de Campoo de Suso","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[560257,435522,560597,436062,560197,439142,560364,440000,600000,440000,600000,400000,560000,400000,560000,435339,560257,435522]]}]});

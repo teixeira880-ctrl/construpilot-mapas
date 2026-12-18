@@ -1,0 +1,1 @@
+window.__tile("12_3",{"b":[{"i":"area/1423730550","t":{"name":"Iglesia de Santa Juliana","building":"church","amenity":"place_of_worship"},"r":[513325,138214,513426,138130,513497,138215,513448,138255,513424,138226,513371,138270,513325,138214]}]});

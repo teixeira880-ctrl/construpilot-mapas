@@ -1,0 +1,1 @@
+window.__pdmT("5_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vega de Liébana","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[225134,359683,224188,360000,225477,360000,225134,359683]]}]});

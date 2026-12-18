@@ -1,0 +1,1 @@
+window.__pdmT("13_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valdeolea","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[559463,176368,559453,177708,558663,178728,559503,180078,560000,181384,560000,175718,559463,176368]]}]});

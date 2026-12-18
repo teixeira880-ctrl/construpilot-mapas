@@ -1,0 +1,1 @@
+window.__pdmT("21_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valderredible","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[852536,280934,852727,281634,854831,280000,852199,280000,852536,280934]]}]});
