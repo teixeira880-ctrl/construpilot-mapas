@@ -1,0 +1,1 @@
+window.__pdmT("18_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ejea de los Caballeros","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[720000,1320000,720000,1360000,760000,1360000,760000,1320000,720000,1320000]]}]});

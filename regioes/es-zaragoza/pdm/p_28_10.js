@@ -1,0 +1,1 @@
+window.__pdmT("28_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almonacid de la Cuba","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1159304,433128,1158574,434958,1157144,437478,1154517,440000,1160000,440000,1160000,432984,1159304,433128]]}]});

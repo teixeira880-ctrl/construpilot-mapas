@@ -1,0 +1,1 @@
+window.__tile("0_50",{"b":[{"i":"area/729019844","t":{"name":"Ermita de Santa Quiteria","building":"chapel","amenity":"place_of_worship"},"r":[38019,2013186,38140,2013172,38145,2013214,38024,2013228,38019,2013186]},{"i":"area/844880148","t":{"name":"Landerren korta","building":"yes"},"r":[32535,2022431,32616,2022349,32827,2022558,32747,2022640,32535,2022431]}]});

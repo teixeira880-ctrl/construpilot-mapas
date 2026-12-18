@@ -1,0 +1,1 @@
+window.__tile("22_5",{"b":[{"i":"area/2414442560","t":{"name":"Ermita de San Bartolomé","building":"yes","amenity":"place_of_worship"},"r":[899525,220844,899539,220717,899725,220721,899675,220871,899525,220844]}]});

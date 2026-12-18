@@ -1,0 +1,1 @@
+window.__pdmT("9_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villarroya de la Sierra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[360000,640000,360000,680000,400000,680000,400000,640000,360000,640000]]}]});

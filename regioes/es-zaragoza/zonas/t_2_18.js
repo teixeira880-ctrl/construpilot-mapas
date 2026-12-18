@@ -1,0 +1,1 @@
+window.__tile("2_18",{"b":[{"i":"area/1084549316","t":{"name":"Ermita de la Virgen de la Mencalilla","building":"chapel","building:levels":"1"},"r":[92253,721229,92355,721181,92377,721223,92450,721197,92479,721252,92310,721331,92253,721229]}]});

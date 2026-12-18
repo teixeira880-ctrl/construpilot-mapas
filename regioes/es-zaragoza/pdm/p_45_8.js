@@ -1,0 +1,1 @@
+window.__pdmT("45_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Caspe","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1800000,320000,1800000,360000,1840000,360000,1840000,320000,1800000,320000]]}]});

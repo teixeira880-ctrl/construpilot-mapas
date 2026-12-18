@@ -1,0 +1,1 @@
+window.__pdmT("29_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Zaragoza","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1160000,680000,1160000,720000,1200000,720000,1200000,680000,1160000,680000]]}]});

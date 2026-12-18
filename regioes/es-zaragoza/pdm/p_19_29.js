@@ -1,0 +1,1 @@
+window.__pdmT("19_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tauste","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[760000,1160000,760000,1200000,800000,1200000,800000,1160000,760000,1160000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("53_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Mequinenza","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2120000,520000,2120000,560000,2160000,560000,2160000,520000,2120000,520000]]}]});

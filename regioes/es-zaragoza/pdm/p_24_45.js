@@ -1,0 +1,1 @@
+window.__pdmT("24_45",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Isuerre","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[965843,1800000,960000,1800000,960000,1800836,965843,1800000]]}]});

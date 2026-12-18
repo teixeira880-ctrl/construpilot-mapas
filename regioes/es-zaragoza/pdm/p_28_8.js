@@ -1,0 +1,1 @@
+window.__pdmT("28_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Moyuela","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1120904,323457,1124098,320000,1120000,320000,1120000,324313,1120904,323457]]}]});

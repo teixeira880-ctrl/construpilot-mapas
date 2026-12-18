@@ -1,0 +1,1 @@
+window.__pdmT("22_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Épila","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[881407,765069,881527,764639,881777,761029,881785,760000,880000,760000,880000,767236,881407,765069]]}]});

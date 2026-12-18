@@ -1,0 +1,1 @@
+window.__pdmT("16_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sádaba","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[679795,1553606,680000,1553889,680000,1553038,679795,1553606]]}]});

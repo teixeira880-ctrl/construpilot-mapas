@@ -1,0 +1,1 @@
+window.__pdmT("8_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ateca","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[323145,484102,322735,484482,320000,488002,320000,520000,360000,520000,360000,480000,326705,480000,323145,484102]]}]});

@@ -1,0 +1,1 @@
+window.__tile("52_40",{"b":[{"i":"area/2000714702","t":{"name":"Ermita de San Marcos","building":"chapel","amenity":"place_of_worship"},"r":[2105203,1604605,2105214,1604543,2105294,1604557,2105284,1604619,2105203,1604605]}]});

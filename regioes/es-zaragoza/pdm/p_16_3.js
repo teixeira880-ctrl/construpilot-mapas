@@ -1,0 +1,1 @@
+window.__pdmT("16_3",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Gallocanta","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[645162,130381,645172,129151,640000,126390,640000,136662,645162,130381]]}]});

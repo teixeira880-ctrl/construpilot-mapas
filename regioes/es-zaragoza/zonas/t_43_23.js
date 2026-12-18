@@ -1,0 +1,1 @@
+window.__tile("43_23",{"b":[{"i":"area/513913418","t":{"name":"Ermita de San Miguel","building":"chapel","amenity":"place_of_worship"},"r":[1727985,927494,1728239,927414,1728290,927603,1728032,927670,1727985,927494]}]});

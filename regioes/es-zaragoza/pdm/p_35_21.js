@@ -1,0 +1,1 @@
+window.__pdmT("35_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Monegrillo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1434127,842952,1434767,845452,1436077,849472,1438277,855582,1440000,860780,1440000,840000,1433632,840000,1434127,842952]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("7_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tarazona","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[313129,1115572,311929,1116222,310339,1118702,309602,1120000,320000,1120000,320000,1105835,313129,1115572]]}]});

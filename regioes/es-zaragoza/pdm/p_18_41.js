@@ -1,0 +1,1 @@
+window.__pdmT("18_41",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castiliscar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[743946,1644476,757806,1653966,758816,1654476,760000,1654959,760000,1640000,742335,1640000,743946,1644476]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("45_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Bujaraloz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1800158,600980,1800720,600000,1800000,600000,1800000,601289,1800158,600980]]}]});

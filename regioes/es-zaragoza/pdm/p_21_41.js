@@ -1,0 +1,1 @@
+window.__pdmT("21_41",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Uncastillo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[853965,1678801,857389,1680000,880000,1680000,880000,1640000,840000,1640000,840000,1680000,853093,1680000,853965,1678801]]}]});

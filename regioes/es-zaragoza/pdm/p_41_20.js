@@ -1,0 +1,1 @@
+window.__pdmT("41_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Almolda","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1674478,800069,1676328,801589,1678878,804359,1680000,805653,1680000,800000,1674419,800000,1674478,800069]]}]});

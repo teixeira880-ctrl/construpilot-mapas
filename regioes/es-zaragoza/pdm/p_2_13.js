@@ -1,0 +1,1 @@
+window.__pdmT("2_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ariza","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[113415,525992,114095,528212,114525,531502,120000,530586,120000,520000,114673,520000,113415,525992]]}]});
