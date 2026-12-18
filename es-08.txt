@@ -1,0 +1,106 @@
+14:18:50 Comunidade 08 Castilla-La Mancha
+14:18:58 províncias ['Albacete', 'Ciudad Real', 'Cuenca', 'Guadalajara', 'Toledo'] municípios 2031
+14:18:58 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+14:19:54 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+14:20:35 SIU clases de suelo: 4205
+14:20:35 === Província Albacete 02 EPSG:25830
+14:20:35 $ osmium extract -O -b -2.902900,38.002500,-0.895800,39.443000 -o work_es/es-albacete.osm.pbf osm/spain.osm.pbf
+14:20:59 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-albacete.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreati
+14:21:24 OSM: edifícios 192678 elementos de contexto 203685 lugares 20567
+14:21:28 Catastro: 52 feeds territoriais
+14:22:46 Catastro: 7611 municípios
+14:22:46 Catastro: província 02, 87 municípios
+14:22:49   Catastro 1/87 municípios (920 edifícios)
+14:24:40   Catastro 26/87 municípios (46837 edifícios)
+14:24:42   Catastro 51/87 municípios (104383 edifícios)
+14:25:07   Catastro 76/87 municípios (156037 edifícios)
+14:25:50 Catastro: 215319 edifícios, 5 municípios sem dados, 0 fora da província
+14:25:51 Microsoft: 14 ficheiros
+14:25:52   MS 1/14 (38543 edifícios)
+14:26:03   MS 11/14 (260259 edifícios)
+14:26:13 Microsoft: 510519 edifícios
+14:26:41 Edifícios montados: 718368 duplicados removidos: 200148 mosaicos: 2958
+14:26:58 Província Albacete edifícios 718368 municípios 87 localidades 20567 manchas SIU 2834
+14:26:59 === Província Ciudad Real 13 EPSG:25830
+14:26:59 $ osmium extract -O -b -5.066900,38.322800,-2.617900,39.596800 -o work_es/es-ciudad-real.osm.pbf osm/spain.osm.pbf
+14:27:22 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-ciudad-real.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recre
+14:27:34 OSM: edifícios 77080 elementos de contexto 105272 lugares 16767
+14:27:34 Catastro: província 13, 102 municípios
+14:27:37   Catastro 1/102 municípios (2182 edifícios)
+14:29:30   Catastro 26/102 municípios (74219 edifícios)
+14:29:35   Catastro 51/102 municípios (144983 edifícios)
+14:30:15   Catastro 76/102 municípios (221635 edifícios)
+14:30:41   Catastro 101/102 municípios (304443 edifícios)
+14:30:41 Catastro: 316853 edifícios, 5 municípios sem dados, 0 fora da província
+14:30:42 Microsoft: 10 ficheiros
+14:30:42   MS 1/10 (26 edifícios)
+14:30:54 Microsoft: 253029 edifícios
+14:31:15 Edifícios montados: 483117 duplicados removidos: 163845 mosaicos: 2623
+14:31:30 Província Ciudad Real edifícios 483117 municípios 102 localidades 16767 manchas SIU 3168
+14:31:31 === Província Cuenca 16 EPSG:25830
+14:31:31 $ osmium extract -O -b -3.190200,39.206700,-1.122400,40.678700 -o work_es/es-cuenca.osm.pbf osm/spain.osm.pbf
+14:31:52 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-cuenca.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+14:32:11 OSM: edifícios 105569 elementos de contexto 180589 lugares 34243
+14:32:11 Catastro: província 16, 238 municípios
+14:32:14   Catastro 1/238 municípios (335 edifícios)
+14:34:00   Catastro 26/238 municípios (16461 edifícios)
+14:35:52   Catastro 51/238 municípios (31180 edifícios)
+14:36:09   Catastro 76/238 municípios (51568 edifícios)
+14:37:36   Catastro 101/238 municípios (69387 edifícios)
+14:37:53   Catastro 126/238 municípios (102414 edifícios)
+14:38:11   Catastro 151/238 municípios (115882 edifícios)
+14:38:32   Catastro 176/238 municípios (145664 edifícios)
+14:38:57   Catastro 201/238 municípios (169175 edifícios)
+14:39:42   Catastro 226/238 municípios (192365 edifícios)
+14:39:43 Catastro: 207816 edifícios, 19 municípios sem dados, 0 fora da província
+14:39:44 Microsoft: 16 ficheiros
+14:39:46   MS 1/16 (36485 edifícios)
+14:39:58   MS 11/16 (268515 edifícios)
+14:40:06 Microsoft: 389280 edifícios
+14:40:29 Edifícios montados: 558494 duplicados removidos: 144171 mosaicos: 3156
+14:40:40 Província Cuenca edifícios 558494 municípios 238 localidades 34243 manchas SIU 2501
+14:40:42 === Província Guadalajara 19 EPSG:25830
+14:40:42 $ osmium extract -O -b -3.561100,40.132500,-1.515600,41.347600 -o work_es/es-guadalajara.osm.pbf osm/spain.osm.pbf
+14:41:05 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-guadalajara.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recre
+14:41:28 OSM: edifícios 159354 elementos de contexto 211130 lugares 35596
+14:41:28 Catastro: província 19, 288 municípios
+14:41:30   Catastro 1/288 municípios (329 edifícios)
+14:43:13   Catastro 26/288 municípios (19737 edifícios)
+14:43:54   Catastro 51/288 municípios (41470 edifícios)
+14:45:10   Catastro 76/288 municípios (60958 edifícios)
+14:45:10   Catastro 101/288 municípios (75517 edifícios)
+14:45:38   Catastro 126/288 municípios (94166 edifícios)
+14:46:03   Catastro 151/288 municípios (107931 edifícios)
+14:46:19   Catastro 176/288 municípios (121794 edifícios)
+14:47:43   Catastro 201/288 municípios (132826 edifícios)
+14:47:43   Catastro 226/288 municípios (148342 edifícios)
+14:47:44   Catastro 251/288 municípios (166311 edifícios)
+14:48:50   Catastro 276/288 municípios (178023 edifícios)
+14:49:05 Catastro: 195029 edifícios, 20 municípios sem dados, 0 fora da província
+14:49:06 Microsoft: 12 ficheiros
+14:49:06   MS 1/12 (2790 edifícios)
+14:49:24   MS 11/12 (412107 edifícios)
+14:49:25 Microsoft: 426443 edifícios
+14:49:47 Edifícios montados: 651464 duplicados removidos: 129362 mosaicos: 2236
+14:49:58 Província Guadalajara edifícios 651464 municípios 288 localidades 35596 manchas SIU 2905
+14:49:58 === Província Toledo 45 EPSG:25830
+14:49:58 $ osmium extract -O -b -5.426100,39.238400,-2.888200,40.338300 -o work_es/es-toledo.osm.pbf osm/spain.osm.pbf
+14:50:21 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-toledo.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+14:50:45 OSM: edifícios 184777 elementos de contexto 249131 lugares 23565
+14:50:45 Catastro: província 45, 204 municípios
+14:50:51   Catastro 1/204 municípios (2255 edifícios)
+14:52:44   Catastro 26/204 municípios (39986 edifícios)
+14:53:04   Catastro 51/204 municípios (89608 edifícios)
+14:53:08   Catastro 76/204 municípios (151281 edifícios)
+14:53:14   Catastro 101/204 municípios (210419 edifícios)
+14:55:02   Catastro 126/204 municípios (269539 edifícios)
+14:55:05   Catastro 151/204 municípios (323586 edifícios)
+14:55:31   Catastro 176/204 municípios (399590 edifícios)
+14:55:54   Catastro 201/204 municípios (457590 edifícios)
+14:55:56 Catastro: 476158 edifícios, 11 municípios sem dados, 0 fora da província
+14:55:56 Microsoft: 9 ficheiros
+14:55:57   MS 1/9 (7045 edifícios)
+14:56:16 Microsoft: 460817 edifícios
+14:56:56 Edifícios montados: 908397 duplicados removidos: 213355 mosaicos: 2292
+14:57:07 Província Toledo edifícios 908397 municípios 204 localidades 23565 manchas SIU 5106
+14:57:08 FIM Castilla-La Mancha 5
