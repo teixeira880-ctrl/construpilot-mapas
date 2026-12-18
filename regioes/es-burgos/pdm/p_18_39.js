@@ -1,0 +1,1 @@
+window.__pdmT("18_39",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Merindad de Cuesta-Urria","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[758258,1600000,760000,1600000,760000,1597457,758258,1600000]]}]});

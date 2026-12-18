@@ -1,0 +1,1 @@
+window.__tile("9_0",{"b":[{"i":"area/2929799576","t":{"name":"Iglesia de Santa Cruz","building":"ruins","amenity":"place_of_worship"},"r":[367920,39392,368101,39364,368122,39431,368048,39446,367934,39459,367920,39392]}]});

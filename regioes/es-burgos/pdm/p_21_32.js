@@ -1,0 +1,1 @@
+window.__pdmT("21_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Briviesca","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[880000,1286116,880000,1280000,876755,1280000,880000,1286116]]}]});

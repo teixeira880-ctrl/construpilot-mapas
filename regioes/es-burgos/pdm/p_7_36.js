@@ -1,0 +1,1 @@
+window.__pdmT("7_36",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Basconcillos del Tozo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[319631,1440209,320000,1441140,320000,1440000,319561,1440000,319631,1440209]]}]});

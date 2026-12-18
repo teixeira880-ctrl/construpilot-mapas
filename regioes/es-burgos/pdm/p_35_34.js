@@ -1,0 +1,1 @@
+window.__pdmT("35_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Condado de Treviño","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1434092,1398749,1433379,1398013,1432912,1398738,1432432,1399419,1431901,1400000,1435114,1400000,1434092,1398749]]}]});

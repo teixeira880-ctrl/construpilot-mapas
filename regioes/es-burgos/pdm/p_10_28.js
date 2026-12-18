@@ -1,0 +1,1 @@
+window.__pdmT("10_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valle de Santibáñez","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[419853,1158009,418783,1159099,418403,1159389,417463,1159829,417170,1160000,424899,1160000,419853,1158009]]}]});

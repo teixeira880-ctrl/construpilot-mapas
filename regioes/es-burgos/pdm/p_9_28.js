@@ -1,0 +1,1 @@
+window.__pdmT("9_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sasamón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[360942,1130050,360302,1128340,360000,1127809,360000,1130400,360942,1130050]]}]});

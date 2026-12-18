@@ -1,0 +1,1 @@
+window.__pdmT("15_47",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Espinosa de los Monteros","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[600884,1918300,601894,1919710,602181,1920000,640000,1920000,640000,1880000,600000,1880000,600000,1917798,600884,1918300]]}]});

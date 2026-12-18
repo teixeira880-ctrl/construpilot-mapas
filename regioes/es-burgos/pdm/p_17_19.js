@@ -1,0 +1,1 @@
+window.__pdmT("17_19",{"p":[{"n":"Suelo no urbanizable (núcleo rural)","c":"SIU","m":"Covarrubias","e":0,"u":1,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[713333,760956,713463,761986,714163,764026,714923,765576,716603,766396,717343,766846,720000,768022,720000,760000,712906,760000,713333,760956]]}]});

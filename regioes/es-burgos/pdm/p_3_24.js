@@ -1,0 +1,1 @@
+window.__pdmT("3_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Pedrosa del Príncipe","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[158698,963275,159008,966515,160000,966283,160000,960000,156785,960000,158698,963275]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("18_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santo Domingo de Silos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[752482,600135,754082,601205,755802,602475,760000,605295,760000,600000,752387,600000,752482,600135]]}]});

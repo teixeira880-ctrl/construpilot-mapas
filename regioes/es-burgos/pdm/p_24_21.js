@@ -1,0 +1,1 @@
+window.__pdmT("24_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Riocavado de la Sierra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[961074,840043,960804,840363,960374,841063,960254,841433,960000,841592,960000,880000,1000000,880000,1000000,840000,961092,840000,961074,840043]]}]});

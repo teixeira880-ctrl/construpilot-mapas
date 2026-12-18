@@ -1,0 +1,1 @@
+window.__pdmT("25_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Hontoria del Pinar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1000000,444958,1000000,480000,1040000,480000,1040000,445204,1034106,440000,1002284,440000,1000000,444958]]}]});

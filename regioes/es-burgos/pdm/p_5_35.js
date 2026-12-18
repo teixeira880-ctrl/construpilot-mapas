@@ -1,0 +1,1 @@
+window.__pdmT("5_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sotresgudo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[201793,1404180,203824,1404500,203888,1402138,205785,1400000,200000,1400000,200000,1404108,201793,1404180]]}]});

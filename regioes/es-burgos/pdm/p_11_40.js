@@ -1,0 +1,1 @@
+window.__pdmT("11_40",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valle de Sedano","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[478775,1607363,478614,1609033,478524,1611293,479895,1613313,480000,1613500,480000,1605573,478775,1607363]]}]});

@@ -1,0 +1,1 @@
+window.__tile("6_4",{"b":[{"i":"area/1373466282","t":{"name":"Iglesia de San Cristóbal","building":"yes","amenity":"place_of_worship"},"r":[260894,197281,260911,197168,261160,197220,261134,197326,260894,197281]}]});

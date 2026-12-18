@@ -1,0 +1,1 @@
+window.__tile("21_26",{"b":[{"i":"area/462776798","t":{"name":"Ermita de Valdefuentes","building":"church","amenity":"place_of_worship"},"r":[855521,1062735,855637,1062731,855640,1062808,855524,1062813,855521,1062735]}]});

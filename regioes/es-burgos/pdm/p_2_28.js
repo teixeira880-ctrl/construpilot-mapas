@@ -1,0 +1,1 @@
+window.__pdmT("2_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Melgar de Fernamental","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[80000,1120000,80000,1160000,120000,1160000,120000,1120000,80000,1120000]]}]});

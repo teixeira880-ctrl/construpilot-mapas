@@ -1,0 +1,1 @@
+window.__pdmT("19_30",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Monasterio de Rodilla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[764167,1212676,765617,1213576,768317,1205846,772437,1200596,772907,1200000,760000,1200000,760000,1210409,764167,1212676]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("10_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Las Quintanillas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[435193,1081439,439583,1083129,440000,1083397,440000,1080000,434785,1080000,435193,1081439]]}]});

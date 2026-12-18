@@ -1,0 +1,1 @@
+window.__tile("26_22",{"b":[{"i":"area/205277194","t":{"name":"Refugio de la Secada o de la Soledad","building":"yes","amenity":"shelter"},"r":[1047798,895002,1047801,894931,1047845,894934,1047842,895004,1047798,895002]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("27_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fresneda de la Sierra Tirón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1080106,1021141,1080736,1020941,1081016,1020781,1081066,1020421,1081086,1018061,1080000,1016693,1080000,1021191,1080106,1021141]]}]});

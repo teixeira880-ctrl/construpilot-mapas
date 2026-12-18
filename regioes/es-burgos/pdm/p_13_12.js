@@ -1,0 +1,1 @@
+window.__pdmT("13_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Oquillas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[559349,485375,559679,486005,560000,485970,560000,480000,558520,480000,559349,485375]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("16_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Madrigal del Monte","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[654153,798817,653393,798057,652903,797667,649483,795797,645743,793847,641693,799697,641454,800000,655106,800000,654153,798817]]}]});

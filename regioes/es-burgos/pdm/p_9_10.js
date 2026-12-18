@@ -1,0 +1,1 @@
+window.__pdmT("9_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Pedrosa de Duero","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[361014,401588,361764,401068,362554,400668,364737,400000,360000,400000,360000,402496,361014,401588]]}]});
