@@ -1,0 +1,1 @@
+window.__pdmT("57_38",{"p":[{"n":"Suelo urbano","c":"SIU","m":"Ciutadella de Menorca","e":0,"u":1,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2319917,1559545,2319878,1559594,2319848,1559774,2319607,1559985,2319579,1560000,2320000,1560000,2320000,1559531,2319917,1559545]]}]});

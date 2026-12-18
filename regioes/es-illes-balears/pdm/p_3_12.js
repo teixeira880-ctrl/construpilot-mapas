@@ -1,0 +1,1 @@
+window.__pdmT("3_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sant Antoni de Portmany","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[159891,492598,159781,492828,159781,493008,159871,493088,159981,493088,160000,493075,160000,492453,159891,492598]]}]});

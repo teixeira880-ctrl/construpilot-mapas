@@ -1,0 +1,1 @@
+window.__pdmT("37_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Mancor de la Vall","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1518672,1321099,1519512,1321339,1520000,1322137,1520000,1320000,1517536,1320000,1518672,1321099]]}]});

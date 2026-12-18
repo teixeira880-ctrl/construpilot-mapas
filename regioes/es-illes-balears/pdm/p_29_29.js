@@ -1,0 +1,1 @@
+window.__pdmT("29_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Calvià","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1177473,1160061,1178273,1160591,1178583,1160931,1181175,1160000,1177418,1160000,1177473,1160061]]}]});
