@@ -1,0 +1,1 @@
+window.__pdmT("26_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cardeña","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1040000,1240000,1040000,1280000,1080000,1280000,1080000,1240000,1040000,1240000]]}]});

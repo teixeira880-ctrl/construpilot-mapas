@@ -1,0 +1,1 @@
+window.__pdmT("16_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santaella","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[641052,360026,640272,361036,640000,361290,640000,400000,680000,400000,680000,360000,641074,360000,641052,360026]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("26_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castro del Río","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1040000,600000,1040000,640000,1080000,640000,1080000,600000,1040000,600000]]}]});

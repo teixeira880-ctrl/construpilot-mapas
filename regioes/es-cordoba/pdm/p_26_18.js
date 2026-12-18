@@ -1,0 +1,1 @@
+window.__pdmT("26_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Córdoba","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1040000,720000,1040000,760000,1080000,760000,1080000,720000,1040000,720000]]}]});

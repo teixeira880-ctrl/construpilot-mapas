@@ -1,0 +1,1 @@
+window.__pdmT("9_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villanueva del Rey","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[360000,1080000,360000,1120000,400000,1120000,400000,1080000,360000,1080000]]}]});

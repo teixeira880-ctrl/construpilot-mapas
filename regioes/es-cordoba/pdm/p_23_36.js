@@ -1,0 +1,1 @@
+window.__pdmT("23_36",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Torrecampo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[959542,1479645,959726,1479322,960000,1479121,960000,1440000,920000,1440000,920000,1480000,959486,1480000,959542,1479645]]}]});

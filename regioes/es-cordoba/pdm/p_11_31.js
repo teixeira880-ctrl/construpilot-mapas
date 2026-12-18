@@ -1,0 +1,1 @@
+window.__pdmT("11_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Belmez","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[440000,1240000,440000,1280000,480000,1280000,480000,1240000,440000,1240000]]}]});

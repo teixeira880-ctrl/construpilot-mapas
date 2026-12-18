@@ -1,0 +1,1 @@
+window.__pdmT("8_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Hornachuelos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[320000,880000,320000,920000,360000,920000,360000,880000,320000,880000]]}]});

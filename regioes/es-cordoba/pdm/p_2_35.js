@@ -1,0 +1,1 @@
+window.__pdmT("2_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fuente Obejuna","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[80000,1400000,80000,1440000,120000,1440000,120000,1400000,80000,1400000]]}]});

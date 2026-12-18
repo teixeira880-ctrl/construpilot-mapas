@@ -1,0 +1,1 @@
+window.__pdmT("31_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valenzuela","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1240258,679518,1240210,679280,1240040,679006,1240000,678952,1240000,680000,1240292,680000,1240258,679518]]}]});

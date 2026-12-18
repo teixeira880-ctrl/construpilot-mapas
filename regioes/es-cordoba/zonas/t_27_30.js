@@ -1,0 +1,1 @@
+window.__tile("27_30",{"b":[{"i":"area/1180578334","t":{"name":"Torre del telégrafo óptico Cerro Zarquilla","building":"ruins","building:levels":"3","start_date":"1846"},"r":[1110472,1231375,1110473,1231315,1110530,1231316,1110529,1231376,1110472,1231375]}]});

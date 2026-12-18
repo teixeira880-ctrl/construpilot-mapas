@@ -1,0 +1,1 @@
+window.__tile("35_27",{"b":[{"i":"area/3102769360","t":{"name":"Viña Arroyo del Gallo","building":"house","building:levels":"2","height":"7.5","addr:street":"Ctra. Alcaparrosa Km 8,2, 23740 Andújar, Jaén"},"r":[1414908,1081486,1415048,1081338,1415129,1081412,1415096,1081446,1415153,1081501,1415040,1081609,1414908,1081486]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("19_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Obejo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[760000,1000000,760000,1040000,800000,1040000,800000,1000000,760000,1000000]]}]});

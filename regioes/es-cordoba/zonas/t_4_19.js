@@ -1,0 +1,1 @@
+window.__tile("4_19",{"b":[{"i":"area/2951954026","t":{"name":"Ermita de Nuestra Señora de las Huertas","building":"yes","amenity":"place_of_worship"},"r":[189056,760965,189126,760810,189186,760838,189118,760994,189056,760965]}]});

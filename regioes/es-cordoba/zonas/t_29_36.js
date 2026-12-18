@@ -1,0 +1,1 @@
+window.__tile("29_36",{"b":[{"i":"area/984188204","t":{"name":"Ermita Nueva de San Isidro","building":"chapel","building:levels":"1","amenity":"place_of_worship"},"r":[1161116,1446124,1161244,1446009,1161320,1446093,1161193,1446208,1161116,1446124]}]});

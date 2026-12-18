@@ -1,0 +1,1 @@
+window.__pdmT("11_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villaviciosa de Córdoba","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[440000,960000,440000,1000000,480000,1000000,480000,960000,440000,960000]]}]});

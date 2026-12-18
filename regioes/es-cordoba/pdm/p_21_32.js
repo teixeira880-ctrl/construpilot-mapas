@@ -1,0 +1,1 @@
+window.__pdmT("21_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villanueva de Córdoba","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[840000,1280000,840000,1320000,880000,1320000,880000,1280000,840000,1280000]]}]});

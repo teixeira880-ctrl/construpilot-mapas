@@ -1,0 +1,1 @@
+window.__tile("3_14",{"b":[{"i":"area/2949540656","t":{"name":"Salón Parroquial Veredón del Acebuchal","building":"church"},"r":[139162,578327,139173,578176,139262,578184,139242,578335,139162,578327]}]});

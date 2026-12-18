@@ -1,0 +1,1 @@
+window.__tile("28_35",{"b":[{"i":"area/1180578336","t":{"name":"Torre del telégrafo óptico Puertoviejo","building":"ruins","building:levels":"1","height":"3","start_date":"1846"},"r":[1149017,1425371,1149064,1425350,1149084,1425394,1149038,1425415,1149017,1425371]}]});

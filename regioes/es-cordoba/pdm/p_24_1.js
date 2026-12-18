@@ -1,0 +1,1 @@
+window.__pdmT("24_1",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Benamejí","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[966227,79652,964887,79002,963597,78212,961037,76263,960000,75616,960000,80000,967227,80000,966227,79652]]}]});

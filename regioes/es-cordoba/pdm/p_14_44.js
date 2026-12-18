@@ -1,0 +1,1 @@
+window.__pdmT("14_44",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"El Viso","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[560319,1763288,562527,1760000,560000,1760000,560000,1763626,560319,1763288]]}]});

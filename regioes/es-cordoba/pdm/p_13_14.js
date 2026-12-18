@@ -1,0 +1,1 @@
+window.__pdmT("13_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fuente Palmera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[525886,560406,527315,560000,525809,560000,525886,560406]]}]});

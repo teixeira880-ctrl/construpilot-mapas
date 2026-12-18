@@ -1,0 +1,1 @@
+window.__pdmT("14_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Espiel","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[560000,1080000,560000,1120000,600000,1120000,600000,1080000,560000,1080000]]}]});

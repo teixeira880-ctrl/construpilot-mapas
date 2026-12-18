@@ -1,0 +1,1 @@
+window.__pdmT("11_36",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Hinojosa del Duque","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[440000,1440000,440000,1480000,480000,1480000,480000,1440000,440000,1440000]]}]});

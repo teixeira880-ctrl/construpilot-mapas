@@ -1,0 +1,1 @@
+window.__pdmT("16_41",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santa Eufemia","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640000,1640000,640000,1680000,680000,1680000,680000,1640000,640000,1640000]]}]});
