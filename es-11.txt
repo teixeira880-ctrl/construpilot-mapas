@@ -1,0 +1,46 @@
+14:00:08 Comunidade 11 Extremadura
+14:00:11 províncias ['Badajoz', 'Cáceres'] municípios 673
+14:00:11 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+14:00:23 SIU clases de suelo: 1743
+14:00:23 === Província Badajoz 06 EPSG:25829
+14:00:23 $ osmium extract -O -b -7.356000,37.921000,-4.627600,39.471800 -o work_es/es-badajoz.osm.pbf osm/spain.osm.pbf
+14:01:00 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-badajoz.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+14:01:46 OSM: edifícios 139956 elementos de contexto 170859 lugares 22724
+14:01:47 Catastro: 52 feeds territoriais
+14:02:42 Catastro: 7611 municípios
+14:02:42 Catastro: província 06, 165 municípios
+14:02:44   Catastro 1/165 municípios (1141 edifícios)
+14:03:11   Catastro 26/165 municípios (81478 edifícios)
+14:03:25   Catastro 51/165 municípios (153607 edifícios)
+14:04:59   Catastro 76/165 municípios (214193 edifícios)
+14:05:24   Catastro 101/165 municípios (298260 edifícios)
+14:05:32   Catastro 126/165 municípios (366151 edifícios)
+14:05:36   Catastro 151/165 municípios (413668 edifícios)
+14:05:46 Catastro: 498875 edifícios, 2 municípios sem dados, 0 fora da província
+14:05:47 Microsoft: 11 ficheiros
+14:05:47   MS 1/11 (284 edifícios)
+14:05:57   MS 11/11 (66677 edifícios)
+14:05:58 Microsoft: 66677 edifícios
+14:07:03 Edifícios montados: 571577 duplicados removidos: 133931 mosaicos: 2825
+14:07:19 Província Badajoz edifícios 571577 municípios 165 localidades 22724 manchas SIU 5457
+14:07:20 === Província Cáceres 10 EPSG:25829
+14:07:20 $ osmium extract -O -b -7.565000,39.011500,-4.932500,40.506600 -o work_es/es-caceres.osm.pbf osm/spain.osm.pbf
+14:07:57 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-caceres.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+14:08:45 OSM: edifícios 119177 elementos de contexto 181053 lugares 26176
+14:08:45 Catastro: província 10, 223 municípios
+14:08:47   Catastro 1/223 municípios (453 edifícios)
+14:10:35   Catastro 26/223 municípios (42625 edifícios)
+14:10:44   Catastro 51/223 municípios (68121 edifícios)
+14:11:06   Catastro 76/223 municípios (102860 edifícios)
+14:11:11   Catastro 101/223 municípios (133621 edifícios)
+14:12:47   Catastro 126/223 municípios (193443 edifícios)
+14:12:59   Catastro 151/223 municípios (230963 edifícios)
+14:13:18   Catastro 176/223 municípios (254575 edifícios)
+14:14:04   Catastro 201/223 municípios (302092 edifícios)
+14:14:09 Catastro: 351806 edifícios, 12 municípios sem dados, 0 fora da província
+14:14:10 Microsoft: 8 ficheiros
+14:14:12   MS 1/8 (8039 edifícios)
+14:14:22 Microsoft: 81205 edifícios
+14:15:10 Edifícios montados: 455087 duplicados removidos: 97101 mosaicos: 2288
+14:15:27 Província Cáceres edifícios 455087 municípios 223 localidades 26176 manchas SIU 5599
+14:15:27 FIM Extremadura 2
