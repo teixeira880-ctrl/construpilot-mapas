@@ -1,0 +1,1 @@
+window.__pdmT("30_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Canalejas de Peñafiel","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1206631,476895,1206001,475565,1204001,477265,1201683,480000,1208695,480000,1206631,476895]]}]});

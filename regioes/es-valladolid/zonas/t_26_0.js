@@ -1,0 +1,1 @@
+window.__tile("26_0",{"b":[{"i":"area/3184963222","t":{"name":"Iglesia del Humilladero","building":"yes","amenity":"place_of_worship"},"r":[1051206,38300,1051304,38297,1051307,38407,1051209,38410,1051206,38300]}]});

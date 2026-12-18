@@ -1,0 +1,1 @@
+window.__pdmT("4_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Pedro de Latarce","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[197021,840085,197195,840116,197565,840086,200000,840394,200000,840000,196701,840000,197021,840085]]}]});

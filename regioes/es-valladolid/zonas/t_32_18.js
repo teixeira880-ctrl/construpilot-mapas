@@ -1,0 +1,1 @@
+window.__tile("32_18",{"b":[{"i":"area/465142958","t":{"name":"Ermita del Santo Cristo del Humilladero","building":"church","amenity":"place_of_worship"},"r":[1316001,759913,1316060,759901,1316081,760004,1316022,760016,1316001,759913]}]});

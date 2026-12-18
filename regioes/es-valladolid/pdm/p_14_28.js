@@ -1,0 +1,1 @@
+window.__pdmT("14_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villafrades de Campos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[565293,1157346,561903,1152465,560000,1150053,560000,1160000,570049,1160000,565293,1157346]]}]});

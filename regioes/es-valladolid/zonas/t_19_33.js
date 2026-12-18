@@ -1,0 +1,1 @@
+window.__tile("19_33",{"b":[{"i":"area/749716284","t":{"name":"Ayuntamiento de Villamuera de la Cueza","building":"yes","amenity":"townhall","addr:street":"Plaza del Ayuntamiento","addr:housenumber":"1"},"r":[767522,1359927,767541,1359870,767670,1359908,767745,1359929,767729,1359976,767723,1359985,767522,1359927]}]});

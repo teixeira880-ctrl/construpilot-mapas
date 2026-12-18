@@ -1,0 +1,1 @@
+window.__pdmT("13_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Medina de Rioseco","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[540293,1000814,542103,1001644,543693,1002674,544563,1002264,546043,1001254,548371,1000000,539056,1000000,540293,1000814]]}]});

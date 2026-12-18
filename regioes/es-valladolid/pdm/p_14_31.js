@@ -1,0 +1,1 @@
+window.__pdmT("14_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Herrín de Campos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[567422,1242526,566297,1240000,560000,1240000,560000,1243549,567422,1242526]]}]});

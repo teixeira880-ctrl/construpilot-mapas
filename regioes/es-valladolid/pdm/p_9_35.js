@@ -1,0 +1,1 @@
+window.__pdmT("9_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Melgar de Arriba","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[400000,1403048,400000,1400000,397679,1400000,400000,1403048]]}]});

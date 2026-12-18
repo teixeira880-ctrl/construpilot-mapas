@@ -1,0 +1,1 @@
+window.__pdmT("14_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Montealegre de Campos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[593254,1000404,594864,1000674,597024,1000944,598104,1000814,600000,1000684,600000,1000000,592550,1000000,593254,1000404]]}]});

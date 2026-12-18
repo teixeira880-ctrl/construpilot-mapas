@@ -1,0 +1,1 @@
+window.__pdmT("19_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Quintanilla de Trigueros","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[767809,960205,769079,960545,771709,960525,773419,960735,775039,960775,777589,960105,777871,960000,767843,960000,767809,960205]]}]});
