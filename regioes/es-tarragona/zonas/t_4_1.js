@@ -1,0 +1,1 @@
+window.__tile("4_1",{"b":[{"i":"area/1982934108","t":{"name":"Casa de Olivos","building":"house","building:levels":"2","addr:street":"Partida la Serra","addr:housenumber":"12"},"r":[167247,57701,167271,57540,167444,57561,167420,57723,167247,57701]}]});

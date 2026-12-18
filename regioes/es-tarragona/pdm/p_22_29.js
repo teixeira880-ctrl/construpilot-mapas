@@ -1,0 +1,1 @@
+window.__pdmT("22_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Passanant i Belltall","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[910247,1160154,910313,1160316,911889,1163577,914510,1163744,920000,1165715,920000,1160000,910646,1160000,910247,1160154]]}]});

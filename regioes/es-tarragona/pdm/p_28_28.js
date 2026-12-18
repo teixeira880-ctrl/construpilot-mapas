@@ -1,0 +1,1 @@
+window.__pdmT("28_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santa Coloma de Queralt","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1146519,1159411,1146004,1155596,1145999,1155425,1135872,1157853,1126942,1149698,1120000,1151608,1120000,1160000,1146487,1160000,1146519,1159411]]}]});

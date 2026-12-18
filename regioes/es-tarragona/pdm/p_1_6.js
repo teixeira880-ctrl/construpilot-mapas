@@ -1,0 +1,1 @@
+window.__pdmT("1_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Sénia","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[73583,279755,73378,279469,72909,279122,72439,279286,72072,279551,71704,279878,71616,280000,73720,280000,73583,279755]]}]});
