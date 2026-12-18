@@ -90,24 +90,42 @@ SEM_CATASTRO = {"31", "01", "20", "48"}  # Navarra e País Basco têm cadastro p
 
 
 def catastro_zips():
-    """Lista {código catastral do município (5 dígitos): url do zip} a partir dos feeds ATOM oficiais."""
+    """Lista {código catastral do município (5 dígitos): url do zip} a partir dos feeds ATOM oficiais.
+    Só fica em memória quando a lista veio completa (um feed que falhou volta a ser pedido)."""
     global _CAT_ZIPS
     if _CAT_ZIPS is not None:
         return _CAT_ZIPS
-    _CAT_ZIPS = {}
-    top = B.get(CAT + "ES.SDGC.BU.atom.xml", 300).decode("utf-8", "ignore")
+    zs, falhou = {}, False
+    top = None
+    for i in range(5):
+        try:
+            top = B.get(CAT + "ES.SDGC.BU.atom.xml", 300).decode("utf-8", "ignore")
+            break
+        except Exception as e:
+            log("Catastro: índice falhou, nova tentativa", repr(e)[:100])
+            time.sleep(30 * (i + 1))
+    if top is None:
+        raise RuntimeError("índice do Catastro indisponível")
     feeds = sorted(set(re.findall(r'href="(https?://[^"]+/ES\.SDGC\.bu\.atom_\d+\.xml)"', top, re.I)))
     log("Catastro: %d feeds territoriais" % len(feeds))
     for u in feeds:
-        try:
-            t = B.get(u.replace("http://", "https://"), 300).decode("utf-8", "ignore")
-        except Exception as e:
-            log("Catastro: feed falhou", u, repr(e)[:100])
+        t = None
+        for i in range(4):
+            try:
+                t = B.get(u.replace("http://", "https://"), 300).decode("utf-8", "ignore")
+                break
+            except Exception as e:
+                log("Catastro: feed falhou", u, repr(e)[:100])
+                time.sleep(20 * (i + 1))
+        if t is None:
+            falhou = True
             continue
         for z in set(re.findall(r'href="(https?://[^"]+/A\.ES\.SDGC\.BU\.(\d{5})\.zip)"', t, re.I)):
-            _CAT_ZIPS[z[1]] = urllib.parse.quote(z[0].replace("http://", "https://"), safe=":/%")  # nomes com espaços
-    log("Catastro: %d municípios" % len(_CAT_ZIPS))
-    return _CAT_ZIPS
+            zs[z[1]] = urllib.parse.quote(z[0].replace("http://", "https://"), safe=":/%")  # nomes com espaços
+    log("Catastro: %d municípios" % len(zs))
+    if not falhou:
+        _CAT_ZIPS = zs
+    return zs
 
 
 def _cat_mun(cod, url, pasta):
@@ -160,13 +178,16 @@ def _cat_mun(cod, url, pasta):
     return out
 
 
-def catastro(spK, cod_prov):
+def catastro(spK, cod_prov, Gll=None):
     """Edifícios oficiais do Catastro da província para o spool spK (mesmo formato do Microsoft)."""
     if cod_prov in SEM_CATASTRO:
         log("Catastro: província %s fora do Catastro comum (cadastro foral)" % cod_prov)
         return 0
     from concurrent.futures import ThreadPoolExecutor
-    from shapely.geometry import Polygon
+    from shapely.geometry import shape as _shape
+    from shapely.prepared import prep
+    dentro = prep(Gll.buffer(0.005)) if Gll is not None else None  # só edifícios dentro da província
+    fora = 0
     zs = {c: u for c, u in catastro_zips().items() if c.startswith(cod_prov)}
     pasta = os.path.join(W, "cat")
     os.makedirs(pasta, exist_ok=True)
@@ -179,6 +200,13 @@ def catastro(spK, cod_prov):
             for g, fl in res:
                 if not g or g.get("type") not in ("Polygon", "MultiPolygon"):
                     continue
+                if dentro is not None:
+                    try:
+                        if not dentro.contains(_shape(g).representative_point()):
+                            fora += 1
+                            continue
+                    except Exception:
+                        continue
                 try:
                     G = make_valid(B.proj_geom(g))
                 except Exception:
@@ -196,7 +224,7 @@ def catastro(spK, cod_prov):
             if k % 25 == 0:
                 log("  Catastro %d/%d municípios (%d edifícios)" % (k + 1, len(zs), n))
     spK.flush()
-    log("Catastro: %d edifícios, %d municípios sem dados" % (n, falhas))
+    log("Catastro: %d edifícios, %d municípios sem dados, %d fora da província" % (n, falhas, fora))
     return n
 
 
@@ -260,7 +288,7 @@ def main():
             la0 = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * (y + 1) / n))))
             return lo1 > bb[0] and lo0 < bb[2] and la1 > bb[1] and la0 < bb[3]
         try:
-            catastro(spK, cod)
+            catastro(spK, cod, Gll)
         except Exception as e:
             log("ERRO Catastro", repr(e)[:150])
         try:
