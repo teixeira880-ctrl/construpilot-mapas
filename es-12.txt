@@ -1,0 +1,71 @@
+13:27:07 Comunidade 12 Galicia
+13:27:29 províncias ['A Coruña', 'Lugo', 'Ourense', 'Pontevedra'] municípios 360
+13:27:29 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+13:28:10 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+13:28:54 SIU clases de suelo: 1374
+13:28:55 === Província A Coruña 15 EPSG:25829
+13:28:55 $ osmium extract -O -b -9.321500,42.439000,-7.641800,43.812400 -o work_es/es-a-coruna.osm.pbf osm/spain.osm.pbf
+13:29:33 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-a-coruna.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreati
+13:30:59 OSM: edifícios 308906 elementos de contexto 307247 lugares 54848
+13:33:14   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:35:33   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:43:28   repetir em 80s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:53:17 Catastro: 52 feeds territoriais
+13:54:13 Catastro: 7611 municípios
+13:54:13 Catastro: província 15, 94 municípios
+13:54:23   Catastro 1/94 municípios (6516 edifícios)
+13:56:19   Catastro 26/94 municípios (130576 edifícios)
+13:57:21   Catastro 51/94 municípios (229996 edifícios)
+13:58:45   Catastro 76/94 municípios (386501 edifícios)
+13:59:22 Catastro: 464257 edifícios, 11 municípios sem dados, 1 fora da província
+13:59:23 Microsoft: 13 ficheiros
+13:59:24   MS 1/13 (3208 edifícios)
+14:00:43   MS 11/13 (965174 edifícios)
+14:00:55 Microsoft: 1096638 edifícios
+14:03:55 Edifícios montados: 1319523 duplicados removidos: 550278 mosaicos: 1492
+14:04:03 Província A Coruña edifícios 1319523 municípios 93 localidades 54848 manchas SIU 14436
+14:04:04 === Província Lugo 27 EPSG:25829
+14:04:04 $ osmium extract -O -b -8.019700,42.305700,-6.794100,43.781600 -o work_es/es-lugo.osm.pbf osm/spain.osm.pbf
+14:04:41 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-lugo.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation_g
+14:05:24 OSM: edifícios 92890 elementos de contexto 182235 lugares 41168
+14:05:24 Catastro: província 27, 67 municípios
+14:05:31   Catastro 1/67 municípios (4211 edifícios)
+14:05:56   Catastro 26/67 municípios (122106 edifícios)
+14:07:41   Catastro 51/67 municípios (216972 edifícios)
+14:08:10 Catastro: 305402 edifícios, 3 municípios sem dados, 0 fora da província
+14:08:11 Microsoft: 11 ficheiros
+14:08:13   MS 1/11 (20301 edifícios)
+14:09:12   MS 11/11 (690210 edifícios)
+14:09:12 Microsoft: 690210 edifícios
+14:10:48 Edifícios montados: 896801 duplicados removidos: 191701 mosaicos: 1810
+14:10:56 Província Lugo edifícios 896801 municípios 67 localidades 41168 manchas SIU 8060
+14:10:56 === Província Ourense 32 EPSG:25829
+14:10:56 $ osmium extract -O -b -8.386300,41.787200,-6.714000,42.598600 -o work_es/es-ourense.osm.pbf osm/spain.osm.pbf
+14:11:33 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-ourense.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+14:12:03 OSM: edifícios 59448 elementos de contexto 123106 lugares 28835
+14:12:03 Catastro: província 32, 92 municípios
+14:12:16   Catastro 1/92 municípios (8753 edifícios)
+14:14:06   Catastro 26/92 municípios (81160 edifícios)
+14:14:56   Catastro 51/92 municípios (152584 edifícios)
+14:15:57   Catastro 76/92 municípios (218970 edifícios)
+14:16:27 Catastro: 290021 edifícios, 8 municípios sem dados, 0 fora da província
+14:16:28 Microsoft: 9 ficheiros
+14:16:31   MS 1/9 (39030 edifícios)
+14:16:59 Microsoft: 341876 edifícios
+14:18:06 Edifícios montados: 561141 duplicados removidos: 130204 mosaicos: 1279
+14:18:12 Província Ourense edifícios 561141 municípios 92 localidades 28835 manchas SIU 5503
+14:18:13 === Província Pontevedra 36 EPSG:25829
+14:18:13 $ osmium extract -O -b -8.969300,41.845100,-7.841400,42.880100 -o work_es/es-pontevedra.osm.pbf osm/spain.osm.pbf
+14:18:50 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-pontevedra.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recrea
+14:19:51 OSM: edifícios 158762 elementos de contexto 250788 lugares 34256
+14:19:51 Catastro: província 36, 58 municípios
+14:19:58   Catastro 1/58 municípios (3558 edifícios)
+14:22:00   Catastro 26/58 municípios (135167 edifícios)
+14:23:18   Catastro 51/58 municípios (259937 edifícios)
+14:23:26 Catastro: 318718 edifícios, 6 municípios sem dados, 0 fora da província
+14:23:27 Microsoft: 6 ficheiros
+14:23:41   MS 1/6 (186803 edifícios)
+14:24:25 Microsoft: 733415 edifícios
+14:26:28 Edifícios montados: 863502 duplicados removidos: 347393 mosaicos: 833
+14:26:33 Província Pontevedra edifícios 863502 municípios 61 localidades 34256 manchas SIU 9259
+14:26:33 FIM Galicia 4
