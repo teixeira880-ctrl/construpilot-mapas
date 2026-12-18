@@ -1,0 +1,1 @@
+window.__pdmT("20_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cañamares","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[828917,1359625,828424,1360000,829490,1360000,828917,1359625]]}]});

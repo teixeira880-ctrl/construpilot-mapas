@@ -1,0 +1,1 @@
+window.__pdmT("29_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Campillo de Altobuey","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1197975,561645,1198975,562815,1200000,563814,1200000,560000,1196374,560000,1197975,561645]]}]});

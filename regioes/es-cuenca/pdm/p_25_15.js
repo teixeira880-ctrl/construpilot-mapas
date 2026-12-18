@@ -1,0 +1,1 @@
+window.__pdmT("25_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Barchín del Hoyo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1032254,620205,1032574,620146,1040000,622288,1040000,600000,1021682,600000,1032254,620205]]}]});

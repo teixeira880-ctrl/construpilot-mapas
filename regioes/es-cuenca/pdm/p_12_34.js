@@ -1,0 +1,1 @@
+window.__pdmT("12_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villalba del Rey","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[487037,1360987,488059,1360000,480000,1360000,480000,1361442,487037,1360987]]}]});

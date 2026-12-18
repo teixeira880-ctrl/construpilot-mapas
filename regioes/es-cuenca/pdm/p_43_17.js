@@ -1,0 +1,1 @@
+window.__pdmT("43_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Talayuelas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1722784,714255,1720000,707310,1720000,720000,1727589,720000,1722784,714255]]}]});

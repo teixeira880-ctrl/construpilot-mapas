@@ -1,0 +1,1 @@
+window.__pdmT("19_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"El Pozuelo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[799827,1545765,799667,1546665,794477,1555775,795924,1557330,797476,1560000,800000,1560000,800000,1545202,799827,1545765]]}]});

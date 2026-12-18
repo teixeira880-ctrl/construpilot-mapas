@@ -1,0 +1,1 @@
+window.__pdmT("24_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Zarzuela","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[960907,1240485,960970,1240000,960000,1240000,960000,1241175,960907,1240485]]}]});

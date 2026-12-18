@@ -1,0 +1,1 @@
+window.__pdmT("19_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vara de Rey","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[760041,284464,760000,284489,760000,320000,800000,320000,800000,280000,760000,280000,760000,284393,760041,284464]]}]});

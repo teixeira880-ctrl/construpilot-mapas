@@ -1,0 +1,1 @@
+window.__pdmT("16_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Pedro Palmiches","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[679748,1395726,679648,1396096,679558,1397366,679674,1400000,680000,1400000,680000,1395205,679748,1395726]]}]});

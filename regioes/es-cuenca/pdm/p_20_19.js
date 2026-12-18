@@ -1,0 +1,1 @@
+window.__pdmT("20_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Lorenzo de la Parrilla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[800733,763281,801192,763346,802415,763346,807914,760346,810321,760000,800000,760000,800000,762965,800733,763281]]}]});

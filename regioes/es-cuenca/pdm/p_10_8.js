@@ -1,0 +1,1 @@
+window.__pdmT("10_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Las Pedroñeras","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[440000,320604,440000,320000,439383,320000,440000,320604]]}]});

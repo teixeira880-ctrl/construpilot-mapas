@@ -1,0 +1,1 @@
+window.__pdmT("42_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Aliaguilla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1690094,597836,1685194,589126,1681704,583386,1680000,580803,1680000,600000,1689020,600000,1690094,597836]]}]});

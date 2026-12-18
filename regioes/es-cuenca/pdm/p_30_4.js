@@ -1,0 +1,1 @@
+window.__pdmT("30_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villagarcía del Llano","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1200000,160000,1200000,200000,1240000,200000,1240000,160000,1200000,160000]]}]});

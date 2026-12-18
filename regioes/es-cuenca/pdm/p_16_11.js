@@ -1,0 +1,1 @@
+window.__pdmT("16_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villar de la Encina","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640800,478177,641480,477017,641800,476377,641130,475507,640000,474251,640000,479440,640800,478177]]}]});

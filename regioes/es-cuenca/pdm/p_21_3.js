@@ -1,0 +1,1 @@
+window.__pdmT("21_3",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Casas de Haro","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[840000,120000,840000,160000,880000,160000,880000,120000,840000,120000]]}]});

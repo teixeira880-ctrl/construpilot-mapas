@@ -1,0 +1,1 @@
+window.__pdmT("14_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Salmeroncillos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[599168,1521596,600000,1522435,600000,1520000,597911,1520000,599168,1521596]]}]});

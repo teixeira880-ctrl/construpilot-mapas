@@ -1,0 +1,1 @@
+window.__pdmT("8_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Mota del Cuervo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[320000,240000,320000,280000,360000,280000,360000,240000,320000,240000]]}]});

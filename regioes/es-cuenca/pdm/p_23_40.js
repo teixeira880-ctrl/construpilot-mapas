@@ -1,0 +1,1 @@
+window.__pdmT("23_40",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Carrascosa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[923498,1605305,926367,1600000,920000,1600000,920000,1607659,923498,1605305]]}]});

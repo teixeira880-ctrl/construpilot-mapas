@@ -1,0 +1,1 @@
+window.__pdmT("23_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cuenca","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[920000,1040000,920000,1080000,960000,1080000,960000,1040000,920000,1040000]]}]});

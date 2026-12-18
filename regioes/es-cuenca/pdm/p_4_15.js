@@ -1,0 +1,1 @@
+window.__pdmT("4_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villamayor de Santiago","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[199511,611894,197708,617099,195637,623529,192124,634324,191371,637179,191330,637989,190821,640000,200000,640000,200000,610406,199511,611894]]}]});

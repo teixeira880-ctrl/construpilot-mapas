@@ -1,0 +1,1 @@
+window.__pdmT("26_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Pozorrubielos de la Mancha","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1079374,400626,1080000,401257,1080000,400000,1078810,400000,1079374,400626]]}]});

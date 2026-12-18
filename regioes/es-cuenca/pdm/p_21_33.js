@@ -1,0 +1,1 @@
+window.__pdmT("21_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sotorribas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[846507,1320085,850577,1326695,870737,1326155,876287,1325945,880000,1325886,880000,1320000,846457,1320000,846507,1320085]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("31_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Carboneras de Guadazaón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1241186,843655,1245106,845135,1250606,846615,1255048,840000,1240000,840000,1240000,843331,1241186,843655]]}]});

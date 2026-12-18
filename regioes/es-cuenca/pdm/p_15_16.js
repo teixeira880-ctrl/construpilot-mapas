@@ -1,0 +1,1 @@
+window.__pdmT("15_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villar de Cañas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[600000,670575,600000,680000,606167,680000,600000,670575]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("17_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villar de Olalla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[714483,871877,711183,878247,709228,880000,720000,880000,720000,861296,714483,871877]]}]});

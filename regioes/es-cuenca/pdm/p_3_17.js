@@ -1,0 +1,1 @@
+window.__pdmT("3_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Horcajo de Santiago","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[155630,709550,155270,710800,153910,717690,153650,718560,153092,720000,160000,720000,160000,700296,155630,709550]]}]});

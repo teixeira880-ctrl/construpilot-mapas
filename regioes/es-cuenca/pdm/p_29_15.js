@@ -1,0 +1,1 @@
+window.__pdmT("29_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Paracuellos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1183595,614165,1186016,640000,1200000,640000,1200000,601572,1183595,614165]]}]});
