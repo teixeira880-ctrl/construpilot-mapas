@@ -1,0 +1,1 @@
+window.__pdmT("6_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"O Irixo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[265383,880444,265985,880847,266619,881073,267474,881013,270018,880000,265029,880000,265383,880444]]}]});

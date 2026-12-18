@@ -1,0 +1,1 @@
+window.__pdmT("33_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Rubiá","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1321412,798942,1320834,797629,1320000,795008,1320000,800000,1321643,800000,1321412,798942]]}]});

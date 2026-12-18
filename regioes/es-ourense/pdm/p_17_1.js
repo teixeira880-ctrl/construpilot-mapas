@@ -1,0 +1,1 @@
+window.__pdmT("17_1",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Oímbra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[704216,78540,702650,79553,699867,79892,695897,79885,694806,80000,707058,80000,704216,78540]]}]});

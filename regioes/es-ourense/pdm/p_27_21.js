@@ -1,0 +1,1 @@
+window.__pdmT("27_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vilamartín de Valdeorras","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1120000,840775,1120000,840000,1117264,840000,1120000,840775]]}]});

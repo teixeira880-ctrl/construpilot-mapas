@@ -1,0 +1,1 @@
+window.__tile("12_23",{"b":[{"i":"area/379451066","t":{"name":"Igrexa de San Salvador de Brigos","building":"church","amenity":"place_of_worship"},"r":[509010,928043,509138,928001,509168,928093,509127,928106,509121,928088,509034,928116,509010,928043]}]});

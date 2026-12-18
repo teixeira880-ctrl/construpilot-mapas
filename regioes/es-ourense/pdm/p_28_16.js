@@ -1,0 +1,1 @@
+window.__pdmT("28_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"O Barco de Valdeorras","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1151293,676952,1145684,680000,1160000,680000,1160000,674428,1151293,676952]]}]});

@@ -1,0 +1,1 @@
+window.__tile("24_10",{"b":[{"i":"area/2355760192","t":{"name":"Capela de San Xoán de Hedrada","building":"chapel","amenity":"place_of_worship"},"r":[978538,438882,978567,438837,978625,438875,978596,438920,978538,438882]}]});

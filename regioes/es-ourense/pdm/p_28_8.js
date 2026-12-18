@@ -1,0 +1,1 @@
+window.__pdmT("28_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"A Gudiña","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1125382,345149,1122076,338197,1120000,334087,1120000,360000,1126359,360000,1125382,345149]]}]});

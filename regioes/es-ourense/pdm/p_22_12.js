@@ -1,0 +1,1 @@
+window.__pdmT("22_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Manzaneda","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[918615,519699,918456,520000,920000,520000,920000,519014,918615,519699]]}]});

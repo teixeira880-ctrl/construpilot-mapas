@@ -1,0 +1,1 @@
+window.__tile("9_23",{"b":[{"i":"area/3147863014","t":{"name":"Capela de Santa Cruz de Pereira","building":"chapel","amenity":"place_of_worship"},"r":[387137,920590,387141,920536,387226,920542,387222,920596,387137,920590]}]});

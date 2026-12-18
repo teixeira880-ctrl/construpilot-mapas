@@ -1,0 +1,1 @@
+window.__pdmT("12_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Calvos de Randín","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[480996,119650,480814,119107,480000,117330,480000,120000,480972,120000,480996,119650]]}]});

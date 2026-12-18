@@ -1,0 +1,1 @@
+window.__pdmT("16_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Nogueira de Ramuín","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640315,720795,641483,720514,643075,720000,640000,720000,640000,720902,640315,720795]]}]});

@@ -1,0 +1,1 @@
+window.__tile("7_23",{"b":[{"i":"area/2787800446","t":{"name":"Igrexa de San Remixio das Maceiras","building":"church","amenity":"place_of_worship"},"r":[290852,923191,290870,923135,290989,923175,290958,923269,290897,923249,290910,923210,290852,923191]}]});

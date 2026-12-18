@@ -1,0 +1,1 @@
+window.__tile("25_19",{"b":[{"i":"area/2436663750","t":{"name":"Capela de Santa Bárbara","building":"chapel","amenity":"place_of_worship"},"r":[1038133,779237,1038259,779223,1038266,779284,1038140,779298,1038133,779237]}]});

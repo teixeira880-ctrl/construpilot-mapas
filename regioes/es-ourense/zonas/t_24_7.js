@@ -1,0 +1,1 @@
+window.__tile("24_7",{"b":[{"i":"area/1736296258","t":{"name":"Igrexa de San Lucas de Parada da Serra","building":"church","amenity":"place_of_worship"},"r":[970869,316468,970922,316436,970976,316525,970960,316537,970983,316574,970959,316600,970924,316561,970869,316468]}]});

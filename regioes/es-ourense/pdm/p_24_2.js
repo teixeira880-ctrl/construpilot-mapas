@@ -1,0 +1,1 @@
+window.__pdmT("24_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vilardevós","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[960000,119627,960000,120000,961354,120000,960000,119627]]}]});

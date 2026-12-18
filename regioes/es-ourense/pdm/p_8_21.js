@@ -1,0 +1,1 @@
+window.__pdmT("8_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Cristovo de Cea","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[355712,840926,355837,843106,356253,844717,356844,846540,359057,853701,359777,855683,360000,855848,360000,840000,355456,840000,355712,840926]]}]});

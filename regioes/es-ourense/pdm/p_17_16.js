@@ -1,0 +1,1 @@
+window.__pdmT("17_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Montederramo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[684963,640449,686584,640000,680000,640000,680000,642057,684963,640449]]}]});
