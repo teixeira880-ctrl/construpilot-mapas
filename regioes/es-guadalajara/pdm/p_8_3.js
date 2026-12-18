@@ -1,0 +1,1 @@
+window.__pdmT("8_3",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almoguera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[354620,153058,354026,155323,354044,156843,354203,158628,354130,160000,360000,160000,360000,149863,354620,153058]]}]});

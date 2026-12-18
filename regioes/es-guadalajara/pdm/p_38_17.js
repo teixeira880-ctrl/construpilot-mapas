@@ -1,0 +1,1 @@
+window.__pdmT("38_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Prados Redondos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1557469,719253,1555609,718403,1553399,718013,1551119,717963,1549009,718363,1544614,720000,1558271,720000,1557469,719253]]}]});

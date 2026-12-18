@@ -1,0 +1,1 @@
+window.__pdmT("17_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Brihuega","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[720000,840184,720000,840000,719596,840000,720000,840184]]}]});

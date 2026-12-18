@@ -1,0 +1,1 @@
+window.__pdmT("37_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Terzaga","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1480819,684193,1483409,680983,1483999,680383,1484302,680000,1480000,680000,1480000,685081,1480819,684193]]}]});

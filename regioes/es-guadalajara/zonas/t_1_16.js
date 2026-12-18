@@ -1,0 +1,1 @@
+window.__tile("1_16",{"b":[{"i":"area/2722938480","t":{"name":"Nuestra Señora del Remolino","building":"yes","amenity":"place_of_worship"},"r":[54031,652607,54198,652549,54234,652562,54245,652593,54227,652624,54057,652684,54031,652607]}]});

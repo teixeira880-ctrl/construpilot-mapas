@@ -1,0 +1,1 @@
+window.__pdmT("16_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cendejas de Enmedio","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[650611,1000018,651811,1001138,652331,1001548,652742,1000000,650589,1000000,650611,1000018]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("4_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Campillo de Ranas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[198833,1040273,197823,1042983,198403,1044453,200000,1045422,200000,1040000,198979,1040000,198833,1040273]]}]});

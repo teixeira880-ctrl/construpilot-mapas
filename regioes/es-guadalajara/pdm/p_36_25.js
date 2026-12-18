@@ -1,0 +1,1 @@
+window.__pdmT("36_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Milmarcos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1477722,1038782,1475992,1039002,1471126,1040000,1478426,1040000,1477722,1038782]]}]});

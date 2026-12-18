@@ -1,0 +1,1 @@
+window.__pdmT("32_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Zaorejas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1281819,720234,1284379,720414,1284909,720304,1285239,720164,1285392,720000,1280248,720000,1281819,720234]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("33_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villel de Mesa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1356507,1120000,1360000,1120000,1360000,1115145,1356507,1120000]]}]});

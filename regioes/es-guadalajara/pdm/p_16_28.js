@@ -1,0 +1,1 @@
+window.__pdmT("16_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sigüenza","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[679423,1154461,678283,1155851,677393,1157241,677355,1160000,680000,1160000,680000,1153538,679423,1154461]]}]});

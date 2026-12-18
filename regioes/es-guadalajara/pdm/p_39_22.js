@@ -1,0 +1,1 @@
+window.__pdmT("39_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Molina de Aragón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1600000,919888,1600000,880000,1560000,880000,1560000,920000,1599784,920000,1600000,919888]]}]});
