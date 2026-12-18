@@ -1,0 +1,1 @@
+window.__pdmT("15_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Forcarei","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[602125,758859,600000,758621,600000,760000,602692,760000,602125,758859]]}]});

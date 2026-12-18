@@ -1,0 +1,1 @@
+window.__pdmT("21_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Agolada","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[842449,1041447,843882,1040298,844176,1040000,840000,1040000,840000,1043620,842449,1041447]]}]});

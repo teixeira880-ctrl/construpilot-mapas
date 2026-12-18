@@ -1,0 +1,1 @@
+window.__pdmT("4_1",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"O Rosal","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[165809,79583,164347,78843,162692,77975,160744,77049,160000,76796,160000,80000,166490,80000,165809,79583]]}]});

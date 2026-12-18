@@ -1,0 +1,1 @@
+window.__pdmT("6_3",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tomiño","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[249086,159727,244699,158139,241640,157284,240000,156778,240000,160000,249625,160000,249086,159727]]}]});

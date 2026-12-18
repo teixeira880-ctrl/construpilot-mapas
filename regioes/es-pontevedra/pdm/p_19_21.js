@@ -1,0 +1,1 @@
+window.__pdmT("19_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Lalín","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[760808,879678,760000,878412,760000,880000,761116,880000,760808,879678]]}]});

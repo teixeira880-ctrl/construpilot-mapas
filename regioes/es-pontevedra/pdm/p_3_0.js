@@ -1,0 +1,1 @@
+window.__pdmT("3_0",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"A Guarda","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[121041,39690,120000,38709,120000,40000,121357,40000,121041,39690]]}]});
