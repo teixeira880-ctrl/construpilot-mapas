@@ -1,0 +1,1 @@
+window.__pdmT("29_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Casarrubios del Monte","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1193326,1163532,1195462,1165446,1196671,1167352,1197095,1168829,1198432,1171580,1200000,1175857,1200000,1160000,1190068,1160000,1193326,1163532]]}]});

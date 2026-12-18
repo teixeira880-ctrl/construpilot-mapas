@@ -1,0 +1,1 @@
+window.__pdmT("22_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Martín de Montalbán","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[880000,560000,880000,600000,920000,600000,920000,560000,880000,560000]]}]});

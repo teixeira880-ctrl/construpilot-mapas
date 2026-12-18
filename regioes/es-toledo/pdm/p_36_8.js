@@ -1,0 +1,1 @@
+window.__pdmT("36_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Consuegra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1440000,320000,1440000,360000,1480000,360000,1480000,320000,1440000,320000]]}]});

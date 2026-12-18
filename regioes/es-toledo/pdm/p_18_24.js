@@ -1,0 +1,1 @@
+window.__pdmT("18_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Nuño Gómez","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[745580,999939,745517,1000000,745731,1000000,745580,999939]]}]});

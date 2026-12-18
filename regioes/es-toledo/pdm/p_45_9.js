@@ -1,0 +1,1 @@
+window.__pdmT("45_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villacañas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1837907,370641,1837537,361491,1837445,360000,1800000,360000,1800000,400000,1840000,400000,1840000,371386,1837907,370641]]}]});

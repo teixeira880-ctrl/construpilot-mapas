@@ -1,0 +1,1 @@
+window.__pdmT("28_3",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Los Yébenes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1159904,159793,1159886,160000,1160000,160000,1160000,159729,1159904,159793]]}]});

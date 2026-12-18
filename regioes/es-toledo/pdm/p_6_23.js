@@ -1,0 +1,1 @@
+window.__pdmT("6_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Oropesa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[240000,920000,240000,960000,280000,960000,280000,920000,240000,920000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("50_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Miguel Esteban","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2000000,320000,2000000,360000,2040000,360000,2040000,320000,2000000,320000]]}]});

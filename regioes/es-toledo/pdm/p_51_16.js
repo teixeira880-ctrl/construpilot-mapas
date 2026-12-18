@@ -1,0 +1,1 @@
+window.__pdmT("51_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Corral de Almaguer","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2040070,648630,2042840,647350,2043260,646950,2046240,643140,2047300,641920,2049655,640000,2040000,640000,2040000,648671,2040070,648630]]}]});

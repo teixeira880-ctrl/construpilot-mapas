@@ -1,0 +1,1 @@
+window.__tile("15_1",{"b":[{"i":"area/1303177292","t":{"name":"Ermita de Nuestra Señora de la Antigua","building":"yes","amenity":"place_of_worship"},"r":[616916,48535,617196,48424,617249,48556,616968,48667,616916,48535]}]});

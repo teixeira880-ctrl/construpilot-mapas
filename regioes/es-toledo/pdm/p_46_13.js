@@ -1,0 +1,1 @@
+window.__pdmT("46_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Lillo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1840000,520000,1840000,560000,1880000,560000,1880000,520000,1840000,520000]]}]});

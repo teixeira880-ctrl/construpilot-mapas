@@ -1,0 +1,1 @@
+window.__pdmT("54_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"El Toboso","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2160000,274049,2160000,280000,2166911,280000,2160000,274049]]}]});

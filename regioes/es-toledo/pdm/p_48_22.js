@@ -1,0 +1,1 @@
+window.__pdmT("48_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santa Cruz de la Zarza","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1920000,880000,1920000,920000,1960000,920000,1960000,880000,1920000,880000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("8_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Calera y Chozas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[320000,720000,320000,760000,360000,760000,360000,720000,320000,720000]]}]});

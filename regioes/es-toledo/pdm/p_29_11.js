@@ -1,0 +1,1 @@
+window.__pdmT("29_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Mazarambroz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1160000,440000,1160000,480000,1200000,480000,1200000,440000,1160000,440000]]}]});

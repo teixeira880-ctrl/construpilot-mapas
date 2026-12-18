@@ -1,0 +1,1 @@
+window.__pdmT("46_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villarrubia de Santiago","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1840000,880000,1840000,920000,1880000,920000,1880000,880000,1840000,880000]]}]});

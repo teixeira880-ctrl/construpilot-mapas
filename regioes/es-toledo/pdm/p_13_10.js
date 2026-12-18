@@ -1,0 +1,1 @@
+window.__pdmT("13_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Robledo del Mazo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[520331,401374,520000,401428,520000,440000,560000,440000,560000,400000,525289,400000,520331,401374]]}]});
