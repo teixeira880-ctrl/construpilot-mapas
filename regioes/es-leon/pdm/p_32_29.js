@@ -1,0 +1,1 @@
+window.__pdmT("32_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cármenes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1280669,1160510,1281444,1160369,1282101,1160000,1280000,1160000,1280000,1160487,1280669,1160510]]}]});

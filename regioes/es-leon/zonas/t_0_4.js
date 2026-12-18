@@ -1,0 +1,1 @@
+window.__tile("0_4",{"b":[{"i":"area/1081058750","t":{"name":"Igrexa de Santa María Madalena de Vilardemilo","building":"church","amenity":"place_of_worship"},"r":[29322,193439,29340,193374,29518,193424,29500,193489,29322,193439]}]});

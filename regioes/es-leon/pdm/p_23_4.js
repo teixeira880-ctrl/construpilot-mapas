@@ -1,0 +1,1 @@
+window.__pdmT("23_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castrocalbón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[940960,198863,935710,188183,929319,180223,927139,182103,924629,183523,920000,185750,920000,200000,941631,200000,940960,198863]]}]});

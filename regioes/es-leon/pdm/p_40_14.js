@@ -1,0 +1,1 @@
+window.__pdmT("40_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valdepolo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1603445,587778,1600000,584319,1600000,600000,1611246,600000,1603445,587778]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("15_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santa Colomba de Somoza","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[638617,516398,636197,519388,637707,519518,636782,520000,640000,520000,640000,515221,638617,516398]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("39_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Gradefes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1560000,760000,1560000,800000,1600000,800000,1600000,760000,1560000,760000]]}]});

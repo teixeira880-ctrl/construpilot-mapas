@@ -1,0 +1,1 @@
+window.__pdmT("16_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Palacios del Sil","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640000,960000,640000,1000000,680000,1000000,680000,960000,640000,960000]]}]});

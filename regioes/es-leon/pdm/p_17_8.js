@@ -1,0 +1,1 @@
+window.__pdmT("17_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castrocontrigo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[685917,325246,688237,329476,695317,337446,703357,333916,714877,329026,720000,336914,720000,320000,684673,320000,685917,325246]]}]});

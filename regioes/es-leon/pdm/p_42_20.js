@@ -1,0 +1,1 @@
+window.__pdmT("42_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cistierna","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1681505,837341,1680605,834331,1680000,833108,1680000,840000,1680194,840000,1681505,837341]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("42_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sahagún","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1718797,440420,1719977,441630,1720000,441627,1720000,440000,1719210,440000,1718797,440420]]}]});

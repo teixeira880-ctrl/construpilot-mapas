@@ -1,0 +1,1 @@
+window.__pdmT("8_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Encinedo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[346343,276954,342473,276674,340313,278024,339483,279004,338361,280000,350286,280000,346343,276954]]}]});

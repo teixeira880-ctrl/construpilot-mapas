@@ -1,0 +1,1 @@
+window.__pdmT("48_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Boca de Huérgano","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1920000,1120000,1920000,1160000,1960000,1160000,1960000,1120000,1920000,1120000]]}]});

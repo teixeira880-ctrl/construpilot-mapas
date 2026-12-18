@@ -1,0 +1,1 @@
+window.__pdmT("16_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villablino","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640000,1120000,640000,1160000,680000,1160000,680000,1120000,640000,1120000]]}]});

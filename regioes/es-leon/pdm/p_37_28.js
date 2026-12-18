@@ -1,0 +1,1 @@
+window.__pdmT("37_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Puebla de Lillo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1480000,1120000,1480000,1160000,1520000,1160000,1520000,1120000,1480000,1120000]]}]});

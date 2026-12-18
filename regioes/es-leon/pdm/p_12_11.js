@@ -1,0 +1,1 @@
+window.__pdmT("12_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ponferrada","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[518279,471934,511545,474580,508214,480000,520000,480000,520000,471688,518279,471934]]}]});

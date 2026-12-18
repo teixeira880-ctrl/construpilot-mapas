@@ -1,0 +1,1 @@
+window.__pdmT("38_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santas Martas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1534837,475667,1522747,478847,1520387,479517,1520045,480000,1535271,480000,1534837,475667]]}]});

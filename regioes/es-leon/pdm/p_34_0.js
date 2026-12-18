@@ -1,0 +1,1 @@
+window.__pdmT("34_0",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valderas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1399360,39134,1396439,38552,1395521,40000,1400000,40000,1400000,39178,1399360,39134]]}]});

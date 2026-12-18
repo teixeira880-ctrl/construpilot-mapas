@@ -1,0 +1,1 @@
+window.__pdmT("21_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villamontán de la Valduerna","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[867659,375676,868669,375526,869599,375586,874489,374726,877339,374546,879270,374286,880000,374148,880000,360000,863388,360000,867659,375676]]}]});

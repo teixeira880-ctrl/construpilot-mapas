@@ -1,0 +1,1 @@
+window.__pdmT("5_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Corullón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[237722,637414,237659,638213,237173,638484,236744,638758,235669,640000,240000,640000,240000,636652,237722,637414]]}]});

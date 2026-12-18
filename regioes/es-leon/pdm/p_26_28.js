@@ -1,0 +1,1 @@
+window.__pdmT("26_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Emiliano","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1040230,1120960,1041603,1120955,1046405,1122037,1044788,1120000,1040000,1120000,1040000,1121007,1040230,1120960]]}]});

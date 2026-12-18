@@ -1,0 +1,1 @@
+window.__pdmT("5_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villafranca del Bierzo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[238794,824279,237114,827819,236054,829499,235104,832489,234664,834149,235204,836069,234152,840000,240000,840000,240000,822716,238794,824279]]}]});
