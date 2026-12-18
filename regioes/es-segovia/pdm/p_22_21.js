@@ -1,0 +1,1 @@
+window.__pdmT("22_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fresno de la Fuente","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[919528,869780,919108,871080,917878,871330,917778,872170,916328,873720,917252,880000,920000,880000,920000,868788,919528,869780]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("0_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Martín Muñoz de la Dehesa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[37920,521232,39240,522822,39500,524612,39260,526472,39650,529352,40000,530822,40000,520000,38278,520000,37920,521232]]}]});

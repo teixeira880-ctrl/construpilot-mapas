@@ -1,0 +1,1 @@
+window.__pdmT("2_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Martín Muñoz de las Posadas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[118959,437351,119154,440000,120000,440000,120000,434556,118959,437351]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("6_0",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villacastín","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[279001,30260,279432,32532,279774,40000,280000,40000,280000,30009,279001,30260]]}]});

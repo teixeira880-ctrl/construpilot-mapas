@@ -1,0 +1,1 @@
+window.__pdmT("15_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Real Sitio de San Ildefonso","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[600000,240000,600000,280000,640000,280000,640000,240000,600000,240000]]}]});

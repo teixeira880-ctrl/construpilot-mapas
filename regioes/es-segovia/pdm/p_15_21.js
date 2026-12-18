@@ -1,0 +1,1 @@
+window.__pdmT("15_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fuentidueña","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[625972,841023,626182,840000,625211,840000,625972,841023]]}]});

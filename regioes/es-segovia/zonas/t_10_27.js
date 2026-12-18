@@ -1,0 +1,1 @@
+window.__tile("10_27",{"b":[{"i":"area/1813629680","t":{"name":"Ermita del Cristo del Cabañón","building":"chapel","amenity":"place_of_worship"},"r":[405649,1092042,405683,1091996,405717,1092020,405682,1092067,405649,1092042]}]});

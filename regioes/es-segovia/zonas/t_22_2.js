@@ -1,0 +1,1 @@
+window.__tile("22_2",{"b":[{"i":"area/2549271162","t":{"name":"Ermita de la Virgen de Navalazarza","building":"chapel","amenity":"place_of_worship"},"r":[912191,107714,912307,107678,912331,107757,912290,107769,912215,107793,912191,107714]}]});

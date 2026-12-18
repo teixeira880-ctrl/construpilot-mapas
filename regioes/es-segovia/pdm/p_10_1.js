@@ -1,0 +1,1 @@
+window.__pdmT("10_1",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"El Espinar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[403187,76925,400410,77889,400000,78204,400000,80000,403372,80000,403187,76925]]}]});

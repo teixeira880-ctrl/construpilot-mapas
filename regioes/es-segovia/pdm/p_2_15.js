@@ -1,0 +1,1 @@
+window.__pdmT("2_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santiuste de San Juan Bautista","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[118720,617893,117480,621093,115950,625503,114550,629943,114110,636493,112603,640000,120000,640000,120000,616147,118720,617893]]}]});

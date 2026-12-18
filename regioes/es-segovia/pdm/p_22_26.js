@@ -1,0 +1,1 @@
+window.__pdmT("22_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Montejo de la Vega de la Serrezuela","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[911617,1042526,911737,1042646,916667,1045286,919878,1051905,920000,1051922,920000,1040000,910273,1040000,911617,1042526]]}]});
