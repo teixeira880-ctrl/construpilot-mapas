@@ -105,7 +105,7 @@ def catastro_zips():
             log("Catastro: feed falhou", u, repr(e)[:100])
             continue
         for z in set(re.findall(r'href="(https?://[^"]+/A\.ES\.SDGC\.BU\.(\d{5})\.zip)"', t, re.I)):
-            _CAT_ZIPS[z[1]] = z[0].replace("http://", "https://")
+            _CAT_ZIPS[z[1]] = urllib.parse.quote(z[0].replace("http://", "https://"), safe=":/%")  # nomes com espaços
     log("Catastro: %d municípios" % len(_CAT_ZIPS))
     return _CAT_ZIPS
 
@@ -117,7 +117,7 @@ def _cat_mun(cod, url, pasta):
     for i in range(4):
         try:
             with open(zp, "wb") as f:
-                f.write(B.get(url, 600))
+                f.write(B.get(url, 600, tries=3))
             zipfile.ZipFile(zp).namelist()
             break
         except Exception:
