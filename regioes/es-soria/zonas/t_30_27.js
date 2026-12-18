@@ -1,0 +1,1 @@
+window.__tile("30_27",{"b":[{"i":"area/2658230804","t":{"name":"Refugio del Collado de La Mesta","building":"hut","amenity":"shelter"},"r":[1207596,1099398,1207600,1099323,1207672,1099326,1207668,1099402,1207596,1099398]}]});

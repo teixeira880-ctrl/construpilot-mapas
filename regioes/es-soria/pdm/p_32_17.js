@@ -1,0 +1,1 @@
+window.__pdmT("32_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almenar de Soria","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1282516,719523,1281966,718163,1281286,718283,1280856,718283,1280000,718094,1280000,720000,1282809,720000,1282516,719523]]}]});

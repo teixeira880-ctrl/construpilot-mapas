@@ -1,0 +1,1 @@
+window.__pdmT("20_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sotillo del Rincón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[800000,1040000,800000,1080000,840000,1080000,840000,1040000,800000,1040000]]}]});

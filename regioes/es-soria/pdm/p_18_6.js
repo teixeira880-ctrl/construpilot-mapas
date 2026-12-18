@@ -1,0 +1,1 @@
+window.__pdmT("18_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alpanseque","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[759909,276256,759524,277836,759292,280000,760000,280000,760000,276030,759909,276256]]}]});

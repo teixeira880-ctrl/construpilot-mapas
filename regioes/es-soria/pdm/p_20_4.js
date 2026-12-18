@@ -1,0 +1,1 @@
+window.__pdmT("20_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Miño de Medinaceli","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[839253,191737,838733,193267,836943,196947,837423,198977,837569,200000,840000,200000,840000,192063,839253,191737]]}]});

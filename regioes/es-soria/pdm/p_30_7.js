@@ -1,0 +1,1 @@
+window.__pdmT("30_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Monteagudo de las Vicarías","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1212464,319233,1200264,317603,1200000,317599,1200000,320000,1212874,320000,1212464,319233]]}]});

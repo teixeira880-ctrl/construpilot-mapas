@@ -1,0 +1,1 @@
+window.__pdmT("13_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Berlanga de Duero","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[557265,483947,558135,493418,558837,501494,559076,504615,556974,520000,560000,520000,560000,480000,551216,480000,557265,483947]]}]});

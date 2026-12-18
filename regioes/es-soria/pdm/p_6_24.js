@@ -1,0 +1,1 @@
+window.__pdmT("6_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Espejón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[279831,960578,279722,960948,280000,961335,280000,960411,279831,960578]]}]});

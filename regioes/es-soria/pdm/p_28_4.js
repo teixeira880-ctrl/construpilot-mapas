@@ -1,0 +1,1 @@
+window.__pdmT("28_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Arcos de Jalón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1120000,160000,1120000,200000,1160000,200000,1160000,160000,1120000,160000]]}]});

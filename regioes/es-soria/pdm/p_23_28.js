@@ -1,0 +1,1 @@
+window.__pdmT("23_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villar del Río","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[959960,1122527,959430,1122737,960000,1124127,960000,1122557,959960,1122527]]}]});

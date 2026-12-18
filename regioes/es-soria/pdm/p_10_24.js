@@ -1,0 +1,1 @@
+window.__pdmT("10_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Leonardo de Yagüe","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[436001,961629,438881,964990,439381,965750,440000,966022,440000,960000,436231,960000,436001,961629]]}]});

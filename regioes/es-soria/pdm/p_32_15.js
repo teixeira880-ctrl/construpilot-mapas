@@ -1,0 +1,1 @@
+window.__pdmT("32_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almazul","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1281626,602073,1281919,600000,1280000,600000,1280000,604268,1281626,602073]]}]});

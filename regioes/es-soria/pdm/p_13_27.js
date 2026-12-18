@@ -1,0 +1,1 @@
+window.__pdmT("13_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Duruelo de la Sierra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[556998,1080691,558648,1083721,559158,1084141,559918,1084561,560000,1085001,560000,1080000,556677,1080000,556998,1080691]]}]});

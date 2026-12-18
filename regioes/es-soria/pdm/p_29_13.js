@@ -1,0 +1,1 @@
+window.__pdmT("29_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Velilla de los Ajos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1160245,534254,1160000,532950,1160000,534513,1160245,534254]]}]});

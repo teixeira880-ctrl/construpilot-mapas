@@ -1,0 +1,1 @@
+window.__pdmT("9_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Montejo de Tiermes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[381948,315587,381108,316177,376948,319657,373404,320000,384354,320000,381948,315587]]}]});
