@@ -1,0 +1,17 @@
+23:56:54 Comunidade 15 Comunidad Foral de Navarra
+23:56:56 províncias ['Navarra'] municípios 551
+23:56:56 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+23:57:47 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+23:58:37 ArcGIS: resposta inválida, página reduzida para 62 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+23:59:54 SIU clases de suelo: 1136
+23:59:54 === Província Navarra 31 EPSG:25830
+23:59:54 $ osmium extract -O -b -2.520100,41.889900,-0.704000,43.334800 -o work_es/es-navarra.osm.pbf osm/spain.osm.pbf
+00:00:33 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-navarra.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+00:02:07 OSM: edifícios 220682 elementos de contexto 385183 lugares 34901
+00:02:08 Microsoft: 12 ficheiros
+00:02:10   MS 1/12 (6984 edifícios)
+00:02:32   MS 11/12 (209721 edifícios)
+00:02:35 Microsoft: 226268 edifícios
+00:03:07 Edifícios montados: 355000 duplicados Microsoft removidos: 91950 mosaicos: 1745
+00:03:19 Província Navarra edifícios 355000 municípios 272 localidades 34901 manchas SIU 4306
+00:03:20 FIM Comunidad Foral de Navarra 1
