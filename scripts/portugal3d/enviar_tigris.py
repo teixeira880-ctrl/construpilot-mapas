@@ -69,7 +69,7 @@ def main():
         for n, _ in enumerate(ex.map(envia, pares)):
             if n % 5000 == 0:
                 print(n, flush=True)
-    url = "https://%s.t3.storage.dev/%s/regioes.js" % (BUCKET, PRE)
+    url = "https://%s.t3.tigrisblob.io/%s/%s" % (BUCKET, PRE, env("P3D_TESTE", "regioes.js"))
     try:
         cod = urllib.request.urlopen(url, timeout=30).status
     except Exception as e:
