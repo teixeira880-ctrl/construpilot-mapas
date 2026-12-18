@@ -1,0 +1,1 @@
+window.__pdmT("3_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villena","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[130596,800099,134639,816806,140962,832492,138759,840000,160000,840000,160000,800000,130578,800000,130596,800099]]}]});

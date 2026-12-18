@@ -1,0 +1,1 @@
+window.__pdmT("18_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Beniarrés","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[723351,1120000,720000,1120000,720000,1124426,723351,1120000]]}]});

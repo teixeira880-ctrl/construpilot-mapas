@@ -1,0 +1,1 @@
+window.__tile("24_20",{"b":[{"i":"area/1014989828","t":{"name":"Sistema Integrado de Vigilancia Exterior (SIVE)","building":"yes","building:levels":"1","amenity":"coast_radar_station"},"r":[960191,836456,960251,836398,960285,836433,960224,836490,960191,836456]}]});

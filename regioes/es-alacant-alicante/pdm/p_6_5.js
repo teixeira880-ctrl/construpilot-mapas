@@ -1,0 +1,1 @@
+window.__pdmT("6_5",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Orihuela","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[240000,200000,240000,240000,280000,240000,280000,200000,240000,200000]]}]});

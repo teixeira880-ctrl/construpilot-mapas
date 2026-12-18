@@ -1,0 +1,1 @@
+window.__pdmT("6_1",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Pilar de la Horadada","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[277245,80000,280000,80000,280000,77065,277245,80000]]}]});
