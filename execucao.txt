@@ -1,0 +1,62 @@
+13:02:13 $ curl -sSfL --retry 5 -o work/caop_cont.zip https://geo2.dgterritorio.gov.pt/caop/CAOP_Continente_2025-gpkg.zip
+13:02:19 CAOP cont_distritos distrito 18 {"dt": "01", "distrito": "Aveiro", "nuts1_cod": "1", "nuts1": "Continente", "area_ha": 280094.16, "perimetro_km": 376, "n_municipios": 19, "n_freguesias": 174.0}
+13:02:27 CAOP cont_freguesias freguesia 3049 {"dtmnfr": "010103", "freguesia": "Aguada de Cima", "municipio": "Águeda", "distrito_ilha": "Aveiro", "nuts3_cod": "191", "nuts3": "Região de Aveiro", "nuts2": "Centro", "nuts1": "Continente", "area_ha": 2839.31, "perimetro_km": 24, "designacao_simpl
+13:02:31 CAOP cont_municipios municipio 278 {"dtmn": "0101", "municipio": "Águeda", "distrito_ilha": "Aveiro", "nuts3_cod": "191", "nuts3": "Região de Aveiro", "nuts2": "Centro", "nuts1": "Continente", "area_ha": 33527.44, "perimetro_km": 105, "n_freguesias": 15}
+13:02:31 PDM coleções: [('crus', 'crus'), ('ran', 'srup_ran'), ('ren', 'srup_ren_areal'), ('zec', 'srup_zec'), ('zpe', 'srup_zpe'), ('ap', 'srup_areas_protegidas')]
+13:02:31 $ curl -sSfL --retry 5 -o work/CRUS_NACIONAL_2025.rar https://www.dgterritorio.gov.pt/download/CRUS/CRUS_NACIONAL_2025.rar
+13:02:42 $ curl -sSfL --retry 5 -o /tmp/7z.tar.xz https://github.com/ip7z/7zip/releases/download/24.09/7z2409-linux-x64.tar.xz && mkdir -p /tmp/7z && tar -xJf /tmp/7z.tar.xz -C /tmp/7z
+13:02:42 $ /tmp/7z/7zz x -y -owork/crus work/CRUS_NACIONAL_2025.rar > /dev/null
+13:02:44 $ find work/crus -name '*.zip' -exec unzip -o -q {} -d work/crus \;
+13:02:44 CRUS ficheiros: ['Regime_de_Uso_do_Solo.gdb'] 1
+13:02:44 CRUS camadas em Regime_de_Uso_do_Solo.gdb : ['Regime_de_Uso_do_Solo_2025_12_31']
+Warning 1: The output driver does not natively support DateTime type for field Data_Pub_Origem. Misconversion can happen. -mapFieldType can be used to control field type conversion.
+13:02:44   exemplo crus {"municipio": "VILA REAL", "designacao_no_plano": "Área Predominantemente Habitacional - Área de Interesse Patrimonial", "classe_2021": "Solo Urbano", "categoria_2021": "Espaço Habitacional", "data_pub_origem": "2011-03-22T00:00:00Z", "situacao_pdm": "Vigente"}
+Warning 1: organizePolygons() received a polygon with more than 100 parts. The processing may be really slow.  You can skip the processing by setting METHOD=SKIP, or only make it analyze counter-clock wise parts by setting METHOD=ONLY_CCW if you can assume that the outline of holes is counter-clock wise defined
+13:06:46 PDM crus 236920 polígonos
+13:06:50   exemplo ran {"fid": 1, "designacao": "RAN de CASTELO BRANCO", "servidao": "RESERVA AGRÍCOLA NACIONAL", "tipologia": "RESERVA AGRÍCOLA NACIONAL", "lei_tipo": "DL 196/89", "serv_dr": "32 IS-B", "serv_data": "1993-02-08T00:00:00", "serv_hiperligacao": "https://snit-mais.dgterritorio.gov.pt/SRUP/PORT 139_1993.pdf", "serv_lei": "PORT 139/93", "municipio": "CASTELO BRANCO"}
+13:07:13     srup_ran 269 elementos, 3 páginas
+13:07:27     srup_ran página 2
+13:07:43 PDM ran 269 polígonos
+13:07:46   exemplo ren {"fid": 1, "designacao": "DELIMITAÇÃO DA REN DO CONCELHO - MARVÃO", "servidao": "RESERVA ECOLÓGICA NACIONAL", "tipologia": "Reserva Ecológica Nacional", "municipio": "MARVÃO", "serv_dr": "83 IIS", "serv_hiperligacao": "https://snit-mais.dgterritorio.gov.pt/SRUP/DESP 4426_2019.pdf", "serv_lei": "DESPACHO 4426/2019", "serv_data": "2019-04-30T00:00:00+00:00", "lei_tipo": "DL 239/2012", "classifica": " ", "dtcc": "1210"}
+13:08:20     srup_ren_areal 416 elementos, 5 páginas
+13:08:47     srup_ren_areal página 2
+13:09:01 PDM ren 128 polígonos
+13:09:01   exemplo zec {"fid": 1, "designacao": "ALVÃO-MARÃO", "servidao": "REDE NATURA 2000 - ZONAS ESPECIAIS DE CONSERVAÇÃO", "tipologia": "CONSERVAÇÃO DA NATUREZA - LISTA NACIONAL DE SÍTIOS-1ª FASE", "lei_tipo": "DL 140/99", "serv_dr": "53 IS", "serv_data": "2020-03-16T00:00:00", "serv_hiperligacao": "https://snit-mais.dgterritorio.gov.pt/SRUP/DR 1_2020.pdf", "serv_lei": "DR 1/2020", "municipio": "SABROSA, SANTA MARTA DE PENAGUIÃO, VILA REAL, RIBEIRA DE PENA, VILA POUCA DE AGUIAR, AMARANTE, PESO DA RÉGUA, MESÃO FRIO, BAIÃO, MONDIM DE BASTO", "dtccs": "1710, 1711, 1714, 1709, 1713, 1301, 1708, 1704, 1302, 1705"}
+13:09:04     srup_zec 65 elementos, 1 páginas
+13:09:04 PDM zec 65 polígonos
+13:09:04   exemplo zpe {"fid": 1, "designacao": "AÇUDE DA MURTA", "servidao": "REDE NATURA 2000 - ZONAS DE PROTEÇÃO ESPECIAL", "tipologia": "CONSERVAÇÃO DA NATUREZA - ZONA DE PROTEÇÃO ESPECIAL", "lei_tipo": "DL 140/99", "serv_dr": "223 IS-A", "serv_data": "1999-09-23T00:00:00", "serv_hiperligacao": "https://snit-mais.dgterritorio.gov.pt/SRUP/DL 384B_1999.pdf", "serv_lei": "DL 384-B/99", "municipio": "ALCÁCER DO SAL", "dtccs": "1501"}
+13:09:05     srup_zpe 44 elementos, 1 páginas
+13:09:05 PDM zpe 44 polígonos
+13:09:05   exemplo ap {"fid": 1, "designacao": "ÁREA DE PAISAGEM PROTEGIDA DA ARRIBA FÓSSIL DA COSTA DA CAPARICA", "servidao": "ÁREAS PROTEGIDAS", "tipologia": "ÁREAS PROTEGIDAS - ÁREA DE PAISAGEM PROTEGIDA", "lei_tipo": "DL 613/76", "serv_dr": "118 IS", "serv_data": "1984-05-22T00:00:00", "serv_hiperligacao": "https://snit-mais.dgterritorio.gov.pt/SRUP/DL 168_1984.pdf", "serv_lei": "DL 168/84", "municipio": "ALMADA, SESIMBRA", "dtccs": "1503, 1511", "codigo": "87"}
+13:09:06     srup_areas_protegidas 71 elementos, 1 páginas
+13:09:06 PDM ap 69 polígonos
+13:09:19 $ curl -sSfL --retry 5 -o work/portugal.osm.pbf https://download.geofabrik.de/europe/portugal-latest.osm.pbf
+13:14:41 $ osmium tags-filter -O -o work/f.osm.pbf work/portugal.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation_ground
+13:21:53 OSM: edifícios 2250935 elementos de contexto 2014395 lugares 34964
+13:21:55 Microsoft: 46 ficheiros
+13:21:56   MS 1/46 (11941 edifícios)
+13:23:39   MS 11/46 (1803545 edifícios)
+13:25:32   MS 21/46 (3817231 edifícios)
+13:26:30   MS 31/46 (4747519 edifícios)
+13:27:21   MS 41/46 (5521929 edifícios)
+13:27:39 Microsoft: 5780472 edifícios
+13:32:58 Edifícios montados: 6683930 duplicados removidos: 1347477 mosaicos: 8854
+13:33:03 Região Aveiro mosaicos 260 edifícios 634321 concelhos 19 freguesias 174 localidades 2305
+13:33:10 Região Beja mosaicos 810 edifícios 219691 concelhos 14 freguesias 84 localidades 1074
+13:33:12 Região Braga mosaicos 251 edifícios 666605 concelhos 14 freguesias 371 localidades 2542
+13:33:18 Região Bragança mosaicos 521 edifícios 206485 concelhos 12 freguesias 226 localidades 2185
+13:33:25 Região Castelo Branco mosaicos 542 edifícios 269298 concelhos 11 freguesias 128 localidades 1424
+13:33:28 Região Coimbra mosaicos 368 edifícios 539774 concelhos 17 freguesias 161 localidades 2507
+13:33:33 Região Évora mosaicos 609 edifícios 191665 concelhos 14 freguesias 75 localidades 746
+13:33:38 Região Faro mosaicos 427 edifícios 330175 concelhos 16 freguesias 76 localidades 1762
+13:33:43 Região Guarda mosaicos 468 edifícios 286759 concelhos 14 freguesias 245 localidades 1279
+13:33:47 Região Leiria mosaicos 346 edifícios 605803 concelhos 16 freguesias 116 localidades 3520
+13:33:50 Região Lisboa mosaicos 252 edifícios 759800 concelhos 16 freguesias 141 localidades 2547
+13:33:55 Região Portalegre mosaicos 505 edifícios 167106 concelhos 15 freguesias 72 localidades 622
+13:33:58 Região Porto mosaicos 217 edifícios 834539 concelhos 18 freguesias 275 localidades 2455
+13:34:04 Região Santarém mosaicos 576 edifícios 578187 concelhos 21 freguesias 150 localidades 3588
+13:34:07 Região Setúbal mosaicos 465 edifícios 429693 concelhos 13 freguesias 60 localidades 1224
+13:34:09 Região Viana do Castelo mosaicos 201 edifícios 313772 concelhos 10 freguesias 213 localidades 2253
+13:34:12 Região Vila Real mosaicos 372 edifícios 290256 concelhos 14 freguesias 200 localidades 2405
+13:34:16 Região Viseu mosaicos 429 edifícios 558148 concelhos 24 freguesias 282 localidades 2221
+13:34:16 FIM regiões 18
