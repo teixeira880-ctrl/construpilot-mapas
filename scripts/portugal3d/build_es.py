@@ -6,7 +6,8 @@ Saída: out/regioes/es-<provincia>/{index,dem,lugares}.js, zonas/, pdm/  e  out/
 Fontes:
 - Limites e nomes: IGN (EGRN), via serviço SIU do Ministerio de Vivienda y Agenda Urbana (ArcGIS REST)
 - Classe do solo: SIU «Clases de suelo» (urbano, urbanizable, no urbanizable, sistemas generales)
-- Edifícios: OpenStreetMap + Microsoft Building Footprints (sem duplicados); ruas, rios, lugares: OpenStreetMap
+- Edifícios: OpenStreetMap + Catastro INSPIRE (Dirección General del Catastro; não cobre Navarra nem País Basco)
+  + Microsoft Building Footprints, sem duplicados; altura pelo n.º de pisos do Catastro; ruas, rios, lugares: OpenStreetMap
 - Relevo: Copernicus DEM GLO-30
 Projeção: ETRS89 / UTM 29, 30 ou 31 (EPSG:25829/25830/25831) conforme a província; Canárias REGCAN95 / UTM 28 (EPSG:4083).
 """
@@ -82,6 +83,123 @@ def estado(classe, nucleo=False):
     return 1, 0  # urbanizable, sistemas generales e outros
 
 
+# ---------------------------------------------------------------- Catastro INSPIRE (edifícios oficiais)
+CAT = "https://www.catastro.hacienda.gob.es/INSPIRE/buildings/"
+_CAT_ZIPS = None
+SEM_CATASTRO = {"31", "01", "20", "48"}  # Navarra e País Basco têm cadastro próprio
+
+
+def catastro_zips():
+    """Lista {código catastral do município (5 dígitos): url do zip} a partir dos feeds ATOM oficiais."""
+    global _CAT_ZIPS
+    if _CAT_ZIPS is not None:
+        return _CAT_ZIPS
+    _CAT_ZIPS = {}
+    top = B.get(CAT + "ES.SDGC.BU.atom.xml", 300).decode("utf-8", "ignore")
+    feeds = sorted(set(re.findall(r'href="(https?://[^"]+/ES\.SDGC\.bu\.atom_\d+\.xml)"', top, re.I)))
+    log("Catastro: %d feeds territoriais" % len(feeds))
+    for u in feeds:
+        try:
+            t = B.get(u.replace("http://", "https://"), 300).decode("utf-8", "ignore")
+        except Exception as e:
+            log("Catastro: feed falhou", u, repr(e)[:100])
+            continue
+        for z in set(re.findall(r'href="(https?://[^"]+/A\.ES\.SDGC\.BU\.(\d{5})\.zip)"', t, re.I)):
+            _CAT_ZIPS[z[1]] = z[0].replace("http://", "https://")
+    log("Catastro: %d municípios" % len(_CAT_ZIPS))
+    return _CAT_ZIPS
+
+
+def _cat_mun(cod, url, pasta):
+    """Edifícios de um município: [(geometria GeoJSON lon/lat, pisos)]."""
+    import subprocess, zipfile
+    zp = os.path.join(pasta, cod + ".zip")
+    for i in range(4):
+        try:
+            with open(zp, "wb") as f:
+                f.write(B.get(url, 600))
+            zipfile.ZipFile(zp).namelist()
+            break
+        except Exception:
+            time.sleep(10 * (i + 1))
+    else:
+        return []
+    nomes = zipfile.ZipFile(zp).namelist()
+    bg = [n for n in nomes if n.lower().endswith(".building.gml")]
+    pg = [n for n in nomes if n.lower().endswith(".buildingpart.gml")]
+    if not bg:
+        return []
+    import csv as _csv, io as _io
+    pisos = {}
+    if pg:
+        r = subprocess.run(["ogr2ogr", "-f", "CSV", "/vsistdout/", "/vsizip/%s/%s" % (zp, pg[0])], capture_output=True, text=True)
+        rd = _csv.DictReader(_io.StringIO(r.stdout))
+        for row in rd:
+            lid = next((v for kk, v in row.items() if kk and kk.lower().endswith("localid")), "") or ""
+            fl = next((v for kk, v in row.items() if kk and kk.lower() == "numberoffloorsaboveground"), "") or ""
+            if fl.strip().isdigit():
+                b = lid.split("_")[0]
+                pisos[b] = max(pisos.get(b, 0), int(fl))
+    r = subprocess.run(["ogr2ogr", "-f", "GeoJSONSeq", "-t_srs", "EPSG:4326", "/vsistdout/", "/vsizip/%s/%s" % (zp, bg[0])],
+                       capture_output=True, text=True)
+    if not r.stdout.strip():
+        log("Catastro %s: GML sem edifícios" % cod, r.stderr[-200:])
+    os.remove(zp)
+    out = []
+    for ln in r.stdout.splitlines():
+        ln = ln.strip("\x1e").strip()
+        if not ln:
+            continue
+        try:
+            ft = json.loads(ln)
+        except ValueError:
+            continue
+        pr = ft.get("properties") or {}
+        lid = str(next((v for kk, v in pr.items() if kk.lower().endswith("localid")), "") or "")
+        out.append((ft.get("geometry"), pisos.get(lid, 0)))
+    return out
+
+
+def catastro(spK, cod_prov):
+    """Edifícios oficiais do Catastro da província para o spool spK (mesmo formato do Microsoft)."""
+    if cod_prov in SEM_CATASTRO:
+        log("Catastro: província %s fora do Catastro comum (cadastro foral)" % cod_prov)
+        return 0
+    from concurrent.futures import ThreadPoolExecutor
+    from shapely.geometry import Polygon
+    zs = {c: u for c, u in catastro_zips().items() if c.startswith(cod_prov)}
+    pasta = os.path.join(W, "cat")
+    os.makedirs(pasta, exist_ok=True)
+    log("Catastro: província %s, %d municípios" % (cod_prov, len(zs)))
+    n = falhas = 0
+    with ThreadPoolExecutor(6) as ex:
+        for k, res in enumerate(ex.map(lambda cu: _cat_mun(cu[0], cu[1], pasta), sorted(zs.items()))):
+            if not res:
+                falhas += 1
+            for g, fl in res:
+                if not g or g.get("type") not in ("Polygon", "MultiPolygon"):
+                    continue
+                try:
+                    G = make_valid(B.proj_geom(g))
+                except Exception:
+                    continue
+                for pg in B.polys(G):
+                    if pg.area < 6:
+                        continue
+                    c = pg.representative_point()
+                    rec = {"r": B.enc_ring(pg.exterior.coords)}
+                    if fl > 0:
+                        rec["h"] = round(fl * 3.0, 1)
+                        rec["f"] = fl
+                    spK.add(B.tkey(c.x, c.y), rec)
+                    n += 1
+            if k % 25 == 0:
+                log("  Catastro %d/%d municípios (%d edifícios)" % (k + 1, len(zs), n))
+    spK.flush()
+    log("Catastro: %d edifícios, %d municípios sem dados" % (n, falhas))
+    return n
+
+
 def main():
     ca = sys.argv[1].zfill(2)
     os.makedirs(W, exist_ok=True)
@@ -124,6 +242,7 @@ def main():
         os.makedirs(pasta, exist_ok=True)
         wr = os.path.join(W, sl)
         spB, spM, spC, spP = B.Spool(wr + "/sb"), B.Spool(wr + "/sm"), B.Spool(wr + "/sc"), B.Spool(wr + "/sp")
+        spK = B.Spool(wr + "/sk")
         B._SPP = spP
         log("=== Província", nm, cod, "EPSG:%d" % epsg)
         rp = os.path.join(W, sl + ".osm.pbf")
@@ -140,6 +259,10 @@ def main():
             la1 = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * y / n))))
             la0 = math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * (y + 1) / n))))
             return lo1 > bb[0] and lo0 < bb[2] and la1 > bb[1] and la0 < bb[3]
+        try:
+            catastro(spK, cod)
+        except Exception as e:
+            log("ERRO Catastro", repr(e)[:150])
         try:
             B.microsoft(spM, filtro=qk, pais="Spain")
         except Exception as e:
@@ -175,7 +298,7 @@ def main():
         for k in spP.chaves():
             with open(os.path.join(pasta, "pdm", "p_%s.js" % k), "w", encoding="utf-8") as fo:
                 fo.write('window.__pdmT("%s",%s);' % (k, json.dumps({"p": spP.ler(k)}, separators=(",", ":"), ensure_ascii=False)))
-        idx = B.montar_edificios(spB, spM, spC, None)
+        idx = B.montar_edificios(spB, spM, spC, None, extra=spK)
         nb = sum(v[0] for v in idx.values())
         b4 = [math.floor(x0 / 100) * 100, math.floor(y0 / 100) * 100, math.ceil(x1 / 100) * 100, math.ceil(y1 / 100) * 100]
         res = 100.0 if (b4[2] - b4[0]) * (b4[3] - b4[1]) < 1.3e10 else 150.0

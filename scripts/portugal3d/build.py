@@ -327,15 +327,22 @@ def spP_chaves():
     return _SPP.chaves() if _SPP else set()
 
 
-def montar_edificios(spB, spM, spC, chaves_ctx):
+def montar_edificios(spB, spM, spC, chaves_ctx, extra=None):
+    """Junta os edifícios OSM (base) com fontes extra, por ordem, sem duplicados:
+    extra (ex.: Catastro, prefixo 'ct') e depois Microsoft ('ms'). Sem 'extra' o resultado é igual ao de antes."""
     os.makedirs(os.path.join(OUT, "zonas"), exist_ok=True)
     idx = {}
     total = dup = 0
-    ks = spB.chaves() | spM.chaves()
+    fontes = ([("ct", extra)] if extra is not None else []) + [("ms", spM)]
+    ks = spB.chaves()
+    for _, sp in fontes:
+        ks = ks | sp.chaves()
     for k in sorted(ks):
         ob = spB.ler(k)
-        ms = spM.ler(k)
-        if ms:
+        for pref, sp in fontes:
+            ms = sp.ler(k)
+            if not ms:
+                continue
             P = []
             for o in ob:
                 try:
@@ -361,7 +368,9 @@ def montar_edificios(spB, spM, spC, chaves_ctx):
                 t = {"building": "yes"}
                 if m.get("h"):
                     t["height"] = str(m["h"])
-                ob.append({"i": "ms/%s/%d" % (k, n), "t": t, "r": m["r"]})
+                if m.get("f"):
+                    t["building:levels"] = str(m["f"])
+                ob.append({"i": "%s/%s/%d" % (pref, k, n), "t": t, "r": m["r"]})
         if not ob:
             continue
         with open(os.path.join(OUT, "zonas", "t_%s.js" % k), "w", encoding="utf-8") as f:
@@ -378,7 +387,7 @@ def montar_edificios(spB, spM, spC, chaves_ctx):
         idx.setdefault(k, [0, 0])[1] = len(recs)
     for k in spP_chaves():
         idx.setdefault(k, [0, 0]).append(1) if len(idx.get(k, [0, 0])) == 2 else None
-    log("Edifícios montados:", total, "duplicados Microsoft removidos:", dup, "mosaicos:", len(idx))
+    log("Edifícios montados:", total, "duplicados removidos:", dup, "mosaicos:", len(idx))
     return idx
 
 
