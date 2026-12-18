@@ -1,0 +1,35 @@
+15:37:06 Comunidade 13 Comunidad de Madrid
+15:37:09 províncias ['Madrid'] municípios 494
+15:37:09 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+15:37:47 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+15:38:18 SIU clases de suelo: 1508
+15:38:18 === Província Madrid 28 EPSG:25830
+15:38:18 $ osmium extract -O -b -4.599100,39.864700,-3.033000,41.185800 -o work_es/es-madrid.osm.pbf osm/spain.osm.pbf
+15:38:43 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-madrid.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+15:39:45 OSM: edifícios 514241 elementos de contexto 626925 lugares 28721
+15:39:50 Catastro: 52 feeds territoriais
+15:41:25 Catastro: 7611 municípios
+15:41:25 Catastro: província 28, 179 municípios
+15:41:27   Catastro 1/179 municípios (319 edifícios)
+15:43:01   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28026-BRUNETE/A.ES.SDGC.BU.28026.zip URLError(ConnectionRefusedError(111, 'Connection refused'))
+15:43:08   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28026-BRUNETE/A.ES.SDGC.BU.28026.zip URLError(ConnectionRefusedError(111, 'Connection refused'))
+15:51:48   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28022-BOADILLA%20DEL%20MONTE/A.ES.SDGC.BU.28022.zip TimeoutError('The read operation timed out')
+15:51:48   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28025-BREA%20DE%20TAJO/A.ES.SDGC.BU.28025.zip TimeoutError('The read operation timed out')
+15:51:4815:51:48    repetir em 5s   repetir em 5shttps://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28015-ARROYOMOLINOS/A.ES.SDGC.BU.28015.zip TimeoutError('The read operation timed out')
+ https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28014-ARGANDA%20DEL%20REY/A.ES.SDGC.BU.28014.zip TimeoutError('The read operation timed out')
+15:51:48   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/28/28023-EL%20BOALO/A.ES.SDGC.BU.28023.zip TimeoutError('The read operation timed out')
+15:52:07   Catastro 26/179 municípios (106083 edifícios)
+15:52:10   Catastro 51/179 municípios (183571 edifícios)
+15:53:45   Catastro 76/179 municípios (279161 edifícios)
+15:54:23   Catastro 101/179 municípios (370512 edifícios)
+15:55:14   Catastro 126/179 municípios (447588 edifícios)
+15:55:17   Catastro 151/179 municípios (516047 edifícios)
+15:56:50   Catastro 176/179 municípios (587492 edifícios)
+15:58:20 Catastro: 742629 edifícios, 10 municípios sem dados, 0 fora da província
+15:58:20 Microsoft: 11 ficheiros
+15:58:21   MS 1/11 (2681 edifícios)
+15:58:41   MS 11/11 (555994 edifícios)
+15:58:42 Microsoft: 555994 edifícios
+15:59:54 Edifícios montados: 1163337 duplicados removidos: 649527 mosaicos: 2027
+16:00:05 Província Madrid edifícios 1163337 municípios 179 localidades 28721 manchas SIU 6562
+16:00:06 FIM Comunidad de Madrid 1
