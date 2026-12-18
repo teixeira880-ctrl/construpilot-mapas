@@ -1,0 +1,1 @@
+window.__pdmT("32_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Serradilla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1280000,920000,1280000,960000,1320000,960000,1320000,920000,1280000,920000]]}]});

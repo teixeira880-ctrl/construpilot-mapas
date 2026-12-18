@@ -1,0 +1,1 @@
+window.__tile("38_2",{"b":[{"i":"area/2766068594","t":{"name":"Q8","building":"roof","amenity":"fuel","addr:street":"Carretera de Santa Amalia a Ciudad Real"},"r":[1521840,89270,1522150,89291,1522062,89463,1521890,89449,1521840,89270]}]});

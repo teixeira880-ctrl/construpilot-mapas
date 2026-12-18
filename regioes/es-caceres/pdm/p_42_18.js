@@ -1,0 +1,1 @@
+window.__pdmT("42_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Deleitosa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1680000,720000,1680000,760000,1720000,760000,1720000,720000,1680000,720000]]}]});

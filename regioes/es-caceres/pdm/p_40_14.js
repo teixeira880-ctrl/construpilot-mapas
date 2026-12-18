@@ -1,0 +1,1 @@
+window.__pdmT("40_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Madroñera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1600000,560000,1600000,600000,1640000,600000,1640000,560000,1600000,560000]]}]});

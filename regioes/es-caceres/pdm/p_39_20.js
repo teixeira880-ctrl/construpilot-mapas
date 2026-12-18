@@ -1,0 +1,1 @@
+window.__pdmT("39_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Jaraicejo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1560000,800000,1560000,840000,1600000,840000,1600000,800000,1560000,800000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("48_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Madrigal de la Vera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1920882,1320000,1920000,1320000,1920000,1320322,1920882,1320000]]}]});

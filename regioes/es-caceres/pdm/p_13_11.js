@@ -1,0 +1,1 @@
+window.__pdmT("13_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Salorino","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[559582,477348,559006,477590,556691,478216,555908,478695,554061,480000,560000,480000,560000,477003,559582,477348]]}]});

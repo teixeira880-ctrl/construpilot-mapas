@@ -1,0 +1,1 @@
+window.__pdmT("21_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Arroyo de la Luz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[840000,600000,840000,640000,880000,640000,880000,600000,840000,600000]]}]});

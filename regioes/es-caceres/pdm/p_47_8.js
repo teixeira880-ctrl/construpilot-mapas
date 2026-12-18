@@ -1,0 +1,1 @@
+window.__pdmT("47_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Logrosán","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1880000,320000,1880000,360000,1920000,360000,1920000,320000,1880000,320000]]}]});

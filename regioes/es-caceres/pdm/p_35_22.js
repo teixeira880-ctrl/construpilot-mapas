@@ -1,0 +1,1 @@
+window.__pdmT("35_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Torrejón el Rubio","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1400000,880000,1400000,920000,1440000,920000,1440000,880000,1400000,880000]]}]});

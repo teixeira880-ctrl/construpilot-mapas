@@ -1,0 +1,1 @@
+window.__pdmT("25_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cáceres","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1000000,360000,1000000,400000,1040000,400000,1040000,360000,1000000,360000]]}]});

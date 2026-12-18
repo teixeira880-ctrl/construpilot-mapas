@@ -1,0 +1,1 @@
+window.__pdmT("31_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Oliva de Plasencia","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1242707,1320000,1280000,1320000,1280000,1280000,1240000,1280000,1240000,1317591,1242707,1320000]]}]});

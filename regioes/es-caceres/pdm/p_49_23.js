@@ -1,0 +1,1 @@
+window.__pdmT("49_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valdelacasa de Tajo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1960184,920000,1960000,920000,1960000,920261,1960184,920000]]}]});

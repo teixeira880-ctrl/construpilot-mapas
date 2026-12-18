@@ -1,0 +1,1 @@
+window.__pdmT("49_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"El Gordo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1960000,999416,1960000,1000000,1960228,1000000,1960000,999416]]}]});

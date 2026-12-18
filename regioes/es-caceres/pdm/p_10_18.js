@@ -1,0 +1,1 @@
+window.__pdmT("10_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Membrío","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[400194,755572,402042,757137,404878,760000,440000,760000,440000,720000,400000,720000,400000,755437,400194,755572]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("43_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Losar de la Vera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1720000,1403320,1720832,1403176,1721083,1403032,1723624,1400748,1724232,1400000,1720000,1400000,1720000,1403320,1720000,1403320]]}]});

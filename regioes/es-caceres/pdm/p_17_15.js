@@ -1,0 +1,1 @@
+window.__pdmT("17_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Brozas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[680000,600000,680000,640000,720000,640000,720000,600000,680000,600000]]}]});

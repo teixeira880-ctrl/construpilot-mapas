@@ -1,0 +1,1 @@
+window.__pdmT("14_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Martín de Trevejo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[598938,1353547,600000,1353879,600000,1353261,598938,1353547]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("52_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villar del Pedroso","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2080374,965360,2080875,965825,2081900,965794,2081878,965371,2081744,964530,2081858,960000,2080000,960000,2080000,965086,2080374,965360]]}]});

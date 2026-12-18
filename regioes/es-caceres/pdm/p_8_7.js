@@ -1,0 +1,1 @@
+window.__pdmT("8_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valencia de Alcántara","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[350789,319651,349945,318644,349528,317996,348872,318382,346692,320000,351005,320000,350789,319651]]}]});
