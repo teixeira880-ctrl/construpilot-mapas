@@ -1,0 +1,93 @@
+14:29:56 Comunidade 09 Cataluña/Catalunya
+14:30:12 províncias ['Barcelona', 'Girona', 'Lleida', 'Tarragona'] municípios 1053
+14:30:12 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+14:30:51 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+14:32:09 SIU clases de suelo: 3591
+14:32:09 === Província Barcelona 08 EPSG:25831
+14:32:09 $ osmium extract -O -b 1.340400,41.172800,2.797600,42.343300 -o work_es/es-barcelona.osm.pbf osm/spain.osm.pbf
+14:32:35 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-barcelona.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreat
+14:33:46 OSM: edifícios 498919 elementos de contexto 656577 lugares 25251
+14:33:51 Catastro: 52 feeds territoriais
+14:35:19 Catastro: 7611 municípios
+14:35:19 Catastro: província 08, 311 municípios
+14:35:23   Catastro 1/311 municípios (3794 edifícios)
+14:35:46   Catastro 26/311 municípios (64983 edifícios)
+14:35:57   Catastro 51/311 municípios (118631 edifícios)
+14:36:09   Catastro 76/311 municípios (181565 edifícios)
+14:36:26   Catastro 101/311 municípios (241109 edifícios)
+14:36:43   Catastro 126/311 municípios (334266 edifícios)
+14:36:48   Catastro 151/311 municípios (367321 edifícios)
+14:37:00   Catastro 176/311 municípios (421348 edifícios)
+14:37:33   Catastro 201/311 municípios (513258 edifícios)
+14:37:39   Catastro 226/311 municípios (574440 edifícios)
+14:37:53   Catastro 251/311 municípios (629055 edifícios)
+14:38:01   Catastro 276/311 municípios (684199 edifícios)
+14:38:28   Catastro 301/311 municípios (782837 edifícios)
+14:39:40 Catastro: 888168 edifícios, 0 municípios sem dados, 0 fora da província
+14:39:41 Microsoft: 9 ficheiros
+14:39:42   MS 1/9 (10113 edifícios)
+14:40:03 Microsoft: 591325 edifícios
+14:41:32 Edifícios montados: 1137252 duplicados removidos: 841160 mosaicos: 1247
+14:41:41 Província Barcelona edifícios 1137252 municípios 311 localidades 25251 manchas SIU 9299
+14:41:42 === Província Girona 17 EPSG:25831
+14:41:42 $ osmium extract -O -b 1.704300,41.630600,3.352500,42.515500 -o work_es/es-girona.osm.pbf osm/spain.osm.pbf
+14:42:06 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-girona.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+14:42:45 OSM: edifícios 245415 elementos de contexto 331495 lugares 17491
+14:42:45 Catastro: província 17, 221 municípios
+14:42:48   Catastro 1/221 municípios (843 edifícios)
+14:43:00   Catastro 26/221 municípios (43713 edifícios)
+14:43:12   Catastro 51/221 municípios (92162 edifícios)
+14:43:21   Catastro 76/221 municípios (124688 edifícios)
+14:43:32   Catastro 101/221 municípios (171460 edifícios)
+14:43:44   Catastro 126/221 municípios (213276 edifícios)
+14:43:55   Catastro 151/221 municípios (254974 edifícios)
+14:44:05   Catastro 176/221 municípios (284409 edifícios)
+14:44:12   Catastro 201/221 municípios (309012 edifícios)
+14:44:18 Catastro: 327968 edifícios, 0 municípios sem dados, 0 fora da província
+14:44:19 Microsoft: 6 ficheiros
+14:44:20   MS 1/6 (27413 edifícios)
+14:44:32 Microsoft: 326205 edifícios
+14:45:07 Edifícios montados: 600269 duplicados removidos: 299319 mosaicos: 900
+14:45:13 Província Girona edifícios 600269 municípios 221 localidades 17491 manchas SIU 5758
+14:45:13 === Província Lleida 25 EPSG:25831
+14:45:13 $ osmium extract -O -b 0.300000,41.254200,1.875100,42.881500 -o work_es/es-lleida.osm.pbf osm/spain.osm.pbf
+14:45:38 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-lleida.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+14:46:29 OSM: edifícios 281158 elementos de contexto 409778 lugares 32706
+14:46:29 Catastro: província 25, 231 municípios
+14:46:31   Catastro 1/231 municípios (334 edifícios)
+14:46:42   Catastro 26/231 municípios (35152 edifícios)
+14:46:51   Catastro 51/231 municípios (64469 edifícios)
+14:47:00   Catastro 76/231 municípios (86156 edifícios)
+14:47:08   Catastro 101/231 municípios (100309 edifícios)
+14:47:13   Catastro 126/231 municípios (122089 edifícios)
+14:47:20   Catastro 151/231 municípios (137223 edifícios)
+14:47:28   Catastro 176/231 municípios (155643 edifícios)
+14:47:37   Catastro 201/231 municípios (180108 edifícios)
+14:47:43   Catastro 226/231 municípios (205236 edifícios)
+14:47:59 Catastro: 226390 edifícios, 0 municípios sem dados, 0 fora da província
+14:48:00 Microsoft: 11 ficheiros
+14:48:00   MS 1/11 (66 edifícios)
+14:48:15   MS 11/11 (386317 edifícios)
+14:48:16 Microsoft: 386317 edifícios
+14:48:46 Edifícios montados: 655609 duplicados removidos: 238256 mosaicos: 1681
+14:48:55 Província Lleida edifícios 655609 municípios 231 localidades 32706 manchas SIU 5447
+14:48:56 === Província Tarragona 43 EPSG:25831
+14:48:56 $ osmium extract -O -b 0.139100,40.503000,1.673200,41.602600 -o work_es/es-tarragona.osm.pbf osm/spain.osm.pbf
+14:49:20 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-tarragona.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreat
+14:49:54 OSM: edifícios 228222 elementos de contexto 308855 lugares 15103
+14:49:54 Catastro: província 43, 184 municípios
+14:50:00   Catastro 1/184 municípios (1355 edifícios)
+14:50:12   Catastro 26/184 municípios (52237 edifícios)
+14:50:27   Catastro 51/184 municípios (102157 edifícios)
+14:50:32   Catastro 76/184 municípios (129773 edifícios)
+14:50:45   Catastro 101/184 municípios (166739 edifícios)
+14:50:59   Catastro 126/184 municípios (203249 edifícios)
+14:51:04   Catastro 151/184 municípios (248521 edifícios)
+14:51:19   Catastro 176/184 municípios (312375 edifícios)
+14:51:33 Catastro: 351542 edifícios, 0 municípios sem dados, 0 fora da província
+14:51:34 Microsoft: 6 ficheiros
+14:51:35   MS 1/6 (25260 edifícios)
+14:51:47 Microsoft: 346408 edifícios
+14:52:17 Edifícios montados: 699729 duplicados removidos: 226443 mosaicos: 1087
+14:52:24 Província Tarragona edifícios 699729 municípios 184 localidades 15103 manchas SIU 4627
+14:52:25 FIM Cataluña/Catalunya 4
