@@ -1,0 +1,24 @@
+15:27:18 Comunidade 06 Cantabria
+15:27:21 províncias ['Cantabria'] municípios 174
+15:27:21 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+15:28:02 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+15:28:27 SIU clases de suelo: 531
+15:28:27 === Província Cantabria 39 EPSG:25830
+15:28:27 $ osmium extract -O -b -4.871700,42.738100,-3.129600,43.533700 -o work_es/es-cantabria.osm.pbf osm/spain.osm.pbf
+15:28:50 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-cantabria.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreat
+15:29:15 OSM: edifícios 177564 elementos de contexto 209667 lugares 19394
+15:29:16 Catastro: 52 feeds territoriais
+15:30:18 Catastro: 7611 municípios
+15:30:18 Catastro: província 39, 103 municípios
+15:30:20   Catastro 1/103 municípios (2326 edifícios)
+15:32:09   Catastro 26/103 municípios (48075 edifícios)
+15:32:45   Catastro 51/103 municípios (88429 edifícios)
+15:32:47   Catastro 76/103 municípios (139209 edifícios)
+15:33:50   Catastro 101/103 municípios (187715 edifícios)
+15:33:52 Catastro: 202244 edifícios, 6 municípios sem dados, 0 fora da província
+15:33:52 Microsoft: 6 ficheiros
+15:33:54   MS 1/6 (42807 edifícios)
+15:33:58 Microsoft: 130120 edifícios
+15:34:16 Edifícios montados: 338246 duplicados removidos: 171682 mosaicos: 869
+15:34:22 Província Cantabria edifícios 338246 municípios 102 localidades 19394 manchas SIU 5588
+15:34:22 FIM Cantabria 1
