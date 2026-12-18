@@ -1,0 +1,22 @@
+13:27:34 Comunidade 19 Ciudad Autónoma de Melilla
+13:27:35 províncias ['Melilla'] municípios 1
+13:27:35 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+13:27:37 SIU clases de suelo: 6
+13:27:37 === Província Melilla 52 EPSG:25830
+13:27:37 $ osmium extract -O -b -2.990300,35.245500,-2.903200,35.340300 -o work_es/es-melilla.osm.pbf osm/spain.osm.pbf
+13:27:58 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-melilla.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+13:27:59 OSM: edifícios 4833 elementos de contexto 4574 lugares 16
+13:30:14   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:32:34   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:40:29   repetir em 80s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:54:32 Catastro: 52 feeds territoriais
+13:55:51 Catastro: 7611 municípios
+13:55:51 Catastro: província 52, 5 municípios
+13:57:34   Catastro 1/5 municípios (0 edifícios)
+13:57:34 Catastro: 0 edifícios, 1 municípios sem dados, 42632 fora da província
+13:57:35 Microsoft: 1 ficheiros
+13:57:35   MS 1/1 (5290 edifícios)
+13:57:35 Microsoft: 5290 edifícios
+13:57:36 Edifícios montados: 7161 duplicados removidos: 2962 mosaicos: 11
+13:57:39 Província Melilla edifícios 7161 municípios 1 localidades 16 manchas SIU 96
+13:57:39 FIM Ciudad Autónoma de Melilla 1
