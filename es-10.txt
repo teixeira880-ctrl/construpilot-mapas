@@ -1,0 +1,70 @@
+14:55:33 Comunidade 10 Comunitat Valenciana
+14:55:37 províncias ['Alacant/Alicante', 'Castelló/Castellón', 'València/Valencia'] municípios 782
+14:55:37 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+14:56:16 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+14:56:53 SIU clases de suelo: 1960
+14:56:54 === Província Alacant/Alicante 03 EPSG:25830
+14:56:54 $ osmium extract -O -b -1.114100,37.823900,0.254000,38.907400 -o work_es/es-alacant-alicante.osm.pbf osm/spain.osm.pbf
+14:57:16 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-alacant-alicante.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,
+14:57:53 OSM: edifícios 399158 elementos de contexto 297331 lugares 9070
+14:57:57 Catastro: 52 feeds territoriais
+14:59:21 Catastro: 7611 municípios
+14:59:21 Catastro: província 03, 141 municípios
+14:59:25   Catastro 1/141 municípios (874 edifícios)
+15:01:10   Catastro 26/141 municípios (69691 edifícios)
+15:01:38   Catastro 51/141 municípios (137732 edifícios)
+15:01:44   Catastro 76/141 municípios (284138 edifícios)
+15:02:28   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/03/03106-PLANES/A.ES.SDGC.BU.03106.zip URLError(ConnectionRefusedError(111, 'Connection refused'))
+15:11:14   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/03/03101-PEDREGUER/A.ES.SDGC.BU.03101.zip TimeoutError('The read operation timed out')
+15:11:14   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/03/03105-EL%20PINOS%20PINOSO/A.ES.SDGC.BU.03105.zip TimeoutError('The read operation timed out')
+15:11:1415:11:14    repetir em 5s   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/03/03099-ORIHUELA/A.ES.SDGC.BU.03099.ziphttps://www.catastro.hacienda.gob.es/INSPIRE/Buildings/03/03102-PEGO/A.ES.SDGC.BU.03102.zip  TimeoutError('The read operation timed out')TimeoutError('The read operation timed out')
+
+15:11:50   Catastro 101/141 municípios (430091 edifícios)
+15:11:54   Catastro 126/141 municípios (542221 edifícios)
+15:11:59 Catastro: 639920 edifícios, 2 municípios sem dados, 0 fora da província
+15:12:00 Microsoft: 6 ficheiros
+15:12:01   MS 1/6 (15771 edifícios)
+15:12:10 Microsoft: 244496 edifícios
+15:12:53 Edifícios montados: 909568 duplicados removidos: 374006 mosaicos: 933
+15:13:00 Província Alacant/Alicante edifícios 909568 municípios 141 localidades 9070 manchas SIU 4851
+15:13:00 === Província Castelló/Castellón 12 EPSG:25830
+15:13:00 $ osmium extract -O -b -0.866300,39.694700,0.710300,40.808600 -o work_es/es-castello-castellon.osm.pbf osm/spain.osm.pbf
+15:13:23 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-castello-castellon.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=gras
+15:13:41 OSM: edifícios 125549 elementos de contexto 184504 lugares 14115
+15:13:41 Catastro: província 12, 135 municípios
+15:13:48   Catastro 1/135 municípios (2443 edifícios)
+15:15:30   Catastro 26/135 municípios (59928 edifícios)
+15:15:32   Catastro 51/135 municípios (100382 edifícios)
+15:15:33   Catastro 76/135 municípios (138304 edifícios)
+15:16:15   Catastro 101/135 municípios (161176 edifícios)
+15:16:17   Catastro 126/135 municípios (211374 edifícios)
+15:16:19 Catastro: 261348 edifícios, 3 municípios sem dados, 0 fora da província
+15:16:20 Microsoft: 7 ficheiros
+15:16:21   MS 1/7 (17999 edifícios)
+15:16:25 Microsoft: 75816 edifícios
+15:16:39 Edifícios montados: 391833 duplicados removidos: 70880 mosaicos: 1415
+15:16:46 Província Castelló/Castellón edifícios 391833 municípios 135 localidades 14115 manchas SIU 2619
+15:16:46 === Província València/Valencia 46 EPSG:25830
+15:16:46 $ osmium extract -O -b -1.548900,38.666600,-0.004800,40.231700 -o work_es/es-valencia-valencia.osm.pbf osm/spain.osm.pbf
+15:17:10 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-valencia-valencia.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass
+15:18:04 OSM: edifícios 446411 elementos de contexto 462596 lugares 22154
+15:18:04 Catastro: província 46, 266 municípios
+15:18:07   Catastro 1/266 municípios (2203 edifícios)
+15:18:24   Catastro 26/266 municípios (64972 edifícios)
+15:18:39   Catastro 51/266 municípios (112857 edifícios)
+15:18:48   Catastro 76/266 municípios (151978 edifícios)
+15:20:26   Catastro 101/266 municípios (202353 edifícios)
+15:20:50   Catastro 126/266 municípios (270267 edifícios)
+15:20:55   Catastro 151/266 municípios (345179 edifícios)
+15:20:57   Catastro 176/266 municípios (400030 edifícios)
+15:21:01   Catastro 201/266 municípios (488379 edifícios)
+15:21:05   Catastro 226/266 municípios (568014 edifícios)
+15:21:21   Catastro 251/266 municípios (652933 edifícios)
+15:22:09 Catastro: 728057 edifícios, 2 municípios sem dados, 0 fora da província
+15:22:10 Microsoft: 12 ficheiros
+15:22:11   MS 1/12 (14336 edifícios)
+15:22:21   MS 11/12 (223430 edifícios)
+15:22:23 Microsoft: 238919 edifícios
+15:23:12 Edifícios montados: 1060225 duplicados removidos: 353162 mosaicos: 2396
+15:23:22 Província València/Valencia edifícios 1060225 municípios 266 localidades 22154 manchas SIU 6739
+15:23:23 FIM Comunitat Valenciana 3
