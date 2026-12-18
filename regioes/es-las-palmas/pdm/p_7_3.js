@@ -1,0 +1,1 @@
+window.__pdmT("7_3",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Bartolomé de Tirajana","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[280000,120000,280000,160000,320000,160000,320000,120000,280000,120000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("2_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Aldea de San Nicolás","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[80000,240000,80000,280000,120000,280000,120000,240000,80000,240000]]}]});

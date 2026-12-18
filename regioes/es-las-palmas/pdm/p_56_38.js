@@ -1,0 +1,1 @@
+window.__pdmT("56_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Teguise","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2240000,1520000,2240000,1560000,2280000,1560000,2280000,1520000,2240000,1520000]]}]});

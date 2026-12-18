@@ -1,0 +1,1 @@
+window.__pdmT("44_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Betancuria","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1760000,800000,1760000,840000,1800000,840000,1800000,800000,1760000,800000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("12_3",{"p":[{"n":"Suelo urbano","c":"SIU","m":"Agüimes","e":0,"u":1,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[486854,157795,486736,157667,486560,157827,488307,160000,488642,160000,486854,157795]]}]});
