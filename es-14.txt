@@ -1,0 +1,31 @@
+15:44:00 Comunidade 14 Región de Murcia
+15:44:02 províncias ['Murcia'] municípios 155
+15:44:02 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+15:44:43 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+15:45:07 SIU clases de suelo: 586
+15:45:07 === Província Murcia 30 EPSG:25830
+15:45:07 $ osmium extract -O -b -2.364200,37.353900,-0.628100,38.775100 -o work_es/es-murcia.osm.pbf osm/spain.osm.pbf
+15:45:39 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-murcia.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+15:46:45 OSM: edifícios 360827 elementos de contexto 368859 lugares 15351
+15:46:48 Catastro: 52 feeds territoriais
+15:47:41 Catastro: 7611 municípios
+15:47:41 Catastro: província 30, 42 municípios
+15:47:46   Catastro 1/42 municípios (8400 edifícios)
+15:49:22   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/30/30030-MURCIA/A.ES.SDGC.BU.30030.zip URLError(ConnectionRefusedError(111, 'Connection refused'))
+15:50:35   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/30/30030-MURCIA/A.ES.SDGC.BU.30030.zip URLError(ConnectionResetError(104, 'Connection reset by peer'))
+15:58:08   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/30/30029-MULA/A.ES.SDGC.BU.30029.zip TimeoutError('The read operation timed out')
+15:58:08   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/30/30024-LORCA/A.ES.SDGC.BU.30024.zip TimeoutError('The read operation timed out')
+15:58:08   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/30/30026-MAZARRON/A.ES.SDGC.BU.30026.zip TimeoutError('The read operation timed out')
+15:58:08   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/30/30027-MOLINA%20DE%20SEGURA/A.ES.SDGC.BU.30027.zip TimeoutError('The read operation timed out')
+15:58:08   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/30/30028-MORATALLA/A.ES.SDGC.BU.30028.zip TimeoutError('The read operation timed out')
+16:08:22   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/30/30026-MAZARRON/A.ES.SDGC.BU.30026.zip TimeoutError('The read operation timed out')
+16:08:22   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/30/30027-MOLINA%20DE%20SEGURA/A.ES.SDGC.BU.30027.zip TimeoutError('The read operation timed out')
+16:08:22   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/30/30024-LORCA/A.ES.SDGC.BU.30024.zip TimeoutError('The read operation timed out')
+16:08:58   Catastro 26/42 municípios (240886 edifícios)
+16:09:14 Catastro: 479145 edifícios, 0 municípios sem dados, 0 fora da província
+16:09:15 Microsoft: 8 ficheiros
+16:09:17   MS 1/8 (32916 edifícios)
+16:09:34 Microsoft: 317504 edifícios
+16:10:48 Edifícios montados: 834724 duplicados removidos: 322752 mosaicos: 1575
+16:10:56 Província Murcia edifícios 834724 municípios 45 localidades 15351 manchas SIU 11368
+16:10:57 FIM Región de Murcia 1
