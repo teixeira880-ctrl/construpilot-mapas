@@ -1,0 +1,1 @@
+window.__pdmT("46_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Orce","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1840206,1122689,1840326,1121619,1840230,1120000,1840000,1120000,1840000,1122721,1840206,1122689]]}]});

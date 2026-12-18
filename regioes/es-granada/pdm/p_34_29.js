@@ -1,0 +1,1 @@
+window.__pdmT("34_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cortes de Baza","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1360000,1160000,1360000,1200000,1400000,1200000,1400000,1160000,1360000,1160000]]}]});

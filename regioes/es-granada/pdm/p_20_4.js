@@ -1,0 +1,1 @@
+window.__pdmT("20_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vélez de Benaudalla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[800000,160000,800000,200000,840000,200000,840000,160000,800000,160000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("24_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Morelábor","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[960681,829760,960000,829534,960000,840000,964417,840000,960681,829760]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("6_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Montefrío","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[275678,840311,277868,841151,278888,842161,280000,841986,280000,840000,275021,840000,275678,840311]]}]});

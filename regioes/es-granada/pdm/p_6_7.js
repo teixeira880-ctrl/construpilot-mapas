@@ -1,0 +1,1 @@
+window.__pdmT("6_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alhama de Granada","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[276809,316400,272273,316706,269318,319003,268631,320000,280000,320000,280000,313790,276809,316400]]}]});

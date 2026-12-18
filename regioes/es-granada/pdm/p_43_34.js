@@ -1,0 +1,1 @@
+window.__pdmT("43_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Puebla de Don Fadrique","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1720000,1360000,1720000,1400000,1760000,1400000,1760000,1360000,1720000,1360000]]}]});

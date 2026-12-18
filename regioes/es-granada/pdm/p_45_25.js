@@ -1,0 +1,1 @@
+window.__pdmT("45_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cúllar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1803798,1000429,1804602,1000000,1800000,1000000,1800000,1003339,1803798,1000429]]}]});

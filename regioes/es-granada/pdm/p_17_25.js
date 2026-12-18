@@ -1,0 +1,1 @@
+window.__pdmT("17_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Campotéjar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[717324,1001533,719371,1002604,720000,1002898,720000,1000000,717815,1000000,717324,1001533]]}]});

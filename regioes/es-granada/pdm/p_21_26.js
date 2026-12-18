@@ -1,0 +1,1 @@
+window.__pdmT("21_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Montejícar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[840026,1042333,840886,1041523,841416,1040933,842036,1040003,842037,1040000,840000,1040000,840000,1042376,840026,1042333]]}]});

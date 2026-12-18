@@ -1,0 +1,1 @@
+window.__pdmT("32_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cuevas del Campo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1310912,1120530,1316002,1122270,1320000,1123768,1320000,1120000,1310217,1120000,1310912,1120530]]}]});

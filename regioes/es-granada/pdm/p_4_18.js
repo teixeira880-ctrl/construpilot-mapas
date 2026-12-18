@@ -1,0 +1,1 @@
+window.__pdmT("4_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Algarinejo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[160000,720000,160000,760000,200000,760000,200000,720000,160000,720000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("41_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Huéscar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1640000,1360000,1640000,1400000,1680000,1400000,1680000,1360000,1640000,1360000]]}]});
