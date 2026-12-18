@@ -1,0 +1,1 @@
+window.__pdmT("22_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Baztan","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[880000,1400000,880000,1440000,920000,1440000,920000,1400000,880000,1400000]]}]});

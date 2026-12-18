@@ -1,0 +1,1 @@
+window.__tile("1_6",{"b":[{"i":"area/1189455806","t":{"name":"Refugio Collado Delantero","building":"yes"},"r":[65544,256724,65734,256684,65748,256776,65563,256814,65544,256724]},{"i":"area/1347463090","t":{"name":"Refugio de Pradito Gil","building":"yes","amenity":"shelter"},"r":[65383,271861,65429,271849,65451,271931,65405,271943,65383,271861]}]});

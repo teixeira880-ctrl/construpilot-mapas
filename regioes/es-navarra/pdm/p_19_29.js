@@ -1,0 +1,1 @@
+window.__pdmT("19_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Esteribar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[799047,1160136,800000,1160362,800000,1160000,798885,1160000,799047,1160136]]}]});

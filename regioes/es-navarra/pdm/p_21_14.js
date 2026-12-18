@@ -1,0 +1,1 @@
+window.__pdmT("21_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Carcastillo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[875567,562623,877843,562385,878742,562385,880000,562435,880000,560000,877640,560000,875567,562623]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("9_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valle de Yerri/Deierri","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[362346,1040372,361296,1040632,360856,1040802,360000,1041319,360000,1080000,400000,1080000,400000,1040000,363559,1040000,362346,1040372]]}]});

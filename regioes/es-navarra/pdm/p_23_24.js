@@ -1,0 +1,1 @@
+window.__pdmT("23_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Aoiz/Agoitz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[959224,997034,959814,997864,960000,998423,960000,996450,959224,997034]]}]});

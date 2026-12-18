@@ -1,0 +1,1 @@
+window.__pdmT("19_1",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ablitas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[798670,74992,797250,77122,796770,78152,796113,80000,800000,80000,800000,72332,798670,74992]]}]});

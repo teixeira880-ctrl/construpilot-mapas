@@ -1,0 +1,1 @@
+window.__pdmT("19_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Noáin (Valle de Elorz)/Noain (Elortzibar)","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[797002,909786,794972,909856,792362,908336,790852,911956,789992,914506,789742,915546,789502,916176,783232,917536,781129,920000,800000,920000,800000,911431,797002,909786]]}]});

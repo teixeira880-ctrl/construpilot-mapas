@@ -1,0 +1,1 @@
+window.__tile("34_0",{"b":[{"i":"area/1559324450","t":{"name":"Corral de las Vacas","building":"yes","addr:street":"Camino del Corral de las Vacas"},"r":[1360357,36725,1360523,36483,1360612,36544,1360586,36581,1360709,36664,1360568,36869,1360357,36725]}]});

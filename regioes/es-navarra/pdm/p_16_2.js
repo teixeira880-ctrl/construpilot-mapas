@@ -1,0 +1,1 @@
+window.__pdmT("16_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cascante","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[679682,116351,677952,117941,677092,119221,676689,120000,680000,120000,680000,116086,679682,116351]]}]});

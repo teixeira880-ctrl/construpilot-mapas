@@ -1,0 +1,1 @@
+window.__pdmT("14_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Larraga","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[560587,719275,560000,717565,560000,720000,560857,720000,560587,719275]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("28_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sangüesa/Zangoza","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1121330,799345,1120710,798295,1120040,797765,1120000,797712,1120000,800000,1122027,800000,1121330,799345]]}]});

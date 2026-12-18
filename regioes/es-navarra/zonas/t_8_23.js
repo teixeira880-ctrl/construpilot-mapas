@@ -1,0 +1,1 @@
+window.__tile("8_23",{"b":[{"i":"area/729019842","t":{"name":"Ermita de Santiago de Lokiz","building":"chapel","amenity":"place_of_worship"},"r":[336707,926000,336723,925858,336937,925882,336931,925932,336962,925935,336952,926027,336707,926000]}]});

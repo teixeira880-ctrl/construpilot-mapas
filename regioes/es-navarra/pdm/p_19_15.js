@@ -1,0 +1,1 @@
+window.__pdmT("19_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Olite/Erriberri","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[765778,638467,766188,634197,766358,631847,766458,631217,760000,624617,760000,640000,765764,640000,765778,638467]]}]});

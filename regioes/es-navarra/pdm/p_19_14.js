@@ -1,0 +1,1 @@
+window.__pdmT("19_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Caparroso","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[763087,564208,763117,562428,763257,560378,763297,560000,760000,560000,760000,574533,763087,564208]]}]});

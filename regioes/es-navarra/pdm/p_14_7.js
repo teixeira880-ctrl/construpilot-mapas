@@ -1,0 +1,1 @@
+window.__pdmT("14_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Corella","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[591694,280010,598534,286530,600000,290820,600000,280000,591683,280000,591694,280010]]}]});
