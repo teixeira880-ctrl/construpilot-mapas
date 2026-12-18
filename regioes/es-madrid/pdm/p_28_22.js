@@ -1,0 +1,1 @@
+window.__pdmT("28_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valdeavero","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1131637,881079,1132118,881734,1132439,885277,1132863,883378,1134320,880000,1130295,880000,1131637,881079]]}]});

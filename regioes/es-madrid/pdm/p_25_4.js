@@ -1,0 +1,1 @@
+window.__pdmT("25_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Colmenar de Oreja","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1020083,199921,1019821,199839,1019530,199845,1019342,199913,1019207,200000,1020238,200000,1020083,199921]]}]});

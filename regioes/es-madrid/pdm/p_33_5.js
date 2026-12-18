@@ -1,0 +1,1 @@
+window.__pdmT("33_5",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Estremera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1326690,238491,1324277,235963,1323495,235443,1321366,234141,1320000,233916,1320000,240000,1328277,240000,1326690,238491]]}]});

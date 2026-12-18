@@ -1,0 +1,1 @@
+window.__pdmT("9_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santa María de la Alameda","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[388031,843610,396148,846448,400000,847217,400000,840000,379936,840000,388031,843610]]}]});

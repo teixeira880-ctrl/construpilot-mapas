@@ -1,0 +1,1 @@
+window.__pdmT("13_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"El Álamo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[556668,394786,554542,398046,553390,398094,551780,400000,560000,400000,560000,395238,556668,394786]]}]});

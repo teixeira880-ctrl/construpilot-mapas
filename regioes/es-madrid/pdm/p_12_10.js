@@ -1,0 +1,1 @@
+window.__pdmT("12_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Navalcarnero","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[513904,439938,513649,440000,520000,440000,520000,439968,513904,439938]]}]});

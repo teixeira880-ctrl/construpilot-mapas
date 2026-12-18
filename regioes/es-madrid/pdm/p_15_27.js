@@ -1,0 +1,1 @@
+window.__pdmT("15_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Rascafría","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[600123,1117359,601816,1119777,601838,1120000,640000,1120000,640000,1080000,600000,1080000,600000,1117273,600123,1117359]]}]});
