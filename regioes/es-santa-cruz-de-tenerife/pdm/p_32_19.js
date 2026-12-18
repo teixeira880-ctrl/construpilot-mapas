@@ -1,0 +1,1 @@
+window.__pdmT("32_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Buenavista del Norte","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1319936,799400,1319692,799718,1319552,799816,1319333,799858,1318819,799994,1318818,800000,1320000,800000,1320000,799366,1319936,799400]]}]});

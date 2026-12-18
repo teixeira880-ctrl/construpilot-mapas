@@ -1,0 +1,1 @@
+window.__pdmT("38_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Orotava","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1520000,720000,1520000,760000,1560000,760000,1560000,720000,1520000,720000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("41_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Arico","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1640000,680000,1640000,720000,1680000,720000,1680000,680000,1640000,680000]]}]});
