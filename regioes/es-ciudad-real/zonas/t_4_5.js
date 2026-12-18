@@ -1,0 +1,1 @@
+window.__tile("4_5",{"b":[{"i":"area/819555442","t":{"name":"Ermita de Don Miguel","building":"yes","building:levels":"1","amenity":"place_of_worship"},"r":[175641,229977,175649,229903,175699,229908,175691,229982,175641,229977]},{"i":"area/2405103862","t":{"building":"yes","building:levels":"1"},"r":[175496,229930,175503,229891,175561,229901,175554,229939,175496,229930]}]});

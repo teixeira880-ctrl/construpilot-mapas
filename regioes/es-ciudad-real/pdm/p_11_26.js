@@ -1,0 +1,1 @@
+window.__pdmT("11_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Navalpino","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[440000,1040000,440000,1080000,480000,1080000,480000,1040000,440000,1040000]]}]});

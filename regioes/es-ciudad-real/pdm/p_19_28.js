@@ -1,0 +1,1 @@
+window.__pdmT("19_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Retuerta del Bullaque","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[760000,1120000,760000,1160000,800000,1160000,800000,1120000,760000,1120000]]}]});

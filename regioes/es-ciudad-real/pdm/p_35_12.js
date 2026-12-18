@@ -1,0 +1,1 @@
+window.__pdmT("35_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valdepeñas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1400000,480000,1400000,520000,1440000,520000,1440000,480000,1400000,480000]]}]});

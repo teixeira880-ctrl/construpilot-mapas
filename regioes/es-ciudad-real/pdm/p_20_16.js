@@ -1,0 +1,1 @@
+window.__pdmT("20_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Corral de Calatrava","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[800373,644661,800873,644161,803023,641841,803723,640881,804526,640000,800000,640000,800000,645177,800373,644661]]}]});

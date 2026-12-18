@@ -1,0 +1,1 @@
+window.__pdmT("30_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villarrubia de los Ojos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1239224,1080390,1240000,1080653,1240000,1080000,1238260,1080000,1239224,1080390]]}]});

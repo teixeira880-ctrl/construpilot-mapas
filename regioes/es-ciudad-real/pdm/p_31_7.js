@@ -1,0 +1,1 @@
+window.__pdmT("31_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Calzada de Calatrava","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1241113,308371,1240558,307761,1240000,307104,1240000,320000,1251102,320000,1241113,308371]]}]});

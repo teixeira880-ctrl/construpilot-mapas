@@ -1,0 +1,1 @@
+window.__pdmT("41_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Torre de Juan Abad","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1640000,360000,1640000,400000,1680000,400000,1680000,360000,1640000,360000]]}]});

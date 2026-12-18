@@ -1,0 +1,1 @@
+window.__tile("24_0",{"b":[{"i":"area/2026557496","t":{"name":"Ruinas Casas de Fontanarejo Viejo","building":"yes"},"r":[968180,20911,968342,20732,968644,20920,968501,21113,968180,20911]}]});

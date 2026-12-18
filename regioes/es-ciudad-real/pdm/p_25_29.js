@@ -1,0 +1,1 @@
+window.__pdmT("25_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Los Cortijos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1002335,1163097,1002380,1160000,1000000,1160000,1000000,1162940,1002335,1163097]]}]});

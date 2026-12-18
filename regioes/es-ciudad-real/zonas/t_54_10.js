@@ -1,0 +1,1 @@
+window.__tile("54_10",{"b":[{"i":"area/1603483898","t":{"name":"Ermita del Picayo","building":"church","amenity":"place_of_worship"},"r":[2171448,415548,2171482,415464,2171639,415528,2171604,415612,2171448,415548]}]});

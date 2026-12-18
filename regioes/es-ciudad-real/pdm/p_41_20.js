@@ -1,0 +1,1 @@
+window.__pdmT("41_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Manzanares","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1640000,800000,1640000,840000,1680000,840000,1680000,800000,1640000,800000]]}]});

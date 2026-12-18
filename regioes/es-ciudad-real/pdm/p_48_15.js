@@ -1,0 +1,1 @@
+window.__pdmT("48_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villahermosa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1920000,600000,1920000,640000,1960000,640000,1960000,600000,1920000,600000]]}]});

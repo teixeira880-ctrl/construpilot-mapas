@@ -1,0 +1,1 @@
+window.__pdmT("39_5",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castellar de Santiago","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1560000,200000,1560000,240000,1600000,240000,1600000,200000,1560000,200000]]}]});

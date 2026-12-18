@@ -1,0 +1,1 @@
+window.__pdmT("12_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Abenójar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[480000,600000,480000,640000,520000,640000,520000,600000,480000,600000]]}]});

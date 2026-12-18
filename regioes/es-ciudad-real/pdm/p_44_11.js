@@ -1,0 +1,1 @@
+window.__pdmT("44_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villanueva de los Infantes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1760000,440000,1760000,480000,1800000,480000,1800000,440000,1760000,440000]]}]});

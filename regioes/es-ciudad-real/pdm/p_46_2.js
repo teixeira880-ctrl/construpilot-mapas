@@ -1,0 +1,1 @@
+window.__pdmT("46_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villamanrique","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1841004,119937,1840000,118984,1840000,120000,1841065,120000,1841004,119937]]}]});

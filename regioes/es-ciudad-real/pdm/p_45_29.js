@@ -1,0 +1,1 @@
+window.__pdmT("45_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Campo de Criptana","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1800000,1160000,1800000,1200000,1840000,1200000,1840000,1160000,1800000,1160000]]}]});

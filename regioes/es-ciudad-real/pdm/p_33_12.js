@@ -1,0 +1,1 @@
+window.__pdmT("33_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Moral de Calatrava","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1320000,480000,1320000,520000,1360000,520000,1360000,480000,1320000,480000]]}]});

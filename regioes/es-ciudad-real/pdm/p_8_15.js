@@ -1,0 +1,1 @@
+window.__pdmT("8_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almadén","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[320000,600000,320000,640000,360000,640000,360000,600000,320000,600000]]}]});

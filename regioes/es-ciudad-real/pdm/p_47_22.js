@@ -1,0 +1,1 @@
+window.__pdmT("47_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tomelloso","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1880000,880000,1880000,920000,1920000,920000,1920000,880000,1880000,880000]]}]});

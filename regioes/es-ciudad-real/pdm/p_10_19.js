@@ -1,0 +1,1 @@
+window.__pdmT("10_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valdemanco del Esteras","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[400000,789401,400000,800000,408699,800000,400000,789401]]}]});

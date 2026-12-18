@@ -1,0 +1,1 @@
+window.__pdmT("43_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Argamasilla de Alba","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1720000,840000,1720000,880000,1760000,880000,1760000,840000,1720000,840000]]}]});

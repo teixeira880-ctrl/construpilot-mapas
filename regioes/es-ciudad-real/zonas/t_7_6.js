@@ -1,0 +1,1 @@
+window.__tile("7_6",{"b":[{"i":"area/1356857424","t":{"name":"Ermita de la Virgen de las Cruces","building":"yes","amenity":"place_of_worship"},"r":[316134,270646,316253,270599,316240,270566,316360,270525,316403,270630,316171,270730,316134,270646]}]});

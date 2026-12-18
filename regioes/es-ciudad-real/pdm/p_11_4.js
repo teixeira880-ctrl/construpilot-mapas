@@ -1,0 +1,1 @@
+window.__pdmT("11_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almodóvar del Campo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[479570,199074,479505,199294,479493,199574,479628,200000,480000,200000,480000,198925,479570,199074]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("25_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ciudad Real","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1000000,640000,1000000,680000,1040000,680000,1040000,640000,1000000,640000]]}]});

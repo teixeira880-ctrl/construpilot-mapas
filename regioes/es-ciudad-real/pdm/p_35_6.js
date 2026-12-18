@@ -1,0 +1,1 @@
+window.__pdmT("35_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almuradiel","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1411207,240001,1412387,240541,1413266,240000,1411203,240000,1411207,240001]]}]});

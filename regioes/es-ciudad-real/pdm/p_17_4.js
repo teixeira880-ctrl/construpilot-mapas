@@ -1,0 +1,1 @@
+window.__pdmT("17_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fuencaliente","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[680000,160000,680000,200000,720000,200000,720000,160000,680000,160000]]}]});

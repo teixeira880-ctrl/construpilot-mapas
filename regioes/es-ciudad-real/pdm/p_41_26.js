@@ -1,0 +1,1 @@
+window.__pdmT("41_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alcázar de San Juan","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1640000,1040000,1640000,1080000,1680000,1080000,1680000,1040000,1640000,1040000]]}]});

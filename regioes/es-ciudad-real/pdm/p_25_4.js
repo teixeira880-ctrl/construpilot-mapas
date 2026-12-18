@@ -1,0 +1,1 @@
+window.__pdmT("25_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Lorenzo de Calatrava","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1039365,200000,1040000,200000,1040000,198831,1039365,200000]]}]});

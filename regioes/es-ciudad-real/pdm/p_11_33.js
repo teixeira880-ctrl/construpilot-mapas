@@ -1,0 +1,1 @@
+window.__pdmT("11_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Navas de Estena","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[453892,1322183,472652,1334433,476722,1331183,480000,1331072,480000,1320000,450813,1320000,453892,1322183]]}]});
