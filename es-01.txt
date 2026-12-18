@@ -1,0 +1,155 @@
+13:27:39 Comunidade 01 Andalucía
+13:27:44 províncias ['Almería', 'Cádiz', 'Córdoba', 'Granada', 'Huelva', 'Jaén', 'Málaga', 'Sevilla'] municípios 969
+13:27:44 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+13:28:31 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+13:29:09 SIU clases de suelo: 3213
+13:29:09 === Província Almería 04 EPSG:25830
+13:29:09 $ osmium extract -O -b -3.160200,35.917700,-1.610100,37.936200 -o work_es/es-almeria.osm.pbf osm/spain.osm.pbf
+13:29:32 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-almeria.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+13:29:57 OSM: edifícios 192862 elementos de contexto 205587 lugares 12083
+13:32:13   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:34:32   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:42:27   repetir em 80s https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml URLError(TimeoutError(110, 'Connection timed out'))
+13:52:19 Catastro: 52 feeds territoriais
+13:53:48 Catastro: 7611 municípios
+13:53:48 Catastro: província 04, 103 municípios
+13:53:51   Catastro 1/103 municípios (1484 edifícios)
+13:55:36   Catastro 26/103 municípios (38934 edifícios)
+13:55:49   Catastro 51/103 municípios (102843 edifícios)
+13:55:52   Catastro 76/103 municípios (179552 edifícios)
+13:55:55   Catastro 101/103 municípios (263551 edifícios)
+13:55:58 Catastro: 301046 edifícios, 2 municípios sem dados, 0 fora da província
+13:55:58 Microsoft: 6 ficheiros
+13:55:59   MS 1/6 (6033 edifícios)
+13:56:02 Microsoft: 64792 edifícios
+13:56:20 Edifícios montados: 434221 duplicados removidos: 124479 mosaicos: 1359
+13:56:32 Província Almería edifícios 434221 municípios 103 localidades 12083 manchas SIU 4433
+13:56:33 === Província Cádiz 11 EPSG:25830
+13:56:33 $ osmium extract -O -b -6.492100,35.980300,-5.066800,37.072400 -o work_es/es-cadiz.osm.pbf osm/spain.osm.pbf
+13:56:55 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-cadiz.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation_
+13:57:12 OSM: edifícios 119615 elementos de contexto 175297 lugares 8768
+13:57:12 Catastro: província 11, 37 municípios
+13:57:15   Catastro 1/37 municípios (2500 edifícios)
+14:07:40   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11030-ROTA/A.ES.SDGC.BU.11030.zip TimeoutError('The read operation timed out')
+14:07:4014:07:40   repetir em 5s   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11028-PUERTO%20REAL/A.ES.SDGC.BU.11028.zip TimeoutError('The read operation timed out') 
+https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11029-PUERTO%20SERRANO/A.ES.SDGC.BU.11029.zip TimeoutError('The read operation timed out')
+14:07:40   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11027-EL%20PUERTO%20DE%20SANTA%20MARIA/A.ES.SDGC.BU. TimeoutError('The read operation timed out')
+14:07:40   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11015-CHICLANA%20DE%20LA%20FRONTERA/A.ES.SDGC.BU.110 TimeoutError('The read operation timed out')
+14:07:40   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11031-SAN%20FERNANDO/A.ES.SDGC.BU.11031.zip TimeoutError('The read operation timed out')
+14:17:59   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11035-TARIFA/A.ES.SDGC.BU.11035.zip TimeoutError('The read operation timed out')
+14:17:5914:17:59   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11033-SAN%20ROQUE/A.ES.SDGC.BU.11033.zip   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11032-SANLUCAR%20DE%20BARRAMEDA/A.ES.SDGC.BU.11032.z  TimeoutError('The read operation timed out')TimeoutError('The read operation timed out')
+
+14:17:59   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11034-SETENIL%20DE%20LAS%20BODEGAS/A.ES.SDGC.BU.1103 TimeoutError('The read operation timed out')
+14:17:59   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11027-EL%20PUERTO%20DE%20SANTA%20MARIA/A.ES.SDGC.BU. TimeoutError('The read operation timed out')
+14:17:59   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11015-CHICLANA%20DE%20LA%20FRONTERA/A.ES.SDGC.BU.110 TimeoutError('The read operation timed out')
+14:20:29   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11040-VILLALUENGA%20DEL%20ROSARIO/A.ES.SDGC.BU.11040 URLError(TimeoutError(110, 'Connection timed out'))
+14:22:48   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11040-VILLALUENGA%20DEL%20ROSARIO/A.ES.SDGC.BU.11040 URLError(TimeoutError(110, 'Connection timed out'))
+14:24:42   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11040-VILLALUENGA%20DEL%20ROSARIO/A.ES.SDGC.BU.11040 URLError(ConnectionResetError(104, 'Connection reset by peer'))
+14:28:1314:28:13    repetir em 5s   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11032-SANLUCAR%20DE%20BARRAMEDA/A.ES.SDGC.BU.11032.z TimeoutError('The read operation timed out')
+https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11038-UBRIQUE/A.ES.SDGC.BU.11038.zip TimeoutError('The read operation timed out')
+14:28:13   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11039-VEJER%20DE%20LA%20FRONTERA/A.ES.SDGC.BU.11039. TimeoutError('The read operation timed out')
+14:38:33   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11015-CHICLANA%20DE%20LA%20FRONTERA/A.ES.SDGC.BU.110 TimeoutError('The read operation timed out')
+14:38:34   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/11/11027-EL%20PUERTO%20DE%20SANTA%20MARIA/A.ES.SDGC.BU. TimeoutError('The read operation timed out')
+14:39:13   Catastro 26/37 municípios (278276 edifícios)
+14:39:16 Catastro: 318883 edifícios, 0 municípios sem dados, 0 fora da província
+14:39:16 Microsoft: 5 ficheiros
+14:39:18   MS 1/5 (29952 edifícios)
+14:39:23 Microsoft: 147430 edifícios
+14:39:45 Edifícios montados: 412595 duplicados removidos: 173333 mosaicos: 837
+14:39:52 Província Cádiz edifícios 412595 municípios 45 localidades 8768 manchas SIU 3390
+14:39:52 === Província Córdoba 14 EPSG:25830
+14:39:52 $ osmium extract -O -b -5.605800,37.164100,-3.980800,38.749100 -o work_es/es-cordoba.osm.pbf osm/spain.osm.pbf
+14:40:15 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-cordoba.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+14:40:28 OSM: edifícios 82971 elementos de contexto 130928 lugares 13928
+14:40:28 Catastro: província 14, 77 municípios
+14:40:33   Catastro 1/77 municípios (4250 edifícios)
+14:42:39   Catastro 26/77 municípios (88079 edifícios)
+14:44:04   Catastro 51/77 municípios (189154 edifícios)
+14:44:07   Catastro 76/77 municípios (284492 edifícios)
+14:44:11 Catastro: 347068 edifícios, 6 municípios sem dados, 92 fora da província
+14:44:12 Microsoft: 6 ficheiros
+14:44:12   MS 1/6 (7 edifícios)
+14:44:15 Microsoft: 60533 edifícios
+14:44:29 Edifícios montados: 446446 duplicados removidos: 44126 mosaicos: 1981
+14:44:41 Província Córdoba edifícios 446446 municípios 77 localidades 13928 manchas SIU 4151
+14:44:42 === Província Granada 18 EPSG:25830
+14:44:42 $ osmium extract -O -b -4.348100,36.673500,-2.187800,38.104100 -o work_es/es-granada.osm.pbf osm/spain.osm.pbf
+14:45:06 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-granada.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+14:45:59 OSM: edifícios 522754 elementos de contexto 414123 lugares 23345
+14:45:59 Catastro: província 18, 174 municípios
+14:46:02   Catastro 1/174 municípios (365 edifícios)
+14:47:55   Catastro 26/174 municípios (66473 edifícios)
+14:48:33   Catastro 51/174 municípios (105674 edifícios)
+14:48:35   Catastro 76/174 municípios (155883 edifícios)
+14:48:39   Catastro 101/174 municípios (223530 edifícios)
+14:48:47   Catastro 126/174 municípios (295515 edifícios)
+14:50:36   Catastro 151/174 municípios (350885 edifícios)
+14:50:39 Catastro: 408135 edifícios, 7 municípios sem dados, 0 fora da província
+14:50:41 Microsoft: 9 ficheiros
+14:50:41   MS 1/9 (1643 edifícios)
+14:50:46 Microsoft: 75388 edifícios
+14:51:17 Edifícios montados: 744707 duplicados removidos: 261570 mosaicos: 2134
+14:51:29 Província Granada edifícios 744707 municípios 174 localidades 23345 manchas SIU 4947
+14:51:30 === Província Huelva 21 EPSG:25829
+14:51:30 $ osmium extract -O -b -7.543000,36.775100,-6.101700,38.228300 -o work_es/es-huelva.osm.pbf osm/spain.osm.pbf
+14:51:53 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-huelva.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+14:52:03 OSM: edifícios 45021 elementos de contexto 105461 lugares 10882
+14:52:03 Catastro: província 21, 80 municípios
+14:52:07   Catastro 1/80 municípios (1167 edifícios)
+14:53:59   Catastro 26/80 municípios (95049 edifícios)
+14:54:01   Catastro 51/80 municípios (163254 edifícios)
+14:54:04   Catastro 76/80 municípios (231386 edifícios)
+14:54:06 Catastro: 251727 edifícios, 3 municípios sem dados, 0 fora da província
+14:54:06 Microsoft: 5 ficheiros
+14:54:07   MS 1/5 (8 edifícios)
+14:54:11 Microsoft: 89721 edifícios
+14:54:25 Edifícios montados: 331038 duplicados removidos: 55431 mosaicos: 1146
+14:54:34 Província Huelva edifícios 331038 municípios 80 localidades 10882 manchas SIU 2899
+14:54:34 === Província Jaén 23 EPSG:25830
+14:54:34 $ osmium extract -O -b -4.307600,37.358300,-2.415400,38.553000 -o work_es/es-jaen.osm.pbf osm/spain.osm.pbf
+14:54:57 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-jaen.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation_g
+14:55:11 OSM: edifícios 67631 elementos de contexto 122171 lugares 15250
+14:55:11 Catastro: província 23, 97 municípios
+14:55:14   Catastro 1/97 municípios (1339 edifícios)
+14:57:01   Catastro 26/97 municípios (97679 edifícios)
+14:57:17   Catastro 51/97 municípios (145697 edifícios)
+14:57:21   Catastro 76/97 municípios (247618 edifícios)
+14:58:14 Catastro: 346827 edifícios, 3 municípios sem dados, 0 fora da província
+14:58:15 Microsoft: 9 ficheiros
+14:58:15   MS 1/9 (7 edifícios)
+14:58:20 Microsoft: 78797 edifícios
+14:58:37 Edifícios montados: 416182 duplicados removidos: 77073 mosaicos: 1776
+14:58:48 Província Jaén edifícios 416182 municípios 97 localidades 15250 manchas SIU 3996
+14:58:49 === Província Málaga 29 EPSG:25830
+14:58:49 $ osmium extract -O -b -5.631800,36.290300,-3.746000,37.302200 -o work_es/es-malaga.osm.pbf osm/spain.osm.pbf
+14:59:13 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-malaga.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+14:59:45 OSM: edifícios 268078 elementos de contexto 265343 lugares 12722
+14:59:45 Catastro: província 29, 103 municípios
+14:59:52   Catastro 1/103 municípios (3169 edifícios)
+15:00:16   Catastro 26/103 municípios (107336 edifícios)
+15:01:53   Catastro 51/103 municípios (192200 edifícios)
+15:01:59   Catastro 76/103 municípios (302086 edifícios)
+15:02:53   Catastro 101/103 municípios (404240 edifícios)
+15:02:56 Catastro: 470638 edifícios, 2 municípios sem dados, 0 fora da província
+15:02:57 Microsoft: 6 ficheiros
+15:02:58   MS 1/6 (1142 edifícios)
+15:03:02 Microsoft: 88282 edifícios
+15:03:34 Edifícios montados: 591131 duplicados removidos: 235867 mosaicos: 1111
+15:03:41 Província Málaga edifícios 591131 municípios 103 localidades 12722 manchas SIU 5896
+15:03:42 === Província Sevilla 41 EPSG:25830
+15:03:42 $ osmium extract -O -b -6.558500,36.822400,-4.633400,38.217400 -o work_es/es-sevilla.osm.pbf osm/spain.osm.pbf
+15:04:05 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-sevilla.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+15:04:25 OSM: edifícios 108611 elementos de contexto 227827 lugares 16469
+15:04:25 Catastro: província 41, 106 municípios
+15:04:28   Catastro 1/106 municípios (2154 edifícios)
+15:05:03   Catastro 26/106 municípios (165331 edifícios)
+15:05:33   Catastro 51/106 municípios (317027 edifícios)
+15:07:25   Catastro 76/106 municípios (473770 edifícios)
+15:07:32   Catastro 101/106 municípios (609620 edifícios)
+15:08:06 Catastro: 685216 edifícios, 3 municípios sem dados, 0 fora da província
+15:08:06 Microsoft: 7 ficheiros
+15:08:07   MS 1/7 (8764 edifícios)
+15:08:11 Microsoft: 86242 edifícios
+15:08:38 Edifícios montados: 771157 duplicados removidos: 108912 mosaicos: 2022
+15:08:49 Província Sevilla edifícios 771157 municípios 106 localidades 16469 manchas SIU 5166
+15:08:50 FIM Andalucía 8
