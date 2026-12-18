@@ -1,0 +1,1 @@
+window.__pdmT("27_37",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tella-Sin","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1081439,1512533,1080000,1501817,1080000,1512051,1081439,1512533]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("5_40",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valle de Hecho","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[200000,1600000,200000,1640000,240000,1640000,240000,1600000,200000,1600000]]}]});

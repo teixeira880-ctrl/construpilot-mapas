@@ -1,0 +1,1 @@
+window.__pdmT("10_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Sotonera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[429586,1121890,430606,1122500,431506,1120660,431706,1120080,431716,1120000,428138,1120000,429586,1121890]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("21_37",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Bielsa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[879573,1519408,878863,1519888,878548,1520000,880000,1520000,880000,1518959,879573,1519408]]}]});

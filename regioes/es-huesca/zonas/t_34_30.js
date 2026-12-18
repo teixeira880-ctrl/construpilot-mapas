@@ -1,0 +1,1 @@
+window.__tile("34_30",{"b":[{"i":"area/1400346980","t":{"name":"Ermita de el Nuestra Señora de Rigatell","building":"chapel"},"r":[1399485,1203065,1399491,1203007,1399572,1203015,1399566,1203074,1399485,1203065]}]});

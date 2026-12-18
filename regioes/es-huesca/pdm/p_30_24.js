@@ -1,0 +1,1 @@
+window.__pdmT("30_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Benabarre","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1239673,966163,1239493,966873,1239533,967993,1239993,972453,1240000,973552,1240000,965698,1239673,966163]]}]});

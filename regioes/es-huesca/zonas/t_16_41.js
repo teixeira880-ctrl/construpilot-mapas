@@ -1,0 +1,1 @@
+window.__tile("16_41",{"b":[{"i":"area/1418420518","t":{"name":"Cabana Bramatuera","building":"yes","building:levels":"2","amenity":"shelter"},"r":[652723,1650780,652804,1650753,652838,1650852,652757,1650879,652723,1650780]}]});

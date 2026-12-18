@@ -1,0 +1,1 @@
+window.__pdmT("29_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tamarite de Litera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1162349,477965,1162479,475295,1161729,474455,1160000,472998,1160000,480000,1162381,480000,1162349,477965]]}]});

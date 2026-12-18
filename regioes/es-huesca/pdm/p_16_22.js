@@ -1,0 +1,1 @@
+window.__pdmT("16_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ibieca","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[676624,918548,676264,918618,675604,919048,675156,920000,680000,920000,680000,918963,676624,918548]]}]});

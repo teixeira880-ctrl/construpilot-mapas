@@ -1,0 +1,1 @@
+window.__pdmT("25_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Secastilla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1034084,957855,1034065,958345,1033795,959865,1033755,960000,1038389,960000,1034084,957855]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("15_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sabiñánigo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[600647,1358879,601557,1358609,600587,1356429,600000,1355308,600000,1359569,600647,1358879]]}]});

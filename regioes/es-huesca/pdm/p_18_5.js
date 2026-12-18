@@ -1,0 +1,1 @@
+window.__pdmT("18_5",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Peñalba","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[757388,234959,754898,238589,754184,240000,760000,240000,760000,230801,757388,234959]]}]});

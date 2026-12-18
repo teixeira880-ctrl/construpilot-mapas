@@ -1,0 +1,1 @@
+window.__pdmT("33_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castejón de Sos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1321411,1400792,1321618,1400000,1320000,1400000,1320000,1400339,1321411,1400792]]}]});

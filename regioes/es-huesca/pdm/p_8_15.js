@@ -1,0 +1,1 @@
+window.__pdmT("8_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Torralba de Aragón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[359440,632233,358170,633853,359486,640000,360000,640000,360000,631661,359440,632233]]}]});

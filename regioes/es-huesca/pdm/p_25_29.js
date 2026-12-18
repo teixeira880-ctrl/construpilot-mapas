@@ -1,0 +1,1 @@
+window.__pdmT("25_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Aínsa-Sobrarbe","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1000000,1197270,1000000,1200000,1003161,1200000,1000000,1197270]]}]});

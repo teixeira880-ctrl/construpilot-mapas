@@ -1,0 +1,1 @@
+window.__pdmT("4_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Gurrea de Gállego","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[160000,760000,160000,800000,200000,800000,200000,760000,160000,760000]]}]});

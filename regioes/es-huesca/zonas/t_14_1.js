@@ -1,0 +1,1 @@
+window.__tile("14_1",{"b":[{"i":"area/2019476864","t":{"name":"Refugio de tormenta para ganado","building":"yes"},"r":[560524,45834,560535,45796,560599,45813,560589,45854,560524,45834]}]});

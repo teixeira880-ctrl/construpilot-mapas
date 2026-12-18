@@ -1,0 +1,1 @@
+window.__pdmT("15_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castejón de Monegros","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[639388,317159,637488,317809,634918,318319,633558,318409,632178,319109,631744,320000,640000,320000,640000,317559,639388,317159]]}]});

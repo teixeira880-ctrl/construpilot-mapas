@@ -1,0 +1,1 @@
+window.__pdmT("19_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sariñena","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[760000,560000,760000,600000,800000,600000,800000,560000,760000,560000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("30_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Albelda","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1236492,680174,1238392,680954,1239852,681704,1240000,681817,1240000,680000,1235578,680000,1236492,680174]]}]});
