@@ -1,0 +1,1 @@
+window.__pdmT("8_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villanueva de los Castillejos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[320000,760000,320000,800000,360000,800000,360000,760000,320000,760000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("9_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santa Bárbara de Casa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[389085,1138405,383089,1120000,360000,1120000,360000,1160000,396053,1160000,389085,1138405]]}]});

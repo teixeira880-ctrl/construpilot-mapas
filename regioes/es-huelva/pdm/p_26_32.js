@@ -1,0 +1,1 @@
+window.__pdmT("26_32",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santa Olalla del Cala","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1077280,1318549,1072626,1319261,1072461,1319340,1072031,1320000,1080000,1320000,1080000,1318119,1077280,1318549]]}]});

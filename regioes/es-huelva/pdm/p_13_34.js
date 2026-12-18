@@ -1,0 +1,1 @@
+window.__pdmT("13_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Aroche","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[520000,1360000,520000,1400000,560000,1400000,560000,1360000,520000,1360000]]}]});

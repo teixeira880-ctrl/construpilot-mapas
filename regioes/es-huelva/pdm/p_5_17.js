@@ -1,0 +1,1 @@
+window.__pdmT("5_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ayamonte","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[203435,680000,200000,680000,200000,682949,203435,680000]]}]});

@@ -1,0 +1,1 @@
+window.__tile("1_21",{"b":[{"i":"area/693321544","t":{"name":"Antigo Posto Fiscal do Barranco do Álamo","building":"yes"},"r":[72914,872411,72924,872296,73009,872303,72999,872419,72914,872411]}]});

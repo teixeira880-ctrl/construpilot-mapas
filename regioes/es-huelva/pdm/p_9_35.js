@@ -1,0 +1,1 @@
+window.__pdmT("9_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Rosal de la Frontera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[399698,1418362,399649,1418531,399743,1418661,399930,1418800,399971,1418921,399997,1419173,400000,1419188,400000,1418257,399698,1418362]]}]});

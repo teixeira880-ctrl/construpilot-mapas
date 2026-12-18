@@ -1,0 +1,1 @@
+window.__tile("28_10",{"b":[{"i":"area/2462473028","t":{"name":"Estación de Bombeo de la Junta de los Caños","building":"yes"},"r":[1145417,433487,1145471,433412,1145512,433441,1145457,433516,1145417,433487]}]});

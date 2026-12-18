@@ -1,0 +1,1 @@
+window.__pdmT("7_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Paymogo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[280000,1080000,280000,1120000,320000,1120000,320000,1080000,280000,1080000]]}]});

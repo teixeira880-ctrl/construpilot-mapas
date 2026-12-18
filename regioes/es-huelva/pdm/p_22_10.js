@@ -1,0 +1,1 @@
+window.__pdmT("22_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almonte","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[880000,400000,880000,440000,920000,440000,920000,400000,880000,400000]]}]});

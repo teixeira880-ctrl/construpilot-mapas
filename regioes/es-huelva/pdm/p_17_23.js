@@ -1,0 +1,1 @@
+window.__pdmT("17_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valverde del Camino","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[680000,920000,680000,960000,720000,960000,720000,920000,680000,920000]]}]});

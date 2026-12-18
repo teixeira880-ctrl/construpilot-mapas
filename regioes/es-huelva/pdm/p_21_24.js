@@ -1,0 +1,1 @@
+window.__pdmT("21_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Zalamea la Real","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[840000,960000,840000,1000000,880000,1000000,880000,960000,840000,960000]]}]});

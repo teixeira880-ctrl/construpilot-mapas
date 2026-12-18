@@ -1,0 +1,1 @@
+window.__pdmT("28_11",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Hinojos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1120199,443773,1120576,442875,1120999,441570,1121127,440000,1120000,440000,1120000,443897,1120199,443773]]}]});

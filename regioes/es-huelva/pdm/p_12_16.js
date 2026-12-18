@@ -1,0 +1,1 @@
+window.__pdmT("12_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Gibraleón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[480000,640000,480000,680000,520000,680000,520000,640000,480000,640000]]}]});

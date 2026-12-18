@@ -1,0 +1,1 @@
+window.__pdmT("17_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Encinasola","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[684019,1556034,682428,1554009,680616,1551228,680106,1550284,680000,1549815,680000,1560000,687740,1560000,684019,1556034]]}]});

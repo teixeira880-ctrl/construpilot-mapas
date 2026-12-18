@@ -1,0 +1,1 @@
+window.__pdmT("6_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Puebla de Guzmán","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[240000,1000000,240000,1040000,280000,1040000,280000,1000000,240000,1000000]]}]});
