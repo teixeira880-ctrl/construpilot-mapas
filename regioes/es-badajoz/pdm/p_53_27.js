@@ -1,0 +1,1 @@
+window.__pdmT("53_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Garlitos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2120244,1119144,2120138,1117402,2120000,1116818,2120000,1120000,2120352,1120000,2120244,1119144]]}]});

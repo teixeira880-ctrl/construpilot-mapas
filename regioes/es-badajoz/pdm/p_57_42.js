@@ -1,0 +1,1 @@
+window.__pdmT("57_42",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Helechosa de los Montes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2308244,1713968,2309403,1710874,2301325,1700309,2297417,1680000,2280000,1680000,2280000,1720000,2309730,1720000,2308244,1713968]]}]});

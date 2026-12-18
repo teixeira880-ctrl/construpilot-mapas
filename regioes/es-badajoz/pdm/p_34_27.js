@@ -1,0 +1,1 @@
+window.__pdmT("34_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Haba","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1360000,1080000,1360000,1120000,1400000,1120000,1400000,1080000,1360000,1080000]]}]});

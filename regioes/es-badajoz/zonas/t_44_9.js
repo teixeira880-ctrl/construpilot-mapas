@@ -1,0 +1,1 @@
+window.__tile("44_9",{"b":[{"i":"area/2643636380","t":{"name":"Iglesia de San Isidro","building":"yes","amenity":"place_of_worship"},"r":[1767301,380584,1767333,380320,1767510,380335,1767473,380595,1767301,380584]}]});

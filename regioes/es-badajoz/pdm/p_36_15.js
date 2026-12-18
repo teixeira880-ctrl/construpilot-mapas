@@ -1,0 +1,1 @@
+window.__pdmT("36_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Azuaga","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1440000,600000,1440000,640000,1480000,640000,1480000,600000,1440000,600000]]}]});

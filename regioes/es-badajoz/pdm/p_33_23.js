@@ -1,0 +1,1 @@
+window.__pdmT("33_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valle de la Serena","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1320000,920000,1320000,960000,1360000,960000,1360000,920000,1320000,920000]]}]});

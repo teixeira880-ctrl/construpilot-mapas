@@ -1,0 +1,1 @@
+window.__pdmT("32_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villar de Rena","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1304795,1370090,1305470,1370345,1320000,1372965,1320000,1360000,1285523,1360000,1304795,1370090]]}]});

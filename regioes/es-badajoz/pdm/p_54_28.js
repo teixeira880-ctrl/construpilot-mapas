@@ -1,0 +1,1 @@
+window.__pdmT("54_28",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Baterno","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2197106,1159615,2196401,1159970,2195822,1159761,2195598,1160000,2200000,1160000,2200000,1158304,2197106,1159615]]}]});

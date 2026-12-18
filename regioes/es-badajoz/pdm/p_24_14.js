@@ -1,0 +1,1 @@
+window.__pdmT("24_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Usagre","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[960000,560000,960000,600000,1000000,600000,1000000,560000,960000,560000]]}]});

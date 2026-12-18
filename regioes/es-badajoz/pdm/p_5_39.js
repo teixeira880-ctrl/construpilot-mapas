@@ -1,0 +1,1 @@
+window.__pdmT("5_39",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Vicente de Alcántara","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[200000,1560000,200000,1600000,240000,1600000,240000,1560000,200000,1560000]]}]});

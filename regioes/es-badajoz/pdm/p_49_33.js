@@ -1,0 +1,1 @@
+window.__pdmT("49_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Puebla de Alcocer","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1960000,1320000,1960000,1360000,2000000,1360000,2000000,1320000,1960000,1320000]]}]});

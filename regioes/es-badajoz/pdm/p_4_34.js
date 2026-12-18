@@ -1,0 +1,1 @@
+window.__pdmT("4_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alburquerque","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[199956,1360577,200000,1360619,200000,1360000,199701,1360000,199956,1360577]]}]});

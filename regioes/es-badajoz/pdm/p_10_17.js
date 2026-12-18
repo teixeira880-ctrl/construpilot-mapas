@@ -1,0 +1,1 @@
+window.__pdmT("10_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Barcarrota","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[400000,680000,400000,720000,440000,720000,440000,680000,400000,680000]]}]});

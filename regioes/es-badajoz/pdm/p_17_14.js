@@ -1,0 +1,1 @@
+window.__pdmT("17_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Burguillos del Cerro","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[680000,560000,680000,600000,720000,600000,720000,560000,680000,560000]]}]});

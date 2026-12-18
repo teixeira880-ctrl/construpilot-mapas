@@ -1,0 +1,1 @@
+window.__pdmT("51_39",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Herrera del Duque","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2040000,1560000,2040000,1600000,2080000,1600000,2080000,1560000,2040000,1560000]]}]});

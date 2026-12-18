@@ -1,0 +1,1 @@
+window.__pdmT("23_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Calera de León","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[958873,118753,958085,119634,957589,119873,956869,120000,960000,120000,960000,118370,958873,118753]]}]});

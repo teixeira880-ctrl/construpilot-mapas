@@ -1,0 +1,1 @@
+window.__pdmT("5_8",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valencia del Mombuey","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[239296,359097,238845,359686,238576,360000,240000,360000,240000,358328,239296,359097]]}]});

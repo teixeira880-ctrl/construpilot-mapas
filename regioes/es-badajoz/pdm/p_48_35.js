@@ -1,0 +1,1 @@
+window.__pdmT("48_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Talarrubias","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1920000,1400000,1920000,1440000,1960000,1440000,1960000,1400000,1920000,1400000]]}]});

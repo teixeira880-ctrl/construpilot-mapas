@@ -1,0 +1,1 @@
+window.__pdmT("8_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Oliva de la Frontera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[326641,319158,326011,319147,324314,319688,323454,320000,327768,320000,326641,319158]]}]});

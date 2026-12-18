@@ -1,0 +1,1 @@
+window.__pdmT("17_3",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fuentes de León","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[718796,151991,719921,155198,717779,155340,718160,156106,719442,160000,720000,160000,720000,150593,718796,151991]]}]});

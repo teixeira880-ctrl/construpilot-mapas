@@ -1,0 +1,1 @@
+window.__pdmT("57_37",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villarta de los Montes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2301852,1503543,2280000,1509309,2280000,1520000,2320000,1520000,2320000,1493640,2301852,1503543]]}]});

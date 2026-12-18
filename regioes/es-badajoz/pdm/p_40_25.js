@@ -1,0 +1,1 @@
+window.__pdmT("40_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castuera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1600000,1000000,1600000,1040000,1640000,1040000,1640000,1000000,1600000,1000000]]}]});

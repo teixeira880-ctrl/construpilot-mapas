@@ -1,0 +1,1 @@
+window.__pdmT("44_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Monterrubio de la Serena","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1761351,798999,1760501,796958,1760000,795872,1760000,800000,1761858,800000,1761351,798999]]}]});

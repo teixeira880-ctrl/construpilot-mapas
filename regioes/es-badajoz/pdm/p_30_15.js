@@ -1,0 +1,1 @@
+window.__pdmT("30_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Llera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1200630,631788,1200341,629465,1200164,628642,1200000,628045,1200000,632562,1200630,631788]]}]});

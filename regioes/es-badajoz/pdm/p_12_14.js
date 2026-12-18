@@ -1,0 +1,1 @@
+window.__pdmT("12_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Jerez de los Caballeros","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[480000,560000,480000,600000,520000,600000,520000,560000,480000,560000]]}]});

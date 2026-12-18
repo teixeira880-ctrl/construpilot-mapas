@@ -1,0 +1,1 @@
+window.__pdmT("4_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alconchel","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[160000,640000,160000,680000,200000,680000,200000,640000,160000,640000]]}]});

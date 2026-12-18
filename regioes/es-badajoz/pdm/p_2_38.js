@@ -1,0 +1,1 @@
+window.__pdmT("2_38",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Codosera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[119762,1521455,120000,1521917,120000,1520000,119096,1520000,119762,1521455]]}]});

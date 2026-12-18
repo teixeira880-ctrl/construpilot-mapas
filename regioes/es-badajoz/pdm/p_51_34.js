@@ -1,0 +1,1 @@
+window.__pdmT("51_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Garbayuela","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2040000,1360000,2040000,1400000,2080000,1400000,2080000,1360000,2040000,1360000]]}]});

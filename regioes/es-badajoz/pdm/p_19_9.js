@@ -1,0 +1,1 @@
+window.__pdmT("19_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fregenal de la Sierra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[760000,360000,760000,400000,800000,400000,800000,360000,760000,360000]]}]});

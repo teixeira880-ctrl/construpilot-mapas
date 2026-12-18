@@ -1,0 +1,1 @@
+window.__pdmT("20_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Almendralejo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[800000,920000,800000,960000,840000,960000,840000,920000,800000,920000]]}]});

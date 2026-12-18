@@ -1,0 +1,1 @@
+window.__pdmT("53_34",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fuenlabrada de los Montes","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[2120000,1360000,2120000,1400000,2160000,1400000,2160000,1360000,2120000,1360000]]}]});

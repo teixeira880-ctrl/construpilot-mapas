@@ -1,0 +1,1 @@
+window.__pdmT("44_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cabeza del Buey","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1760000,960000,1760000,1000000,1800000,1000000,1800000,960000,1760000,960000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("6_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villanueva del Fresno","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[240000,560000,240000,600000,280000,600000,280000,560000,240000,560000]]}]});

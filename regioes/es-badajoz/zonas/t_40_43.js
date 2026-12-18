@@ -1,0 +1,1 @@
+window.__tile("40_43",{"b":[{"i":"area/545682128","t":{"name":"ermita de la Concepción","building":"yes","amenity":"place_of_worship"},"r":[1639908,1754991,1640085,1754993,1640084,1755096,1639907,1755094,1639908,1754991]}]});

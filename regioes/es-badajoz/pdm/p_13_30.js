@@ -1,0 +1,1 @@
+window.__pdmT("13_30",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Badajoz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[520000,1200000,520000,1240000,560000,1240000,560000,1200000,520000,1200000]]}]});

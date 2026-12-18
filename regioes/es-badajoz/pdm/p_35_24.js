@@ -1,0 +1,1 @@
+window.__pdmT("35_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Quintana de la Serena","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1400000,960000,1400000,1000000,1440000,1000000,1440000,960000,1400000,960000]]}]});

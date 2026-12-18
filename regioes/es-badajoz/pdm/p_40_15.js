@@ -1,0 +1,1 @@
+window.__pdmT("40_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Peraleda del Zaucejo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1602050,638887,1601533,638051,1600851,637435,1600000,636998,1600000,640000,1602505,640000,1602050,638887]]}]});
