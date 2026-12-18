@@ -1,0 +1,1 @@
+window.__pdmT("49_7",{"p":[{"n":"DELIMITAÇÃO DA REN DO CONCELHO - VILA REAL DE SANTO ANTÓNIO","k":"Reserva Ecológica Nacional","m":"Vila Real de Santo António","l":"AVISO 11495/2017","d":"2017-09-29","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/AVISO 11495_2017.pdf","y":"ren","h":[[1977054,280000,1960000,280000,1960000,320000,1977070,320000,1977054,280000]]}]});

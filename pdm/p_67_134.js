@@ -1,0 +1,1 @@
+window.__pdmT("67_134",{"p":[{"n":"Solo Rural-Espaços de Uso Múltiplo Agrícola e Florestal","k":"Espaço Florestal","c":"Solo Rústico","m":"Vimioso","d":"2015-09-03","s":"Vigente","y":"crus","h":[[2719455,5362589,2719476,5365815,2719469,5368654,2720000,5369065,2720000,5360000,2718452,5360000,2719455,5362589]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("45_139",{"p":[{"n":"Solo Rústico - Espaços florestais de proteção","k":"Espaço Florestal","c":"Solo Rústico","m":"Chaves","d":"2025-07-01","s":"Vigente","y":"crus","h":[[1836208,5561694,1839588,5563170,1840000,5563476,1840000,5560000,1835452,5560000,1836208,5561694]]}]});

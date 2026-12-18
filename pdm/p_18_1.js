@@ -1,0 +1,1 @@
+window.__pdmT("18_1",{"p":[{"n":"COSTA SUDOESTE","k":"CONSERVAÇÃO DA NATUREZA - LISTA NACIONAL DE SÍTIOS-1ª FASE","m":"Vila do Bispo, Lagos, Aljezur, Odemira, Sines, Santiago do Cacém","l":"DR 1/2020","d":"2020-03-16","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/DR 1_2020.pdf","y":"zec","h":[[720000,40000,720000,80000,760000,80000,760000,40000,720000,40000]]}]});

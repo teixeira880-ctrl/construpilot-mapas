@@ -1,0 +1,1 @@
+window.__pdmT("5_80",{"p":[{"n":"AVEIRO/NAZARÉ","k":"CONSERVAÇÃO DA NATUREZA - ZONA DE PROTEÇÃO ESPECIAL","m":"Mira, Cantanhede, Pombal, Leiria, Marinha Grande, Nazaré, Alcobaça, Figueira da Foz","l":"DR 17/2015","d":"2015-09-22","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/DR 17_2015.pdf","y":"zpe","h":[[240000,3210361,240000,3200000,234470,3200000,240000,3210361]]}]});

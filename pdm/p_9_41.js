@@ -1,0 +1,1 @@
+window.__pdmT("9_41",{"p":[{"n":"CABO ESPICHEL","k":"CONSERVAÇÃO DA NATUREZA - ZONA DE PROTEÇÃO ESPECIAL","m":"Sesimbra","l":"DL 204/2015","d":"2015-09-17","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/DL 204_2015.pdf","y":"zpe","h":[[360000,1653581,360000,1680000,400000,1680000,400000,1653136,360000,1653581]]}]});

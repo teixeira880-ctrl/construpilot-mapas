@@ -1,0 +1,1 @@
+window.__pdmT("-4_65",{"p":[{"n":"ILHAS BERLENGAS","k":"CONSERVAÇÃO DA NATUREZA - ZONA DE PROTEÇÃO ESPECIAL","m":"Peniche","l":"DL 105/2012","d":"2012-05-17","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/DL 105_2012.pdf","y":"zpe","h":[[-144217,2640000,-120000,2640000,-120000,2600000,-160000,2600000,-160000,2618953,-144217,2640000]]}]});

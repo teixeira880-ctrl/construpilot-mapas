@@ -1,0 +1,1 @@
+window.__pdmT("17_133",{"p":[{"n":"DELIMITAÇÃO DA REN DO CONCELHO - 1ª ALTERAÇÃO","k":"Reserva Ecológica Nacional","m":"Viana do Castelo","l":"RCM 109/2008","d":"2008-07-11","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/RCM 109_2008.pdf","y":"ren","h":[[680012,5360000,720000,5360000,720000,5320000,680012,5320000,680012,5360000]]}]});

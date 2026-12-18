@@ -1,0 +1,1 @@
+window.__pdmT("-3_52",{"p":[{"n":"CABO RASO","k":"CONSERVAÇÃO DA NATUREZA - ZONA DE PROTEÇÃO ESPECIAL","m":"Torres Vedras, Mafra, Sintra, Cascais","l":"DR 17/2015","d":"2015-09-22","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/DR 17_2015.pdf","y":"zpe","h":[[-92459,2120000,-80000,2120000,-80000,2084914,-92459,2120000]]}]});

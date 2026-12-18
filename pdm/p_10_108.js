@@ -1,0 +1,1 @@
+window.__pdmT("10_108",{"p":[{"n":"FAIXA LITORAL ENTRE MACEDA-PRAIA DA VIEIRA","k":"CONSERVAÇÃO DA NATUREZA - LISTA NACIONAL DE SÍTIOS-2ª FASE","l":"DR 1/2020","d":"2019-01-24","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/RCM 17_2019.pdf","y":"zec","h":[[440000,4325433,440000,4320000,438940,4320000,440000,4325433]]}]});

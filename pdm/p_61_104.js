@@ -1,0 +1,1 @@
+window.__pdmT("61_104",{"p":[{"n":"Área Rural - Área de Uso Agrícola e/ou Florestal a Manter","k":"Espaço Agrícola ou Florestal (transitório)","c":"Solo Rústico","m":"Almeida","d":"1994-12-02","s":"Vigente","y":"crus","h":[[2441794,4199790,2440828,4197216,2440422,4196387,2440000,4195733,2440000,4200000,2441845,4200000,2441794,4199790]]}]});

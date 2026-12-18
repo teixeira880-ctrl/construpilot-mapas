@@ -1,0 +1,18 @@
+Portugal 3D ConstruPilot: dados de todo o continente no formato da maquete de Braga.
+
+Saída (pasta out/):
+  zonas/t_<i>_<j>.js   edifícios por mosaico de 4 km (OSM + Microsoft, sem duplicados)
+  zonas/c_<i>_<j>.js   ruas, linha férrea, rios, água e jardins por mosaico
+  pdm/p_<i>_<j>.js     CRUS (classificação/qualificação do solo dos PDM), RAN e REN por mosaico
+  regioes/<slug>/index.js   índice dos mosaicos do distrito (mesma grelha nacional)
+  regioes/<slug>/dem.js     altimetria do distrito (Copernicus DEM GLO-30, reamostrado)
+  regioes/<slug>/lugares.js concelhos, freguesias e localidades (CAOP + OSM)
+  regioes.js           lista dos distritos com centro e limites
+
+Coordenadas: PT-TM06/ETRS89 (EPSG:3763), inteiros em decímetros relativos à origem da grelha.
+
+FONTES
+- OpenStreetMap (c) contribuidores, ODbL (edifícios, ruas, rios, lugares)
+- Microsoft Building Footprints, ODbL
+- Copernicus DEM GLO-30 (c) DLR/Airbus, ESA
+- DGT: CRUS, RAN, REN e CAOP via ogcapi.dgterritorio.gov.pt, CC BY 4.0

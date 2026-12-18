@@ -1,0 +1,1 @@
+window.__pdmT("-60_1",{"p":[{"n":"SÍTIO BANCO GORRINGE","k":"CONSERVAÇÃO DA NATUREZA - LISTA NACIONAL DE SÍTIOS-2ª FASE","m":"Vila do Bispo","l":"DR 1/2020","d":"2020-03-16","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/DR 1_2020.pdf","y":"zec","h":[[-2397461,77432,-2391307,80000,-2360000,80000,-2360000,40000,-2400000,40000,-2400000,46485,-2397461,77432]]}]});

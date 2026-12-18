@@ -1,0 +1,1 @@
+window.__pdmT("15_43",{"p":[{"n":"DELIMITAÇÃO DA REN DO CONCELHO - GRÂNDOLA","k":"Reserva Ecológica Nacional","m":"Grândola","l":"DESPACHO 5185/2013","d":"2013-04-17","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/DESP 5185_2013.pdf","y":"ren","h":[[628970,1751489,621662,1753270,600000,1757667,600000,1760000,640000,1760000,640000,1748118,628970,1751489]]}]});

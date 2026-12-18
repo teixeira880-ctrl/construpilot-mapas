@@ -1,0 +1,1 @@
+window.__pdmT("26_5",{"p":[{"n":"Parque Natural Marinho do Recife do Algarve - Pedra do Valado.","k":"ÁREAS PROTEGIDAS - ÁREA DE PAISAGEM PROTEGIDA","m":"Albufeira, Lagoa, Silves","l":"RCM n.º 1/2024","d":"2024-01-05","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/RCM 1_2024.pdf","y":"ap","h":[[1044880,240000,1080000,240000,1080000,200000,1044880,200000,1044880,240000]]}]});

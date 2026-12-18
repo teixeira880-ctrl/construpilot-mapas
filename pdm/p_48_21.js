@@ -1,0 +1,1 @@
+window.__pdmT("48_21",{"p":[{"n":"DELIMITAÇÃO DA REN DO CONCELHO - 1ª ALTERAÇÃO","k":"Reserva Ecológica Nacional","m":"Mértola","l":"RCM 114/2005","d":"2005-07-04","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/RCM 114_2005.pdf","y":"ren","h":[[1920000,879732,1920000,880000,1920070,880000,1920000,879732]]}]});

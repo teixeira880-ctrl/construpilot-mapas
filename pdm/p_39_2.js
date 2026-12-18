@@ -1,0 +1,1 @@
+window.__pdmT("39_2",{"p":[{"n":"RIA FORMOSA","k":"CONSERVAÇÃO DA NATUREZA - ZONA DE PROTEÇÃO ESPECIAL","m":"Loulé, Vila Real de Santo António, Faro, Olhão, Tavira","l":"DL 384-B/99","d":"1999-09-23","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/DL 384B_1999.pdf","y":"zpe","h":[[1560000,116883,1560000,120000,1565024,120000,1560000,116883]]}]});

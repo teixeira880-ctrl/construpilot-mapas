@@ -1,0 +1,1 @@
+window.__pdmT("32_5",{"p":[{"n":"DELIMITAÇÃO DA REN DO CONCELHO - 2ª ALTERAÇÃO","k":"Reserva Ecológica Nacional","m":"Albufeira","l":"PORTARIA 6/2016","d":"2016-01-26","u":"https://snit-mais.dgterritorio.gov.pt/SRUP/PORT 6_2016.pdf","y":"ren","h":[[1280000,200000,1280000,240000,1320000,240000,1320000,200000,1280000,200000]]}]});

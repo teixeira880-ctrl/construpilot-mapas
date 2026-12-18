@@ -1,0 +1,1 @@
+window.__pdmT("16_29",{"p":[{"n":"Área portuária - Área afecta ao porto de Sines (existente) - 2ª fase","k":"Espaço de Uso Especial Equipamentos e Infraestruturas","c":"Solo Urbano","m":"Sines","d":"1990-08-04","s":"Vigente","y":"crus","h":[[680000,1199405,680000,1196883,679982,1196899,677682,1198613,675930,1200000,679254,1200000,680000,1199405]]}]});
