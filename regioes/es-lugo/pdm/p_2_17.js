@@ -1,0 +1,1 @@
+window.__pdmT("2_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Palas de Rei","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[102438,681784,106222,688059,120000,695599,120000,680000,103202,680000,102438,681784]]}]});

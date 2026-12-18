@@ -1,0 +1,1 @@
+window.__pdmT("24_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Negueira de Muñiz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[972219,1001228,972385,1000598,972036,1000012,972033,1000000,971248,1000000,972219,1001228]]}]});

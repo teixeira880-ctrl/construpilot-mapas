@@ -1,0 +1,1 @@
+window.__pdmT("16_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ribas de Sil","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[677317,111344,675387,116545,674458,117650,672079,120000,680000,120000,680000,108198,677317,111344]]}]});

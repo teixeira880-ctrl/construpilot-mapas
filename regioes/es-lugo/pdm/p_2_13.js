@@ -1,0 +1,1 @@
+window.__pdmT("2_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Antas de Ulla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[83882,520298,82449,521447,80000,523620,80000,560000,120000,560000,120000,520000,84175,520000,83882,520298]]}]});

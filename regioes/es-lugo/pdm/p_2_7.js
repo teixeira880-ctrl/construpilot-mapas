@@ -1,0 +1,1 @@
+window.__pdmT("2_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Carballedo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[119720,305698,117465,305748,118027,306008,120000,307233,120000,305205,119720,305698]]}]});

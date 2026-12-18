@@ -1,0 +1,1 @@
+window.__pdmT("17_0",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Quiroga","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[717156,38176,715043,40000,720000,40000,720000,35799,717156,38176]]}]});

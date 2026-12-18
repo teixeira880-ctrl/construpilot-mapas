@@ -1,0 +1,1 @@
+window.__tile("0_17",{"b":[{"i":"area/1303543488","t":{"name":"Fogar Residencial de Melide","building":"yes","amenity":"social_facility","addr:street":"Rambla San Pablo"},"r":[39597,684158,39744,683974,40208,684343,40058,684529,40033,684510,39897,684680,39808,684610,39947,684437,39597,684158]}]});

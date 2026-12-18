@@ -1,0 +1,1 @@
+window.__pdmT("9_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"O Valadouro","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[399480,1320510,400000,1320990,400000,1320000,399139,1320000,399480,1320510]]}]});

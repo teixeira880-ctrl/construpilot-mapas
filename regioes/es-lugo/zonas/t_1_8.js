@@ -1,0 +1,1 @@
+window.__tile("1_8",{"b":[{"i":"area/2787800456","t":{"name":"Capela de Santo Ignacio de Rañestras","building":"chapel","amenity":"place_of_worship"},"r":[55035,344839,55055,344777,55181,344818,55149,344915,55101,344900,55112,344864,55035,344839]}]});

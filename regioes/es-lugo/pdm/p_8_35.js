@@ -1,0 +1,1 @@
+window.__pdmT("8_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Viveiro","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[345963,1437990,345415,1439061,345029,1440000,353620,1440000,345963,1437990]]}]});
