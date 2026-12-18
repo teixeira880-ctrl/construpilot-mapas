@@ -1,0 +1,1 @@
+window.__pdmT("9_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Jubrique","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[399062,360073,399532,361013,399802,362453,399992,363293,400000,363308,400000,360000,399044,360000,399062,360073]]}]});

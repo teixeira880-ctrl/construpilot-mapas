@@ -1,0 +1,1 @@
+window.__tile("12_22",{"b":[{"i":"area/847336788","t":{"name":"Iglesia de La Mezquitilla","building":"yes","amenity":"place_of_worship"},"r":[514598,882165,514737,882173,514731,882285,514601,882266,514598,882165]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("16_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sierra de Yeguas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[677927,1000131,678107,1001251,678727,1001101,679937,1000501,680000,1000492,680000,1000000,677917,1000000,677927,1000131]]}]});

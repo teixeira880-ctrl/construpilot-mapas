@@ -1,0 +1,1 @@
+window.__pdmT("30_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Málaga","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1200000,560000,1200000,600000,1240000,600000,1240000,560000,1200000,560000]]}]});

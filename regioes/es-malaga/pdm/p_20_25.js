@@ -1,0 +1,1 @@
+window.__pdmT("20_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fuente de Piedra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[838265,1000060,839665,1000300,840000,1000378,840000,1000000,838048,1000000,838265,1000060]]}]});

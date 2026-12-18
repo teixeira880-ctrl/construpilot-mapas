@@ -1,0 +1,1 @@
+window.__pdmT("31_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Archidona","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1240687,961214,1241518,960000,1240000,960000,1240000,962132,1240687,961214]]}]});

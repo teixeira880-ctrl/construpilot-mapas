@@ -1,0 +1,1 @@
+window.__pdmT("1_6",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cortes de la Frontera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[79441,276022,76449,275479,72944,274506,72350,274702,68801,277419,65847,278612,64598,279060,64954,280000,80000,280000,80000,276652,79441,276022]]}]});

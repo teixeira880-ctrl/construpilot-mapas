@@ -1,0 +1,1 @@
+window.__pdmT("23_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Antequera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[920000,800000,920000,840000,960000,840000,960000,800000,920000,800000]]}]});
