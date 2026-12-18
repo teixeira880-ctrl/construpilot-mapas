@@ -1,0 +1,25 @@
+16:03:32 Comunidade 17 La Rioja
+16:03:34 províncias ['La Rioja'] municípios 364
+16:03:34 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+16:03:45 SIU clases de suelo: 583
+16:03:45 === Província La Rioja 26 EPSG:25830
+16:03:45 $ osmium extract -O -b -3.154300,41.899000,-1.658700,42.664300 -o work_es/es-la-rioja.osm.pbf osm/spain.osm.pbf
+16:04:20 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-la-rioja.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreati
+16:04:45 OSM: edifícios 90453 elementos de contexto 121393 lugares 14807
+16:04:49 Catastro: 52 feeds territoriais
+16:06:18 Catastro: 7611 municípios
+16:06:18 Catastro: província 26, 174 municípios
+16:06:20   Catastro 1/174 municípios (378 edifícios)
+16:08:11   Catastro 26/174 municípios (31309 edifícios)
+16:09:56   Catastro 51/174 municípios (48246 edifícios)
+16:10:11   Catastro 76/174 municípios (62844 edifícios)
+16:10:12   Catastro 101/174 municípios (79516 edifícios)
+16:10:13   Catastro 126/174 municípios (95979 edifícios)
+16:10:50   Catastro 151/174 municípios (107927 edifícios)
+16:11:13 Catastro: 116171 edifícios, 11 municípios sem dados, 0 fora da província
+16:11:14 Microsoft: 8 ficheiros
+16:11:14   MS 1/8 (3052 edifícios)
+16:11:27 Microsoft: 146980 edifícios
+16:11:48 Edifícios montados: 256488 duplicados removidos: 97116 mosaicos: 1201
+16:11:57 Província La Rioja edifícios 256488 municípios 174 localidades 14807 manchas SIU 2116
+16:11:57 FIM La Rioja 1
