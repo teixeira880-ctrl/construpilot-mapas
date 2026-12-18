@@ -1,0 +1,1 @@
+window.__tile("1_2",{"b":[{"i":"area/1767705038","t":{"name":"Casa Forestal","building":"house"},"r":[49793,89391,49918,89328,49970,89431,49844,89493,49793,89391]},{"i":"area/2694167600","t":{"name":"Iglesia de Nuestra SEñora de los Dolores","building":"yes","amenity":"place_of_worship"},"r":[49368,119078,49431,119053,49485,119239,49418,119261,49368,119078]}]});

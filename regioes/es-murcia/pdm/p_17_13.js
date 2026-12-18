@@ -1,0 +1,1 @@
+window.__pdmT("17_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Totana","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[705215,546723,683681,549343,680000,548840,680000,560000,720000,560000,720000,544965,705215,546723]]}]});

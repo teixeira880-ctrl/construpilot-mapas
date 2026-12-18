@@ -1,0 +1,1 @@
+window.__pdmT("20_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Jumilla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[829915,1415341,831360,1431966,832526,1440000,840000,1440000,840000,1400000,828734,1400000,829915,1415341]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("30_35",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Yecla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1210983,1429499,1216521,1407856,1218817,1400000,1200000,1400000,1200000,1440000,1209616,1440000,1210983,1429499]]}]});

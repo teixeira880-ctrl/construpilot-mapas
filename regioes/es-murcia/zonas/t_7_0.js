@@ -1,0 +1,1 @@
+window.__tile("7_0",{"b":[{"i":"area/1105084360","t":{"name":"Mora Oil Olive Oil factory","building":"industrial"},"r":[281590,25422,281896,25235,282174,25503,281659,25872,281590,25422]}]});

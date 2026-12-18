@@ -1,0 +1,1 @@
+window.__pdmT("3_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Moratalla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[120000,800000,120000,840000,160000,840000,160000,800000,120000,800000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("2_17",{"p":[{"n":"Suelo urbanizable no delimitado o sectorizado","c":"SIU","m":"Caravaca de la Cruz","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[117636,695664,115664,696099,109166,706633,101797,720000,120000,720000,120000,693124,117636,695664]]}]});

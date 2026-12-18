@@ -1,0 +1,1 @@
+window.__pdmT("28_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cartagena","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1120000,280000,1120000,320000,1160000,320000,1160000,280000,1120000,280000]]}]});

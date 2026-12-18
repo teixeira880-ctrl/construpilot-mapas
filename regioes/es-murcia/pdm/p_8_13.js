@@ -1,0 +1,1 @@
+window.__pdmT("8_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Lorca","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[359764,528687,360000,529489,360000,520000,358291,520000,359764,528687]]}]});

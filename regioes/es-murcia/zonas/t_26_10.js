@@ -1,0 +1,1 @@
+window.__tile("26_10",{"b":[{"i":"area/2245381334","t":{"name":"La Luz del Mundo","building":"church","amenity":"place_of_worship"},"r":[1061685,432790,1061699,432698,1061808,432715,1061793,432807,1061685,432790]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("32_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Murcia","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1281595,741779,1293521,724266,1295489,720000,1280000,720000,1280000,744586,1281595,741779]]}]});
