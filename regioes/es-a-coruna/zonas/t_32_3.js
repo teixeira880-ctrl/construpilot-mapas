@@ -1,0 +1,1 @@
+window.__tile("32_3",{"b":[{"i":"area/383007484","t":{"name":"Igrexa de Santa Mariña de Veascós","building":"church","amenity":"place_of_worship"},"r":[1303101,124328,1303130,124242,1303310,124302,1303321,124328,1303304,124376,1303278,124388,1303101,124328]}]});

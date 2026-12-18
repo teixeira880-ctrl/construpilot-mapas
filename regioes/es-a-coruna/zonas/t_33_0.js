@@ -1,0 +1,1 @@
+window.__tile("33_0",{"b":[{"i":"area/227936700","t":{"name":"Igrexa de San Xoán de Moura","building":"church","amenity":"place_of_worship"},"r":[1332410,33144,1332416,33050,1332590,33061,1332585,33139,1332519,33135,1332518,33151,1332410,33144]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("31_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"As Pontes de García Rodríguez","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1242311,1116722,1240004,1112492,1240000,1112485,1240000,1120000,1243049,1120000,1242311,1116722]]}]});

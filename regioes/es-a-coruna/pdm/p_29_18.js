@@ -1,0 +1,1 @@
+window.__pdmT("29_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sobrado","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1160473,756458,1161614,751866,1160000,749280,1160000,756887,1160473,756458]]}]});

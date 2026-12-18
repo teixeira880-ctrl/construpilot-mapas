@@ -1,0 +1,1 @@
+window.__pdmT("18_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"A Coruña","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[759765,1080059,759854,1080000,759597,1080000,759765,1080059]]}]});

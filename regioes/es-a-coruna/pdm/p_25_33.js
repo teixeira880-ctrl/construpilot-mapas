@@ -1,0 +1,1 @@
+window.__pdmT("25_33",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valdoviño","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1000000,1320000,1000000,1360000,1040000,1360000,1040000,1320000,1000000,1320000]]}]});
