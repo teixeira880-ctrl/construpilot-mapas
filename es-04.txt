@@ -1,0 +1,50 @@
+15:23:19 Comunidade 04 Illes Balears
+15:23:22 províncias ['Illes Balears'] municípios 67
+15:23:22 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+15:23:26 SIU clases de suelo: 246
+15:23:26 === Província Illes Balears 07 EPSG:25831
+15:23:26 $ osmium extract -O -b 1.137300,38.620400,4.347800,40.114600 -o work_es/es-illes-balears.osm.pbf osm/spain.osm.pbf
+15:23:50 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-illes-balears.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,rec
+15:24:16 OSM: edifícios 316015 elementos de contexto 173543 lugares 7853
+15:24:21 Catastro: 52 feeds territoriais
+15:25:36 Catastro: 7611 municípios
+15:25:36 Catastro: província 07, 67 municípios
+15:25:40   Catastro 1/67 municípios (3781 edifícios)
+15:35:4415:35:44   repetir em 5s   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07011-CALVIA/A.ES.SDGC.BU.07011.zip TimeoutError('The read operation timed out') https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07008-BINISSALEM/A.ES.SDGC.BU.07008.zip TimeoutError('The read operation timed out')
+
+15:35:4415:35:44   repetir em 5s    repetir em 5shttps://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07005-ANDRATX/A.ES.SDGC.BU.07005.zip TimeoutError('The read operation timed out')
+ https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07006-ARTA/A.ES.SDGC.BU.07006.zip TimeoutError('The read operation timed out')
+15:35:44   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07003-ALCUDIA/A.ES.SDGC.BU.07003.zip TimeoutError('The read operation timed out')
+15:35:44   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07010-BUNYOLA/A.ES.SDGC.BU.07010.zip TimeoutError('The read operation timed out')
+15:45:58   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07014-CAPDEPERA/A.ES.SDGC.BU.07014.zip TimeoutError('The read operation timed out')
+15:45:58   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07006-ARTA/A.ES.SDGC.BU.07006.zip TimeoutError('The read operation timed out')
+15:45:58   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07013-CAMPOS/A.ES.SDGC.BU.07013.zip TimeoutError('The read operation timed out')
+15:45:58   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07003-ALCUDIA/A.ES.SDGC.BU.07003.zip TimeoutError('The read operation timed out')
+15:45:58   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07005-ANDRATX/A.ES.SDGC.BU.07005.zip TimeoutError('The read operation timed out')
+15:45:58   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07011-CALVIA/A.ES.SDGC.BU.07011.zip TimeoutError('The read operation timed out')
+15:56:17   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07021-ESTELLENCS/A.ES.SDGC.BU.07021.zip TimeoutError('The read operation timed out')
+15:56:17   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07020-ESPORLES/A.ES.SDGC.BU.07020.zip TimeoutError('The read operation timed out')
+15:56:17   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07015-CIUTADELLA%20DE%20MENORCA/A.ES.SDGC.BU.07015.z TimeoutError('The read operation timed out')
+15:58:48   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07025-FORNALUTX/A.ES.SDGC.BU.07025.zip URLError(TimeoutError(110, 'Connection timed out'))
+16:01:07   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07025-FORNALUTX/A.ES.SDGC.BU.07025.zip URLError(TimeoutError(110, 'Connection timed out'))
+16:01:54   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07025-FORNALUTX/A.ES.SDGC.BU.07025.zip URLError(ConnectionResetError(104, 'Connection reset by peer'))
+16:06:3116:06:31   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07024-FORMENTERA/A.ES.SDGC.BU.07024.zip    repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07003-ALCUDIA/A.ES.SDGC.BU.07003.zip16:06:31    repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07005-ANDRATX/A.ES.SDGC.BU.07005.zipTimeoutError('The read operation timed out') TimeoutError('The read operation timed out')
+TimeoutError('The read operation timed out')
+
+16:06:31   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07011-CALVIA/A.ES.SDGC.BU.07011.zip TimeoutError('The read operation timed out')
+16:06:31   repetir em 5s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07022-FELANITX/A.ES.SDGC.BU.07022.zip TimeoutError('The read operation timed out')
+16:16:38   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07005-ANDRATX/A.ES.SDGC.BU.07005.zip TimeoutError('The read operation timed out')
+16:16:3816:16:38   repetir em 10s    repetir em 5shttps://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07024-FORMENTERA/A.ES.SDGC.BU.07024.zip TimeoutError('The read operation timed out') https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07057-SANTANYI/A.ES.SDGC.BU.07057.zip TimeoutError('The read operation timed out')
+
+16:16:3816:16:38   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07011-CALVIA/A.ES.SDGC.BU.07011.zip TimeoutError('The read operation timed out')   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07003-ALCUDIA/A.ES.SDGC.BU.07003.zip TimeoutError('The read operation timed out')
+
+16:16:38   repetir em 10s https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/07/07022-FELANITX/A.ES.SDGC.BU.07022.zip TimeoutError('The read operation timed out')
+16:17:10   Catastro 26/67 municípios (149359 edifícios)
+16:17:22   Catastro 51/67 municípios (395092 edifícios)
+16:17:26 Catastro: 485733 edifícios, 0 municípios sem dados, 0 fora da província
+16:17:27 Microsoft: 9 ficheiros
+16:17:28   MS 1/9 (22582 edifícios)
+16:17:40 Microsoft: 303325 edifícios
+16:18:31 Edifícios montados: 574464 duplicados removidos: 530609 mosaicos: 448
+16:18:42 Província Illes Balears edifícios 574464 municípios 67 localidades 7853 manchas SIU 3712
+16:18:42 FIM Illes Balears 1
