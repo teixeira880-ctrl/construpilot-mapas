@@ -1,0 +1,1 @@
+window.__pdmT("23_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Constantina","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[920000,1160000,920000,1200000,960000,1200000,960000,1160000,920000,1160000]]}]});

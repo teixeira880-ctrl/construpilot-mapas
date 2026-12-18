@@ -1,0 +1,1 @@
+window.__pdmT("19_37",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Guadalcanal","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[799517,1480960,799277,1480040,799256,1480000,760000,1480000,760000,1520000,800000,1520000,800000,1481498,799517,1480960]]}]});

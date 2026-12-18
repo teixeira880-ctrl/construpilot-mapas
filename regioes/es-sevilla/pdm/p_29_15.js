@@ -1,0 +1,1 @@
+window.__pdmT("29_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Marchena","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1160000,600000,1160000,640000,1200000,640000,1200000,600000,1160000,600000]]}]});

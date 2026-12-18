@@ -1,0 +1,1 @@
+window.__pdmT("14_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Castilblanco de los Arroyos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[560000,1040000,560000,1080000,600000,1080000,600000,1040000,560000,1040000]]}]});

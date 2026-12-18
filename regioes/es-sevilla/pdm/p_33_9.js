@@ -1,0 +1,1 @@
+window.__pdmT("33_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Osuna","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1320000,360000,1320000,400000,1360000,400000,1360000,360000,1320000,360000]]}]});

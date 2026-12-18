@@ -1,0 +1,1 @@
+window.__pdmT("10_1",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Lebrija","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[436778,74747,432248,75377,431548,75587,427948,77507,425798,78587,423229,80000,440000,80000,440000,74135,436778,74747]]}]});

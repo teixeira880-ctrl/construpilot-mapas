@@ -1,0 +1,1 @@
+window.__pdmT("32_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Algámitas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1280000,199441,1280000,200000,1280607,200000,1280000,199441]]}]});

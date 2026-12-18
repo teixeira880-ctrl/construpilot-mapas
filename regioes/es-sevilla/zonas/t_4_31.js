@@ -1,0 +1,1 @@
+window.__tile("4_31",{"b":[{"i":"area/856399672","t":{"name":"The secret lake","building":"commercial","amenity":"restaurant"},"r":[161371,1255377,161465,1255328,161548,1255487,161454,1255536,161371,1255377]}]});

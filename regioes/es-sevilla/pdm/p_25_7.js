@@ -1,0 +1,1 @@
+window.__pdmT("25_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Morón de la Frontera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1000000,280000,1000000,320000,1040000,320000,1040000,280000,1000000,280000]]}]});

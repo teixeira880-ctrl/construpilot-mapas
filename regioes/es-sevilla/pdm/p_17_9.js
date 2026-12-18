@@ -1,0 +1,1 @@
+window.__pdmT("17_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Utrera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[680000,360000,680000,400000,720000,400000,720000,360000,680000,360000]]}]});

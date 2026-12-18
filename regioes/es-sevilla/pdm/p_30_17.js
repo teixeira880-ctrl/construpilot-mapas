@@ -1,0 +1,1 @@
+window.__pdmT("30_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Écija","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1200000,680000,1200000,720000,1240000,720000,1240000,680000,1200000,680000]]}]});

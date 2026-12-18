@@ -1,0 +1,1 @@
+window.__pdmT("16_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cazalla de la Sierra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640000,1240000,640000,1280000,680000,1280000,680000,1240000,640000,1240000]]}]});

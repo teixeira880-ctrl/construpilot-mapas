@@ -1,0 +1,1 @@
+window.__tile("27_24",{"b":[{"i":"area/1712148672","t":{"name":"Iglesia de San Miguel","building":"yes","amenity":"place_of_worship"},"r":[1104842,960533,1104951,960265,1105136,960340,1105026,960608,1104842,960533]}]});

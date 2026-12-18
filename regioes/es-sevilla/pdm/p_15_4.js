@@ -1,0 +1,1 @@
+window.__pdmT("15_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Las Cabezas de San Juan","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[600000,160000,600000,200000,640000,200000,640000,160000,600000,160000]]}]});

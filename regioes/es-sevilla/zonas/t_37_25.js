@@ -1,0 +1,1 @@
+window.__tile("37_25",{"b":[{"i":"area/2639784078","t":{"name":"Torre del telégrafo óptico Cortijo de Palparida","building":"ruins","building:levels":"3","height":"12","start_date":"1846"},"r":[1513294,1031577,1513308,1031518,1513358,1031530,1513344,1031589,1513294,1031577]}]});

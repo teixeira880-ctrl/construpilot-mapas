@@ -1,0 +1,1 @@
+window.__pdmT("41_15",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Badolatosa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1677106,600055,1677946,600285,1678836,600305,1679236,600145,1679380,600000,1676993,600000,1677106,600055]]}]});

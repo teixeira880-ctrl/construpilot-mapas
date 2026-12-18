@@ -1,0 +1,1 @@
+window.__pdmT("28_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"La Puebla de Cazalla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1120000,400000,1120000,440000,1160000,440000,1160000,400000,1120000,400000]]}]});

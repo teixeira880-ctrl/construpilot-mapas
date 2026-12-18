@@ -1,0 +1,1 @@
+window.__tile("6_2",{"b":[{"i":"area/437804422","t":{"name":"Ermita de Nuestra Señora del Carmen","building":"church","amenity":"place_of_worship"},"r":[270564,105107,270574,105014,270632,105021,270621,105113,270564,105107]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("6_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"El Castillo de las Guardas","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[249765,1081858,257865,1083178,267085,1083877,270975,1085457,275495,1088177,280000,1088602,280000,1080000,246579,1080000,249765,1081858]]}]});

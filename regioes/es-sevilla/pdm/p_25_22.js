@@ -1,0 +1,1 @@
+window.__pdmT("25_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Lora del Río","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1000000,880000,1000000,920000,1040000,920000,1040000,880000,1000000,880000]]}]});
