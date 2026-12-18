@@ -1,0 +1,1 @@
+window.__pdmT("2_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ezcaray","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[80000,360000,80000,400000,120000,400000,120000,360000,80000,360000]]}]});

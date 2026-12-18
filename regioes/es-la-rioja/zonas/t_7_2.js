@@ -1,0 +1,1 @@
+window.__tile("7_2",{"b":[{"i":"area/730605940","t":{"name":"Refugio Tres Fuentes","building":"yes","amenity":"shelter"},"r":[288363,105501,288368,105459,288426,105466,288424,105510,288363,105501]},{"i":"area/1125750990","t":{"name":"Refugio de El Becedo","building":"yes","amenity":"shelter"},"r":[280925,86409,280930,86311,281057,86315,281053,86413,280925,86409]}]});

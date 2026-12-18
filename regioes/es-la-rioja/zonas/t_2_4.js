@@ -1,0 +1,1 @@
+window.__tile("2_4",{"b":[{"i":"area/98579900","t":{"name":"Refugio Laguna de la Cascada","building":"yes","amenity":"shelter"},"r":[116620,194515,116729,194452,116791,194560,116682,194622,116620,194515]},{"i":"area/1779916568","t":{"name":"Refugio Laguna Larga","building":"yes","amenity":"shelter"},"r":[108511,188127,108547,188072,108582,188095,108546,188150,108511,188127]}]});

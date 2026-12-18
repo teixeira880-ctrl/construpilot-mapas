@@ -1,0 +1,1 @@
+window.__tile("2_9",{"b":[{"i":"area/200927376","t":{"name":"Refugio Llano De La Casa","building":"yes","amenity":"shelter"},"r":[97789,366706,97808,366561,97951,366579,97932,366724,97789,366706]},{"i":"area/214400712","t":{"name":"Central Hidroeléctrica de Posadas","building":"yes"},"r":[107182,380710,107261,380653,107383,380820,107303,380878,107212,380752,107182,380710]}]});

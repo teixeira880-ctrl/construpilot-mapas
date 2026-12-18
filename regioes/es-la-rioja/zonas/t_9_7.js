@@ -1,0 +1,1 @@
+window.__tile("9_7",{"b":[{"i":"area/1307994786","t":{"name":"Refugio El Robledillo","building":"yes","amenity":"shelter"},"r":[378621,319284,378683,319279,378690,319376,378628,319381,378621,319284]}]});

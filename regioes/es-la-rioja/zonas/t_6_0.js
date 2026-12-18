@@ -1,0 +1,1 @@
+window.__tile("6_0",{"b":[{"i":"area/1572053924","t":{"name":"Refugio la Cabeza","building":"yes","amenity":"shelter"},"r":[257153,39671,257161,39593,257256,39602,257249,39680,257153,39671]}]});

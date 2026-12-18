@@ -1,0 +1,1 @@
+window.__pdmT("10_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Vicente de la Sonsierra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[400312,804132,400500,804057,400000,801789,400000,804477,400312,804132]]}]});

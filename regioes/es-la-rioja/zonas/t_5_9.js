@@ -1,0 +1,1 @@
+window.__tile("5_9",{"b":[{"i":"area/1855238618","t":{"name":"Puesto de vigilancia de incendios","building":"yes"},"r":[234169,378439,234251,378424,234266,378503,234189,378516,234169,378439]}]});

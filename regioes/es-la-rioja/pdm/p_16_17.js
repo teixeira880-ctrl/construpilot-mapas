@@ -1,0 +1,1 @@
+window.__pdmT("16_17",{"p":[{"n":"Suelo urbanizable delimitado o sectorizado","c":"SIU","m":"Logroño","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640198,684079,640496,683819,641014,683019,641657,681725,642303,680000,640000,680000,640000,684006,640198,684079]]}]});

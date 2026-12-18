@@ -1,0 +1,1 @@
+window.__tile("4_1",{"b":[{"i":"area/1376477356","t":{"name":"Refugio de Cabeza Alta","building":"yes","amenity":"shelter"},"r":[195801,54326,195871,54299,195892,54353,195822,54380,195801,54326]}]});

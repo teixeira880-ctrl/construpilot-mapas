@@ -1,0 +1,1 @@
+window.__tile("0_5",{"b":[{"i":"area/2433770918","t":{"name":"Refugio Caseta el Espinar","building":"yes","building:levels":"1","amenity":"shelter"},"r":[35686,232472,35747,232421,35790,232471,35729,232522,35686,232472]}]});

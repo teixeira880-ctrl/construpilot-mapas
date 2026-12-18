@@ -1,0 +1,1 @@
+window.__tile("9_3",{"b":[{"i":"area/1782044822","t":{"name":"Refugio de Roblellano","building":"yes","amenity":"shelter"},"r":[394337,138609,394371,138581,394423,138646,394389,138674,394337,138609]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("3_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santo Domingo de la Calzada","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[159137,590421,159817,592401,159837,594221,160000,594550,160000,586834,159137,590421]]}]});

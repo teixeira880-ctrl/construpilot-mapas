@@ -1,0 +1,1 @@
+window.__pdmT("7_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Brieva de Cameros","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[319772,314830,319352,315550,318472,316390,317872,318150,316063,319420,316218,320000,320000,320000,320000,314232,319772,314830]]}]});
