@@ -1,0 +1,204 @@
+13:58:28 Comunidade 07 Castilla y León
+13:58:40 províncias ['Ávila', 'Burgos', 'León', 'Palencia', 'Salamanca', 'Segovia', 'Soria', 'Valladolid', 'Zamora'] municípios 3625
+13:58:40 OSM já descarregado: osm/spain.osm.pbf 1512 MB
+13:59:21 ArcGIS: resposta inválida, página reduzida para 250 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+14:02:01 ArcGIS: resposta inválida, página reduzida para 62 - Expecting value: line 3 column 1 (char 4) b'\r\n\r\n<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w'
+14:04:25 SIU clases de suelo: 7760
+14:04:25 === Província Ávila 05 EPSG:25830
+14:04:25 $ osmium extract -O -b -5.757600,40.062500,-4.140200,41.184200 -o work_es/es-avila.osm.pbf osm/spain.osm.pbf
+14:05:02 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-avila.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation_
+14:05:51 OSM: edifícios 114478 elementos de contexto 206991 lugares 28944
+14:05:53 Catastro: 52 feeds territoriais
+14:07:09 Catastro: 7611 municípios
+14:07:09 Catastro: província 05, 248 municípios
+14:07:11   Catastro 1/248 municípios (701 edifícios)
+14:09:00   Catastro 26/248 municípios (27346 edifícios)
+14:09:07   Catastro 51/248 municípios (54667 edifícios)
+14:09:26   Catastro 76/248 municípios (66147 edifícios)
+14:10:55   Catastro 101/248 municípios (88004 edifícios)
+14:13:06   Catastro 126/248 municípios (96903 edifícios)
+14:13:19   Catastro 151/248 municípios (123045 edifícios)
+14:14:57   Catastro 176/248 municípios (141579 edifícios)
+14:14:59   Catastro 201/248 municípios (156515 edifícios)
+14:15:21   Catastro 226/248 municípios (181401 edifícios)
+14:15:39 Catastro: 204402 edifícios, 23 municípios sem dados, 0 fora da província
+14:15:40 Microsoft: 11 ficheiros
+14:15:40   MS 1/11 (2034 edifícios)
+14:16:15   MS 11/11 (425022 edifícios)
+14:16:15 Microsoft: 425022 edifícios
+14:17:17 Edifícios montados: 624845 duplicados removidos: 119057 mosaicos: 1516
+14:17:27 Província Ávila edifícios 624845 municípios 248 localidades 28944 manchas SIU 2352
+14:17:28 === Província Burgos 09 EPSG:25830
+14:17:28 $ osmium extract -O -b -4.355300,41.430800,-2.497400,43.218700 -o work_es/es-burgos.osm.pbf osm/spain.osm.pbf
+14:18:07 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-burgos.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+14:19:58 OSM: edifícios 324555 elementos de contexto 418909 lugares 55873
+14:19:58 Catastro: província 09, 371 municípios
+14:20:01   Catastro 1/371 municípios (260 edifícios)
+14:21:49   Catastro 26/371 municípios (18812 edifícios)
+14:22:24   Catastro 51/371 municípios (30692 edifícios)
+14:23:39   Catastro 76/371 municípios (40908 edifícios)
+14:24:04   Catastro 101/371 municípios (53253 edifícios)
+14:25:35   Catastro 126/371 municípios (64881 edifícios)
+14:25:37   Catastro 151/371 municípios (82189 edifícios)
+14:25:39   Catastro 176/371 municípios (111791 edifícios)
+14:26:35   Catastro 201/371 municípios (121974 edifícios)
+14:27:28   Catastro 226/371 municípios (133854 edifícios)
+14:27:29   Catastro 251/371 municípios (146082 edifícios)
+14:28:46   Catastro 276/371 municípios (156885 edifícios)
+14:28:48   Catastro 301/371 municípios (172093 edifícios)
+14:30:00   Catastro 326/371 municípios (194572 edifícios)
+14:30:28   Catastro 351/371 municípios (209216 edifícios)
+14:30:43 Catastro: 233244 edifícios, 28 municípios sem dados, 0 fora da província
+14:30:43 Microsoft: 18 ficheiros
+14:30:47   MS 1/18 (42807 edifícios)
+14:30:58   MS 11/18 (169541 edifícios)
+14:31:03 Microsoft: 201884 edifícios
+14:32:04 Edifícios montados: 568079 duplicados removidos: 191604 mosaicos: 2499
+14:32:18 Província Burgos edifícios 568079 municípios 371 localidades 55873 manchas SIU 5072
+14:32:18 === Província León 24 EPSG:25830
+14:32:18 $ osmium extract -O -b -7.097100,42.009200,-4.713900,43.258200 -o work_es/es-leon.osm.pbf osm/spain.osm.pbf
+14:32:56 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-leon.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation_g
+14:33:48 OSM: edifícios 127599 elementos de contexto 218117 lugares 54595
+14:33:48 Catastro: província 24, 211 municípios
+14:33:51   Catastro 1/211 municípios (577 edifícios)
+14:35:44   Catastro 26/211 municípios (33967 edifícios)
+14:35:48   Catastro 51/211 municípios (71714 edifícios)
+14:35:53   Catastro 76/211 municípios (113005 edifícios)
+14:36:56   Catastro 101/211 municípios (141353 edifícios)
+14:37:51   Catastro 126/211 municípios (193729 edifícios)
+14:38:23   Catastro 151/211 municípios (233760 edifícios)
+14:38:27   Catastro 176/211 municípios (276302 edifícios)
+14:39:15   Catastro 201/211 municípios (313355 edifícios)
+14:39:18 Catastro: 344422 edifícios, 10 municípios sem dados, 0 fora da província
+14:39:19 Microsoft: 20 ficheiros
+14:39:25   MS 1/20 (86454 edifícios)
+14:40:08   MS 11/20 (646270 edifícios)
+14:40:33 Microsoft: 949587 edifícios
+14:42:44 Edifícios montados: 1111031 duplicados removidos: 310577 mosaicos: 2747
+14:43:00 Província León edifícios 1111031 municípios 211 localidades 54595 manchas SIU 5820
+14:43:00 === Província Palencia 34 EPSG:25830
+14:43:00 $ osmium extract -O -b -5.051900,41.738300,-3.869600,43.081000 -o work_es/es-palencia.osm.pbf osm/spain.osm.pbf
+14:43:37 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-palencia.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreati
+14:44:07 OSM: edifícios 69617 elementos de contexto 121092 lugares 28854
+14:44:07 Catastro: província 34, 191 municípios
+14:44:09   Catastro 1/191 municípios (89 edifícios)
+14:45:54   Catastro 26/191 municípios (19858 edifícios)
+14:46:01   Catastro 51/191 municípios (34387 edifícios)
+14:46:40   Catastro 76/191 municípios (52902 edifícios)
+14:46:41   Catastro 101/191 municípios (64727 edifícios)
+14:48:02   Catastro 126/191 municípios (72565 edifícios)
+14:49:39   Catastro 151/191 municípios (81790 edifícios)
+14:50:00   Catastro 176/191 municípios (95121 edifícios)
+14:50:03 Catastro: 111300 edifícios, 14 municípios sem dados, 0 fora da província
+14:50:03 Microsoft: 8 ficheiros
+14:50:07   MS 1/8 (57767 edifícios)
+14:50:17 Microsoft: 154017 edifícios
+14:50:42 Edifícios montados: 297854 duplicados removidos: 37080 mosaicos: 1449
+14:50:50 Província Palencia edifícios 297854 municípios 191 localidades 28854 manchas SIU 2456
+14:50:51 === Província Salamanca 37 EPSG:25829
+14:50:51 $ osmium extract -O -b -6.951200,40.218900,-5.069800,41.314300 -o work_es/es-salamanca.osm.pbf osm/spain.osm.pbf
+14:51:27 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-salamanca.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreat
+14:52:07 OSM: edifícios 92879 elementos de contexto 162036 lugares 27552
+14:52:07 Catastro: província 37, 362 municípios
+14:52:09   Catastro 1/362 municípios (549 edifícios)
+14:53:52   Catastro 26/362 municípios (17908 edifícios)
+14:54:06   Catastro 51/362 municípios (33156 edifícios)
+14:54:25   Catastro 76/362 municípios (51120 edifícios)
+14:54:58   Catastro 101/362 municípios (73586 edifícios)
+14:55:55   Catastro 126/362 municípios (87847 edifícios)
+14:56:22   Catastro 151/362 municípios (104144 edifícios)
+14:57:38   Catastro 176/362 municípios (124021 edifícios)
+14:57:59   Catastro 201/362 municípios (134344 edifícios)
+14:59:18   Catastro 226/362 municípios (147289 edifícios)
+15:00:31   Catastro 251/362 municípios (156951 edifícios)
+15:01:23   Catastro 276/362 municípios (172417 edifícios)
+15:02:39   Catastro 301/362 municípios (185785 edifícios)
+15:02:40   Catastro 326/362 municípios (198991 edifícios)
+15:03:25   Catastro 351/362 municípios (219160 edifícios)
+15:03:28 Catastro: 239380 edifícios, 31 municípios sem dados, 0 fora da província
+15:03:29 Microsoft: 5 ficheiros
+15:03:29   MS 1/5 (2034 edifícios)
+15:03:32 Microsoft: 24078 edifícios
+15:04:06 Edifícios montados: 274848 duplicados removidos: 81489 mosaicos: 1354
+15:04:14 Província Salamanca edifícios 274848 municípios 362 localidades 27552 manchas SIU 4841
+15:04:14 === Província Segovia 40 EPSG:25830
+15:04:14 $ osmium extract -O -b -4.744600,40.613000,-3.186900,41.606100 -o work_es/es-segovia.osm.pbf osm/spain.osm.pbf
+15:04:51 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-segovia.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreatio
+15:05:37 OSM: edifícios 122688 elementos de contexto 189134 lugares 26370
+15:05:37 Catastro: província 40, 209 municípios
+15:05:41   Catastro 1/209 municípios (991 edifícios)
+15:07:25   Catastro 26/209 municípios (11051 edifícios)
+15:09:09   Catastro 51/209 municípios (28918 edifícios)
+15:09:34   Catastro 76/209 municípios (53215 edifícios)
+15:10:53   Catastro 101/209 municípios (67127 edifícios)
+15:11:26   Catastro 126/209 municípios (81562 edifícios)
+15:12:59   Catastro 151/209 municípios (99848 edifícios)
+15:13:11   Catastro 176/209 municípios (117230 edifícios)
+15:13:24   Catastro 201/209 municípios (133056 edifícios)
+15:13:26 Catastro: 145636 edifícios, 21 municípios sem dados, 0 fora da província
+15:13:26 Microsoft: 7 ficheiros
+15:13:28   MS 1/7 (21896 edifícios)
+15:13:46 Microsoft: 228173 edifícios
+15:14:25 Edifícios montados: 403913 duplicados removidos: 92584 mosaicos: 1354
+15:14:34 Província Segovia edifícios 403913 municípios 209 localidades 26370 manchas SIU 2578
+15:14:34 === Província Soria 42 EPSG:25830
+15:14:34 $ osmium extract -O -b -3.570400,41.036500,-1.755400,42.166700 -o work_es/es-soria.osm.pbf osm/spain.osm.pbf
+15:15:11 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-soria.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation_
+15:15:41 OSM: edifícios 66425 elementos de contexto 126635 lugares 32397
+15:15:41 Catastro: província 42, 183 municípios
+15:15:44   Catastro 1/183 municípios (562 edifícios)
+15:17:28   Catastro 26/183 municípios (19013 edifícios)
+15:17:48   Catastro 51/183 municípios (33148 edifícios)
+15:17:49   Catastro 76/183 municípios (45362 edifícios)
+15:19:19   Catastro 101/183 municípios (57675 edifícios)
+15:19:44   Catastro 126/183 municípios (69787 edifícios)
+15:19:46   Catastro 151/183 municípios (87901 edifícios)
+15:20:28   Catastro 176/183 municípios (95060 edifícios)
+15:20:29 Catastro: 102199 edifícios, 11 municípios sem dados, 0 fora da província
+15:20:30 Microsoft: 10 ficheiros
+15:20:31   MS 1/10 (8499 edifícios)
+15:20:41 Microsoft: 117166 edifícios
+15:21:03 Edifícios montados: 249746 duplicados removidos: 36044 mosaicos: 1726
+15:21:13 Província Soria edifícios 249746 municípios 183 localidades 32397 manchas SIU 2715
+15:21:13 === Província Valladolid 47 EPSG:25830
+15:21:13 $ osmium extract -O -b -5.540900,41.074000,-3.960700,42.331800 -o work_es/es-valladolid.osm.pbf osm/spain.osm.pbf
+15:21:50 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-valladolid.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recrea
+15:22:26 OSM: edifícios 91234 elementos de contexto 157039 lugares 32711
+15:22:26 Catastro: província 47, 225 municípios
+15:22:27   Catastro 1/225 municípios (151 edifícios)
+15:24:15   Catastro 26/225 municípios (17243 edifícios)
+15:24:26   Catastro 51/225 municípios (31369 edifícios)
+15:24:40   Catastro 76/225 municípios (52516 edifícios)
+15:25:16   Catastro 101/225 municípios (78097 edifícios)
+15:26:57   Catastro 126/225 municípios (96198 edifícios)
+15:28:12   Catastro 151/225 municípios (110607 edifícios)
+15:28:27   Catastro 176/225 municípios (140220 edifícios)
+15:28:37   Catastro 201/225 municípios (153125 edifícios)
+15:28:42 Catastro: 190752 edifícios, 16 municípios sem dados, 0 fora da província
+15:28:43 Microsoft: 8 ficheiros
+15:28:47   MS 1/8 (51501 edifícios)
+15:28:52 Microsoft: 93506 edifícios
+15:29:28 Edifícios montados: 297623 duplicados removidos: 77869 mosaicos: 1559
+15:29:36 Província Valladolid edifícios 297623 municípios 225 localidades 32711 manchas SIU 3798
+15:29:36 === Província Zamora 49 EPSG:25830
+15:29:36 $ osmium extract -O -b -7.054000,41.097200,-5.208900,42.274200 -o work_es/es-zamora.osm.pbf osm/spain.osm.pbf
+15:30:13 $ osmium tags-filter -O -o work_es/f.osm.pbf work_es/es-zamora.osm.pbf nwr/building w/highway w/railway w/waterway nwr/natural=water nwr/leisure=park,garden,pitch,playground nwr/landuse=grass,recreation
+15:30:37 OSM: edifícios 41703 elementos de contexto 114076 lugares 26267
+15:30:37 Catastro: província 49, 248 municípios
+15:30:39   Catastro 1/248 municípios (218 edifícios)
+15:32:24   Catastro 26/248 municípios (21212 edifícios)
+15:32:45   Catastro 51/248 municípios (38787 edifícios)
+15:34:24   Catastro 76/248 municípios (63810 edifícios)
+15:34:26   Catastro 101/248 municípios (84429 edifícios)
+15:34:28   Catastro 126/248 municípios (105969 edifícios)
+15:34:59   Catastro 151/248 municípios (121566 edifícios)
+15:35:23   Catastro 176/248 municípios (141960 edifícios)
+15:36:52   Catastro 201/248 municípios (166070 edifícios)
+15:37:25   Catastro 226/248 municípios (181978 edifícios)
+15:38:20 Catastro: 208824 edifícios, 19 municípios sem dados, 0 fora da província
+15:38:21 Microsoft: 10 ficheiros
+15:38:21   MS 1/10 (245 edifícios)
+15:38:38 Microsoft: 200079 edifícios
+15:39:18 Edifícios montados: 385436 duplicados removidos: 65170 mosaicos: 1535
+15:39:28 Província Zamora edifícios 385436 municípios 248 localidades 26267 manchas SIU 2994
+15:39:29 FIM Castilla y León 9
