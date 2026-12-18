@@ -1,0 +1,1 @@
+window.__pdmT("12_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Soneja","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[481373,165542,482863,164222,483163,163712,483394,160000,480000,160000,480000,166707,481373,165542]]}]});

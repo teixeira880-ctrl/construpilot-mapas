@@ -1,0 +1,1 @@
+window.__pdmT("15_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ares del Maestrat","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[639605,880626,639855,880726,640000,880853,640000,880000,638838,880000,639605,880626]]}]});

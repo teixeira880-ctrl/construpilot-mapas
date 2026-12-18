@@ -1,0 +1,1 @@
+window.__pdmT("24_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alcalà de Xivert","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[960000,640000,960000,680000,1000000,680000,1000000,640000,960000,640000]]}]});

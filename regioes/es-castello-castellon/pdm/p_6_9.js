@@ -1,0 +1,1 @@
+window.__pdmT("6_9",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Benafer","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[272622,360110,274212,364200,278724,360000,272729,360000,272622,360110]]}]});

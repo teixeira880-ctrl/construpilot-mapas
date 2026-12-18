@@ -1,0 +1,1 @@
+window.__pdmT("23_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vallibona","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[920398,1046624,922028,1044404,925598,1043504,925918,1041554,926851,1040000,920000,1040000,920000,1046767,920398,1046624]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("22_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Sant Mateu","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[917187,920594,920000,922462,920000,920000,916404,920000,917187,920594]]}]});

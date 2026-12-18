@@ -1,0 +1,1 @@
+window.__pdmT("12_5",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Alcudia de Veo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[496082,237171,487932,239281,485883,240000,497136,240000,496082,237171]]}]});

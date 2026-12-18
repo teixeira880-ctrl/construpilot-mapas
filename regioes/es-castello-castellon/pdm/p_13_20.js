@@ -1,0 +1,1 @@
+window.__pdmT("13_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vilafranca/Villafranca del Cid","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[528196,800467,528046,800847,524906,806567,522796,808627,520326,811287,520000,811681,520000,840000,560000,840000,560000,800000,528298,800000,528196,800467]]}]});

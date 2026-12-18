@@ -1,0 +1,1 @@
+window.__pdmT("28_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Traiguera","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1120253,1040000,1120000,1040000,1120000,1040401,1120253,1040000]]}]});

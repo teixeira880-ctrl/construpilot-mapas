@@ -1,0 +1,1 @@
+window.__pdmT("14_16",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Atzeneta del Maestrat","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[575414,646307,582164,655667,587844,660357,597233,653127,600000,650698,600000,640000,560000,640000,560000,642816,575414,646307]]}]});

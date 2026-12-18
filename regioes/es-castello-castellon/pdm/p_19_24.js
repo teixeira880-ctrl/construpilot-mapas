@@ -1,0 +1,1 @@
+window.__pdmT("19_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Morella","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[760000,960000,760000,1000000,800000,1000000,800000,960000,760000,960000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("13_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"la Vall d'Uixó","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[558212,110212,557762,110592,554232,114092,549829,120000,560000,120000,560000,108907,558212,110212]]}]});
