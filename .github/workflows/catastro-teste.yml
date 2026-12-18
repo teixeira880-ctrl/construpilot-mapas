@@ -1,0 +1,25 @@
+name: catastro-teste
+on:
+  push:
+    paths: [".github/workflows/catastro-teste.yml"]
+  workflow_dispatch:
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq gdal-bin > /dev/null
+      - name: Catastro
+        run: |
+          set -x
+          time curl -sS -m 60 -o top.xml -w "%{http_code} %{size_download}\n" https://www.catastro.hacienda.gob.es/INSPIRE/buildings/ES.SDGC.BU.atom.xml || true
+          grep -o 'href="[^"]*atom_26[^"]*"' top.xml | head -3
+          time curl -sS -m 60 -o f26.xml -w "%{http_code} %{size_download}\n" https://www.catastro.hacienda.gob.es/INSPIRE/buildings/26/ES.SDGC.bu.atom_26.xml || true
+          grep -o 'href="[^"]*\.zip"' f26.xml | head -3; grep -c '\.zip"' f26.xml || true
+          Z=$(grep -o 'href="[^"]*\.zip"' f26.xml | sed -n 89p | cut -d'"' -f2); echo "$Z"
+          time curl -sS -m 300 -o m.zip -w "%{http_code} %{size_download}\n" "${Z/http:/https:}" || true
+          unzip -l m.zip | head
+          G=$(unzip -l m.zip | grep -o '[^ ]*\.building\.gml'); P=$(unzip -l m.zip | grep -o '[^ ]*\.buildingpart\.gml')
+          time ogr2ogr -f CSV /vsistdout/ /vsizip/m.zip/$P | head -3
+          time ogr2ogr -f GeoJSONSeq -t_srs EPSG:4326 /vsistdout/ /vsizip/m.zip/$G | head -c 600; echo
+          time ogr2ogr -f GeoJSONSeq -t_srs EPSG:4326 /vsistdout/ /vsizip/m.zip/$G | wc -l
