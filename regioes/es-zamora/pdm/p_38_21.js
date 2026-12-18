@@ -1,0 +1,1 @@
+window.__pdmT("38_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villamayor de Campos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1522180,879874,1522060,876634,1522160,875134,1522120,873344,1520000,873288,1520000,880000,1522201,880000,1522180,879874]]}]});

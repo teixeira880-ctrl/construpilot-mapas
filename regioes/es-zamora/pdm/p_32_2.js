@@ -1,0 +1,1 @@
+window.__pdmT("32_2",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Fuentesaúco","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1317605,120000,1320000,120000,1320000,117745,1317605,120000]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("12_23",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Manzanal de Arriba","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[505396,955272,501323,960000,520000,960000,520000,953808,505396,955272]]}]});

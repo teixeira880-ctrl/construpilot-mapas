@@ -1,0 +1,1 @@
+window.__pdmT("32_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Arquillinos","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1282196,699664,1284116,696124,1285976,689284,1280000,687808,1280000,702849,1282196,699664]]}]});

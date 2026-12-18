@@ -1,0 +1,1 @@
+window.__pdmT("14_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Vitero","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[587458,800992,587828,811262,583228,815402,588228,816432,600000,818649,600000,800000,587408,800000,587458,800992]]}]});

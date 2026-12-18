@@ -1,0 +1,1 @@
+window.__pdmT("29_18",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"San Cebrián de Castro","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1161283,723944,1163393,722504,1164573,721544,1165413,720694,1165663,720154,1165780,720000,1160000,720000,1160000,724727,1161283,723944]]}]});

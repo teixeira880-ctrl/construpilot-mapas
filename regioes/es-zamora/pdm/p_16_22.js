@@ -1,0 +1,1 @@
+window.__pdmT("16_22",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Mahide","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[640000,880000,640000,920000,680000,920000,680000,880000,640000,880000]]}]});

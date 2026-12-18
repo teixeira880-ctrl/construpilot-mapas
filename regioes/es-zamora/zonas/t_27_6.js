@@ -1,0 +1,1 @@
+window.__tile("27_6",{"b":[{"i":"area/2644983214","t":{"name":"Ayuntamiento de Cabañas de Sayago","building":"yes","amenity":"townhall","addr:street":"Calle Constitución","addr:housenumber":"4"},"r":[1103465,274023,1103543,273989,1103675,274285,1103559,274335,1103504,274210,1103536,274194,1103465,274023]}]});

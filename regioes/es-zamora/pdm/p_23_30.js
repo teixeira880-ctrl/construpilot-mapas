@@ -1,0 +1,1 @@
+window.__pdmT("23_30",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Ayoó de Vidriales","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[920849,1200273,921813,1200000,920000,1200000,920000,1200240,920849,1200273]]}]});

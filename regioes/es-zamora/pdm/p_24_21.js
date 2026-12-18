@@ -1,0 +1,1 @@
+window.__pdmT("24_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Tábara","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[960000,840000,960000,880000,1000000,880000,1000000,840000,960000,840000]]}]});

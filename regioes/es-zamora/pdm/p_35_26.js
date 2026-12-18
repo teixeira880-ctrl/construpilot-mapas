@@ -1,0 +1,1 @@
+window.__pdmT("35_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villanueva del Campo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1435398,1040192,1435520,1040000,1435111,1040000,1435398,1040192]]}]});

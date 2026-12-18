@@ -1,0 +1,1 @@
+window.__pdmT("27_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Coomonte","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1120000,1160502,1120000,1160000,1119423,1160000,1120000,1160502]]}]});

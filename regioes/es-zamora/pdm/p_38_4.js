@@ -1,0 +1,1 @@
+window.__pdmT("38_4",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vadillo de la Guareña","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1520407,191733,1520000,191466,1520000,191916,1520407,191733]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("16_27",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Espadañedo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[645765,1116684,642165,1110704,642455,1108134,640000,1107775,640000,1120000,645721,1120000,645765,1116684]]}]});

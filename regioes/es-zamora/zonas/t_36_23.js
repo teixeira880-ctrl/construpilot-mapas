@@ -1,0 +1,1 @@
+window.__tile("36_23",{"b":[{"i":"area/443809748","t":{"name":"Ermita de Valdehunco","building":"yes","amenity":"place_of_worship"},"r":[1452845,955926,1452934,955754,1453184,955873,1453098,956046,1452845,955926]}]});

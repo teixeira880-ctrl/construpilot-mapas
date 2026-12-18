@@ -1,0 +1,1 @@
+window.__pdmT("26_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Faramontanos de Tábara","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1040000,840000,1040000,880000,1080000,880000,1080000,840000,1040000,840000]]}]});

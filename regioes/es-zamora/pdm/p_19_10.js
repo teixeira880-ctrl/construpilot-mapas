@@ -1,0 +1,1 @@
+window.__pdmT("19_10",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Torregamones","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[762170,437052,760709,435195,760000,434460,760000,440000,763719,440000,762170,437052]]}]});

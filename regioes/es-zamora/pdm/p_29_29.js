@@ -1,0 +1,1 @@
+window.__pdmT("29_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Maire de Castroponce","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1163012,1166203,1162942,1164843,1162982,1163683,1163946,1160000,1160000,1160000,1160000,1164211,1163012,1166203]]}]});

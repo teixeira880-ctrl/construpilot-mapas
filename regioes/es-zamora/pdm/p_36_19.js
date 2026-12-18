@@ -1,0 +1,1 @@
+window.__pdmT("36_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villalpando","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1477079,760025,1476770,760000,1440000,760000,1440000,800000,1480000,800000,1480000,760394,1477079,760025]]}]});

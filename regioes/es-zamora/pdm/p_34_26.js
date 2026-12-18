@@ -1,0 +1,1 @@
+window.__pdmT("34_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Valdescorriel","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1360458,1047822,1360338,1041672,1362503,1040000,1360000,1040000,1360000,1048327,1360458,1047822]]}]});

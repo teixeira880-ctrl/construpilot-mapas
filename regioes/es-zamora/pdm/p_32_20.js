@@ -1,0 +1,1 @@
+window.__pdmT("32_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villafáfila","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1280000,800000,1280000,840000,1320000,840000,1320000,800000,1280000,800000]]}]});

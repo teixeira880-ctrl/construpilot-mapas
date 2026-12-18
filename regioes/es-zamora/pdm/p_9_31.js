@@ -1,0 +1,1 @@
+window.__pdmT("9_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Galende","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[363603,1247464,370903,1240000,360000,1240000,360000,1253459,363603,1247464]]}]});
