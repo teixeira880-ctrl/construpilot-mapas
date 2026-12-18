@@ -1,0 +1,1 @@
+window.__pdmT("26_20",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Villacarrillo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1040000,800000,1040000,840000,1080000,840000,1080000,800000,1040000,800000]]}]});

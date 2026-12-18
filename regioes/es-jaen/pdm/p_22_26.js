@@ -1,0 +1,1 @@
+window.__pdmT("22_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santisteban del Puerto","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[880000,1040000,880000,1080000,920000,1080000,920000,1040000,880000,1040000]]}]});

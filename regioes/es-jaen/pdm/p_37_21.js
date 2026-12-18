@@ -1,0 +1,1 @@
+window.__pdmT("37_21",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Santiago-Pontones","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1480000,840000,1480000,880000,1520000,880000,1520000,840000,1480000,840000]]}]});

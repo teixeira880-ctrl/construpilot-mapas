@@ -1,0 +1,1 @@
+window.__pdmT("12_29",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Baños de la Encina","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[514780,1199824,514900,1200000,520000,1200000,520000,1160000,480000,1160000,480000,1200000,514419,1200000,514780,1199824]]}]});

@@ -1,0 +1,1 @@
+window.__pdmT("23_7",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cabra del Santo Cristo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[922140,319701,921000,318441,920210,317491,920000,317095,920000,320000,922366,320000,922140,319701]]}]});

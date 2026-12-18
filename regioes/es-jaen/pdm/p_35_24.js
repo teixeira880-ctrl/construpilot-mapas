@@ -1,0 +1,1 @@
+window.__pdmT("35_24",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Segura de la Sierra","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1439864,997677,1438304,998557,1437664,999017,1437244,999627,1437071,1000000,1440000,1000000,1440000,997614,1439864,997677]]}]});

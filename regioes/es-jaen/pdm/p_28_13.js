@@ -1,0 +1,1 @@
+window.__pdmT("28_13",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Quesada","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1120000,520000,1120000,560000,1160000,560000,1160000,520000,1120000,520000]]}]});

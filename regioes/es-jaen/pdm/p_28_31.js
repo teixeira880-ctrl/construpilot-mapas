@@ -1,0 +1,1 @@
+window.__pdmT("28_31",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Montizón","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1121184,1243907,1123304,1241347,1124241,1240000,1120000,1240000,1120000,1245590,1121184,1243907]]}]});

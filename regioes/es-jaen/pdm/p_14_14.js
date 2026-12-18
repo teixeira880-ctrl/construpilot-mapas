@@ -1,0 +1,1 @@
+window.__pdmT("14_14",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Jaén","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[560000,560000,560000,600000,600000,600000,600000,560000,560000,560000]]}]});

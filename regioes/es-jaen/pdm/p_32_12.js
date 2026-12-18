@@ -1,0 +1,1 @@
+window.__pdmT("32_12",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cazorla","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1282283,519674,1280493,517764,1280000,517290,1280000,520000,1282612,520000,1282283,519674]]}]});

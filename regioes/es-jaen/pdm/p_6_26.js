@@ -1,0 +1,1 @@
+window.__pdmT("6_26",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Andújar","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[240000,1040000,240000,1080000,280000,1080000,280000,1040000,240000,1040000]]}]});

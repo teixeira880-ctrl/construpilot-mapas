@@ -1,0 +1,1 @@
+window.__tile("0_29",{"b":[{"i":"area/2941749874","t":{"name":"Centro de Interpretación de Arte Rupestre de Fuencaliente","building":"yes","addr:street":"Calle Mayor","addr:housenumber":"47"},"r":[21012,1197229,21066,1197213,21114,1197306,21067,1197329,21012,1197229]}]});

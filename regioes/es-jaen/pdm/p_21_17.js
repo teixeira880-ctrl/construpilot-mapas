@@ -1,0 +1,1 @@
+window.__pdmT("21_17",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Úbeda","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[840000,680000,840000,720000,880000,720000,880000,680000,840000,680000]]}]});

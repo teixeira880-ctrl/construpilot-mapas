@@ -1,0 +1,1 @@
+window.__tile("38_1",{"b":[{"i":"area/2008835304","t":{"name":"iglesia de San Antonio de Padua","building":"yes","amenity":"place_of_worship"},"r":[1520577,68989,1520594,68988,1520583,68819,1520685,68811,1520700,69026,1520579,69033,1520577,68989]}]});

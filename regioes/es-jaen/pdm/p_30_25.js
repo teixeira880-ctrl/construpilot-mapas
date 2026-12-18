@@ -1,0 +1,1 @@
+window.__pdmT("30_25",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Beas de Segura","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1200000,1000000,1200000,1040000,1240000,1040000,1240000,1000000,1200000,1000000]]}]});

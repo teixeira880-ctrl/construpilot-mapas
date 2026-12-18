@@ -1,0 +1,1 @@
+window.__pdmT("2_19",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Marmolejo","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[80000,760000,80000,800000,120000,800000,120000,760000,80000,760000]]}]});
