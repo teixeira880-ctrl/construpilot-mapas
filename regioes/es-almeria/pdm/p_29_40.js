@@ -1,0 +1,1 @@
+window.__pdmT("29_40",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Cuevas del Almanzora","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1160000,1600000,1160000,1640000,1200000,1640000,1200000,1600000,1160000,1600000]]}]});

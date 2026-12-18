@@ -1,0 +1,1 @@
+window.__pdmT("27_44",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Huércal-Overa","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1080000,1760000,1080000,1800000,1120000,1800000,1120000,1760000,1080000,1760000]]}]});

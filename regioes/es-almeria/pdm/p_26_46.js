@@ -1,0 +1,1 @@
+window.__pdmT("26_46",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Vélez-Rubio","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1040000,1840000,1040000,1880000,1080000,1880000,1080000,1840000,1040000,1840000]]}]});

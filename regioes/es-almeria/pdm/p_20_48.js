@@ -1,0 +1,1 @@
+window.__pdmT("20_48",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Chirivel","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[800000,1920000,800000,1960000,840000,1960000,840000,1920000,800000,1920000]]}]});

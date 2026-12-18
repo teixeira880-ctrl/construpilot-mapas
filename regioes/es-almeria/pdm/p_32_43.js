@@ -1,0 +1,1 @@
+window.__pdmT("32_43",{"p":[{"n":"Suelo no urbanizable","c":"SIU","m":"Pulpí","e":1,"u":0,"f":"SIU — Ministerio de Vivienda y Agenda Urbana","y":"crus","h":[[1285915,1720000,1280000,1720000,1280000,1724912,1285915,1720000]]}]});
